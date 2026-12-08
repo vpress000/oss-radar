@@ -7,7 +7,7 @@ A weekly directory of **new and fast-rising open-source repositories**, with the
 
 Every listed repo has been checked by Claude to make sure it is real software that solves a specific problem.
 
-_Updated 2026-12-07 · 1,158 repos listed · 5,829 tracked · 701 waiting for review_
+_Updated 2026-12-08 · 1,158 repos listed · 5,829 tracked · 701 waiting for review_
 
 > ⏳ **701 repos are waiting for review.** Claude checks up to 300 a night, and each repo appears here once it passes.
 
