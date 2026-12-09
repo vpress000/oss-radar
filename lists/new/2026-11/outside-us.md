@@ -2,9 +2,9 @@
 
 [← Back to the README](../../../README.md) · Sections: [SF Bay Area](sf-bay-area.md) · [Rest of US](rest-of-us.md) · **Outside US** · [Location unknown](location-unknown.md)
 
-204 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-08.
+212 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-09.
 
-**Categories:** [AI & ML](#ai--ml) (47) · [Developer Tools](#developer-tools) (33) · [Infrastructure & DevOps](#infrastructure--devops) (12) · [Data & Databases](#data--databases) (3) · [Security](#security) (11) · [Web & Frontend](#web--frontend) (10) · [Mobile & Desktop](#mobile--desktop) (33) · [Science & Research](#science--research) (5) · [Hardware & IoT](#hardware--iot) (18) · [Finance & Crypto](#finance--crypto) (3) · [Games & Media](#games--media) (28) · [Other](#other) (1)
+**Categories:** [AI & ML](#ai--ml) (48) · [Developer Tools](#developer-tools) (33) · [Infrastructure & DevOps](#infrastructure--devops) (14) · [Data & Databases](#data--databases) (3) · [Security](#security) (11) · [Web & Frontend](#web--frontend) (10) · [Mobile & Desktop](#mobile--desktop) (36) · [Science & Research](#science--research) (5) · [Hardware & IoT](#hardware--iot) (19) · [Finance & Crypto](#finance--crypto) (3) · [Games & Media](#games--media) (29) · [Other](#other) (1)
 
 ## AI & ML
 
@@ -23,6 +23,14 @@ by **wangzan101** (WangZan) · 📍 ShenZhen, China
 
 `Go` · ★ 3,235 (+266 this week) · 345 forks · Apache-2.0 · created 2026-11-06 · last push 2026-12-07\
 by **DIYgod** · 📍 Singapore
+
+### [RainBowLuoCS/Gamer](https://github.com/RainBowLuoCS/Gamer)
+**What it solves:** Vision-language-action foundation model for long-horizon real-time game agents · `AI & ML`
+
+> Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agents
+
+★ 1,703 (+159 this week) · 28 forks · Apache-2.0 · created 2026-10-30 · last push 2026-11-16\
+by **RainBowLuoCS** (run luo) · 📍 Beijing,China
 
 ### [Tencent/WeVisOne-VL](https://github.com/Tencent/WeVisOne-VL)
 **What it solves:** Vision-language model unifying detection, grounding, segmentation and matting. · `AI & ML`
@@ -652,6 +660,14 @@ by **egoist** (EGOIST) · 📍 China
 `Rust` · ★ 16,533 (+2,026 this week) · 818 forks · Apache-2.0 · created 2026-11-02 · last push 2026-12-07\
 by **libracoder** (Precious Okwu) · 📍 Abuja, Nigeria
 
+### [sqlpxc/airhand](https://github.com/sqlpxc/airhand)
+**What it solves:** Low-latency cross-platform remote desktop using GPU encoding over QUIC with a self-hosted relay. · `Infrastructure & DevOps`
+
+> High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Android · iOS · browser
+
+`Rust` · ★ 2,400 (+459 this week) · 242 forks · MIT · created 2026-10-31 · last push 2026-12-06\
+by **sqlpxc** · 📍 China
+
 ### [Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram)
 **What it solves:** Renders a homelab network diagram as SVG/PNG from a YAML inventory. · `Infrastructure & DevOps`
 
@@ -659,6 +675,14 @@ by **libracoder** (Precious Okwu) · 📍 Abuja, Nigeria
 
 `C\#` · ★ 2,276 (+286 this week) · 195 forks · MIT · created 2026-11-07 · last push 2026-12-06\
 by **Goblinmine** · 📍 Austria
+
+### [Arjun-Ingole/hop](https://github.com/Arjun-Ingole/hop)
+**What it solves:** Installs Linux alongside Windows from the internal disk without needing a USB stick. · `Infrastructure & DevOps`
+
+> Install Linux next to Windows without a USB stick
+
+`PowerShell` · ★ 2,224 (+212 this week) · 82 forks · MIT · created 2026-10-30 · last push 2026-11-28\
+by **Arjun-Ingole** (Arjun) · 📍 India
 
 ### [Th0rgal/satmux](https://github.com/Th0rgal/satmux)
 **What it solves:** Speeds up high-latency satellite inflight Wi-Fi via TCP multiplexing and a 1-RTT TLS relay. · `Infrastructure & DevOps`
@@ -976,6 +1000,30 @@ by **CzJam** (晨钟酱) · 📍 China
 `Swift` · ★ 1,870 (+244 this week) · 154 forks · MIT · created 2026-11-13 · last push 2026-12-06\
 by **zephyr4123** (zephyr) · 📍 中国.天津
 
+### [egoist/mygo-music](https://github.com/egoist/mygo-music)
+**What it solves:** Native desktop music player extensible through JavaScript/TypeScript plugins · `Mobile & Desktop`
+
+> A native music player you extend with plugins
+
+`Go` · ★ 1,672 (+74 this week) · 273 forks · AGPL-3.0 · created 2026-11-04 · last push 2026-12-04\
+by **egoist** (EGOIST) · 📍 China
+
+### [kolbicz/WQFiles](https://github.com/kolbicz/WQFiles)
+**What it solves:** File browser and app-data manager reaching other apps' containers on iOS 26/27 without jailbreak · `Mobile & Desktop`
+
+> File browser, app data manager and cache cleaner for iOS 26 and 27 \(worse\_query, no jailbreak\)
+
+`Objective-C` · ★ 1,595 (+152 this week) · 123 forks · GPL-3.0 · created 2026-11-09 · last push 2026-12-05\
+by **kolbicz** (Christoph Kolbicz) · 📍 Switzerland
+
+### [mxhm11cr/LinuxRunner](https://github.com/mxhm11cr/LinuxRunner)
+**What it solves:** Runs ARM64 Linux userspace apps and desktops on iPhone and iPad without jailbreak. · `Mobile & Desktop`
+
+> Run ARM64 Linux userspace and desktop applications on iPhone and iPad.
+
+`C` · ★ 1,415 (+138 this week) · 91 forks · other license · created 2026-10-25 · last push 2026-11-29\
+by **mxhm11cr** (Leminos) · 📍 Belgium
+
 ### [Gloridust/WowType](https://github.com/Gloridust/WowType)
 **What it solves:** fcitx5 Chinese pinyin input method for Linux with sentence input, typo tolerance and offline voice input. · `Mobile & Desktop`
 
@@ -1258,6 +1306,12 @@ by **physicsdolphin** · 📍 Beijing, China
 `Swift` · ★ 2,256 (+754 this week) · 145 forks · MIT · created 2026-11-22 · last push 2026-11-24\
 by **os6** (cody collier) · 📍 bangkok
 
+### [Marker284/yandex-station-extended](https://github.com/Marker284/yandex-station-extended)
+**What it solves:** Docs and tools to root Yandex smart speakers and run custom software on them. · `Hardware & IoT`
+
+`Shell` · ★ 1,239 (+60 this week) · 169 forks · CC-BY-4.0 · created 2026-10-23 · last push 2026-11-24\
+by **Marker284** (Марк Писаренко) · 📍 Almaty
+
 ### [nthnclrk/CleanFrame](https://github.com/nthnclrk/CleanFrame)
 **What it solves:** Custom remote-friendly home screen for Samsung The Frame TVs on Tizen. · `Hardware & IoT`
 
@@ -1443,6 +1497,14 @@ by **artemnovitckii** (Artem Novitckii) · 📍 Auckland, New Zealand
 
 `C` · ★ 2,097 (+200 this week) · 168 forks · MIT · created 2026-11-09 · last push 2026-12-07\
 by **adriadam10** (Adrià) · 📍 Spain
+
+### [AhmadHassan-BTed/RainGen-RainGenerator](https://github.com/AhmadHassan-BTed/RainGen-RainGenerator)
+**What it solves:** Physics-driven engine generating reproducible rain, wind and thunder audio from scene descriptions · `Games & Media`
+
+> This repository will be used to develop a rain generator, actually it use white noises to simulate wind and have an integrated thunderstorm simulator.
+
+`Python` · ★ 1,629 (+6 this week) · 1 forks · MIT · created 2026-10-27 · last push 2026-11-17\
+by **AhmadHassan-BTed** (Ahmad Hassan \(B-Ted\)) · 📍 Islamabad, Pakistan
 
 ### [Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp)
 **What it solves:** Statically recompiles a Switch 2 game into native Windows/Linux executables with Vulkan. · `Games & Media`

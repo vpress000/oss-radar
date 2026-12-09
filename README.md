@@ -7,9 +7,9 @@ A weekly directory of **new and fast-rising open-source repositories**, with the
 
 Every listed repo has been checked by Claude to make sure it is real software that solves a specific problem.
 
-_Updated 2026-12-08 · 1,158 repos listed · 5,829 tracked · 701 waiting for review_
+_Updated 2026-12-09 · 1,395 repos listed · 5,767 tracked · 402 waiting for review_
 
-> ⏳ **701 repos are waiting for review.** Claude checks up to 300 a night, and each repo appears here once it passes.
+> ⏳ **402 repos are waiting for review.** Claude checks up to 300 a night, and each repo appears here once it passes.
 
 ## 🔥 Gaining traction this week
 
@@ -213,6 +213,14 @@ by **Ebony-Vinyl** (Nefert)
 `JavaScript` · ★ 3,610 (+1,654 this week, +546%) · 338 forks · MIT · created 2026-11-21 · last push 2026-11-28\
 by **xikhar** (Shikhar)
 
+##### [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)
+**What it solves:** Fast Rust file manager for Windows/macOS with tabs, dual panes, archives and previews · `Developer Tools`
+
+> A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.
+
+`Rust` · ★ 4,165 (+1,808 this week, +329%) · 264 forks · MIT · created 2026-11-07 · last push 2026-12-07\
+by **gelenmedya** (Özer Güzel)
+
 ##### [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)
 **What it solves:** MCP plugin that cuts latency, token quota and traffic for Google Antigravity agents · `Developer Tools`
 
@@ -221,39 +229,183 @@ by **xikhar** (Shikhar)
 `TypeScript` · ★ 4,492 (+1,918 this week, +292%) · 226 forks · MIT · created 2026-11-19 · last push 2026-12-06\
 by **INK-Q** (inkwhite)
 
-##### [xyc999-ai/go-bot](https://github.com/xyc999-ai/go-bot)
-**What it solves:** Self-hosted personal AI agent with browser automation, office documents, memory and an HTTP API. · `AI & ML`
-
-> Open-source alternative to Muse, Grok Bot and dots. Choose your own model.
-
-`Go` · ★ 1,255 (+502 this week, +199%) · 75 forks · MIT · created 2026-11-15 · last push 2026-12-06\
-by **xyc999-ai** (xyc)
-
 → [Full ranking for 2026-W50](lists/traction/2026-W50.md)
 
 ## 🆕 New & notable this week
 
 ### SF Bay Area
 
-_Nothing new this week yet._
+#### [seeARMS/keystone](https://github.com/seeARMS/keystone)
+**What it solves:** Replaces UniFi Protect's paid AI Key and AI Port hardware with local models for search, descriptions and detections. · `Hardware & IoT`
+
+> A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.
+
+`Python` · ★ 1,234 · 137 forks · Apache-2.0 · created 2026-12-01 · last push 2026-12-07\
+by **seeARMS** (Colin Armstrong) · 📍 San Francisco
+
+#### [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara)
+**What it solves:** Repo-native Markdown project board that people and coding agents share via CLI, web UI and MCP. · `Developer Tools`
+
+> Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
+
+`TypeScript` · ★ 980 · 164 forks · Apache-2.0 · created 2026-11-26 · last push 2026-12-04\
+by **sherwinvishesh** (Sherwin Vishesh Jathanna) · 📍 San Francisco Bay Area, CA, US
+
+#### [finiteloop/truss](https://github.com/finiteloop/truss)
+**What it solves:** A formally verified programming language prototype designed for code written by AI agents. · `Developer Tools`
+
+> Truss is a programming language designed for agent-written software
+
+`Rust` · ★ 863 · 59 forks · Apache-2.0 · created 2026-11-30 · last push 2026-12-04\
+by **finiteloop** (Bret Taylor) · 📍 San Francisco, CA
+
+#### [petergyang/video-explainer](https://github.com/petergyang/video-explainer)
+**What it solves:** Agent skill that generates short narrated explainer videos from a topic, doc, codebase or URL. · `AI & ML`
+
+> Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style
+
+`Python` · ★ 803 · 95 forks · MIT · created 2026-11-15 · last push 2026-11-25\
+by **petergyang** (Peter Yang) · 📍 Bay Area, CA
+
+#### [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim)
+**What it solves:** Lets AI agents drive iOS simulators on Linux VMs via CLI and MCP for app testing. · `Developer Tools`
+
+> iOS simulators for AI agents, on Linux VMs \(No GPU\).
+
+`Rust` · ★ 697 · 68 forks · Apache-2.0 · created 2026-11-21 · last push 2026-12-03\
+by **Developing-Gamer** (Armaan Jain) · 📍 San Francisco, CA
 
 → [All SF Bay Area repos found in December 2026](lists/new/2026-12/sf-bay-area.md)
 
 ### Rest of US
 
-_Nothing new this week yet._
+#### [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+**What it solves:** Minimal agent harness giving the model one bash tool and self-managed context, with benchmarks. · `AI & ML`
+
+> Freehand is an agent harness that leaves the decisions to the model: a \~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the l…
+
+`Python` · ★ 4,201 · 301 forks · MIT · created 2026-11-17 · last push 2026-12-06\
+by **microsoft** (Microsoft · org) · 📍 Redmond, WA
+
+#### [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot)
+**What it solves:** Honeypots that execute code inside an autonomous pentest agent's container to study the attack chain. · `Security`
+
+> Honeypots that hack the hacking agent back
+
+`Python` · ★ 1,137 · 329 forks · other license · created 2026-11-30 · last push 2026-12-01\
+by **NebuSec** (Nebula Security · org) · 📍 United States of America
+
+#### [keklick1337/silent-hill-pc](https://github.com/keklick1337/silent-hill-pc)
+**What it solves:** From-scratch cross-platform engine that plays Silent Hill from your own disc image. · `Games & Media`
+
+> A from-scratch engine that plays Silent Hill
+
+`C\+\+` · ★ 872 · 111 forks · GPL-3.0 · created 2026-11-23 · last push 2026-12-06\
+by **keklick1337** (Vladislav Tislenko) · 📍 United States
+
+#### [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers)
+**What it solves:** Edits loop-control weights of looped MoE transformers for self-improvement without backprop. · `AI & ML`
+
+> Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement \(SelfWrite\) & Banach Fixed-Point Alignment for Looped MoE Transformers
+
+`Python` · ★ 655 · 89 forks · no license · created 2026-11-25 · last push 2026-11-27\
+by **eelbaz** (0xC0) · 📍 New York
+
+#### [firecrawl/yoji](https://github.com/firecrawl/yoji)
+**What it solves:** Desktop app unifying tasks, calendar, inbox and AI agents on a Convex deployment you own. · `Developer Tools`
+
+> yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.
+
+`TypeScript` · ★ 625 · 57 forks · Apache-2.0 · created 2026-11-27 · last push 2026-12-05\
+by **firecrawl** (Firecrawl · org) · 📍 United States of America
 
 → [All Rest of US repos found in December 2026](lists/new/2026-12/rest-of-us.md)
 
 ### Outside US
 
-_Nothing new this week yet._
+#### [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)
+**What it solves:** Sends legal opt-out and deletion requests to registered data brokers and helps handle their replies. · `Security`
+
+> f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+
+`Python` · ★ 4,871 · 450 forks · MIT · created 2026-11-26 · last push 2026-12-06\
+by **gary23w** (Garrett Stimpson) · 📍 Toronto
+
+#### [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
+**What it solves:** Runs macOS apps in their own windows on Windows using a managed virtualized macOS runtime. · `Mobile & Desktop`
+
+> Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
+
+`C\+\+` · ★ 4,704 · 298 forks · Apache-2.0 · created 2026-12-02 · last push 2026-12-06\
+by **mxhm11cr** (Leminos) · 📍 Belgium
+
+#### [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
+**What it solves:** Converts any image into a structured, editable SVG with a compact mixture-of-experts multimodal model. · `AI & ML`
+
+> Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
+
+`Python` · ★ 3,628 · 276 forks · MIT · created 2026-11-25 · last push 2026-12-01\
+by **baidu** (Baidu · org) · 📍 Beijing, China
+
+#### [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)
+**What it solves:** Sets up and runs GPU-accelerated macOS virtual machines on x86 Windows. · `Infrastructure & DevOps`
+
+> Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
+
+`Go` · ★ 2,861 · 242 forks · Apache-2.0 · created 2026-11-28 · last push 2026-12-07\
+by **Nwflower** (千川白浪) · 📍 Beijing
+
+#### [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)
+**What it solves:** Downloads, uploads and exports Telegram media with resumable parallel transfers from a CLI or TUI. · `Developer Tools`
+
+> A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.
+
+`Rust` · ★ 2,492 · 54 forks · AGPL-3.0 · created 2026-11-26 · last push 2026-12-07\
+by **beautifulrem** (beautifulremi) · 📍 Singapore
 
 → [All Outside US repos found in December 2026](lists/new/2026-12/outside-us.md)
 
 ### Location unknown
 
-_Nothing new this week yet._
+#### [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
+**What it solves:** Compact Rust 3D modeling engine with CLI and MCP server so AI agents can build and export models. · `Developer Tools`
+
+> A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+
+`Rust` · ★ 11,899 · 969 forks · GPL-3.0 · created 2026-12-02 · last push 2026-12-07\
+by **wrong-nebula** (Nebula)
+
+#### [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)
+**What it solves:** Shows battery levels of wireless mice, headsets and controllers on the Windows taskbar. · `Mobile & Desktop`
+
+> Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.
+
+`C\+\+` · ★ 6,490 · 556 forks · GPL-3.0 · created 2026-11-16 · last push 2026-12-06\
+by **krisgfx9** (Krisgfx)
+
+#### [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+**What it solves:** Bare-metal UEFI inference engine running an LLM on an RTX 3090 without an OS, CUDA or drivers. · `AI & ML`
+
+> Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS \(150 tok/s, 64K ctx in 22 GB VRAM, Tiny C \+ hot-reload\).
+
+`Assembly` · ★ 6,480 · 951 forks · MIT · created 2026-11-25 · last push 2026-12-06\
+by **alesha-pro** (Alexey Fateev)
+
+#### [nexu-io/opengame](https://github.com/nexu-io/opengame)
+**What it solves:** Lets coding agents build, remix, test and publish web games from playable templates. · `Games & Media`
+
+> The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20\+ coding agents \(Claude Code, Codex, DeepSeek\) with 100\+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks \(AppLovin, Meta, TikTok & more\).
+
+`TypeScript` · ★ 5,947 · 909 forks · Apache-2.0 · created 2026-11-25 · last push 2026-12-07\
+by **nexu-io** (OpenDesign · org)
+
+#### [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)
+**What it solves:** Plugin for Antigravity 2.0 adding localization, usage and context monitoring, and account switching. · `Developer Tools`
+
+> Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
+
+`JavaScript` · ★ 5,087 · 256 forks · MIT · created 2026-11-16 · last push 2026-12-07\
+by **WhiteBr1ck** · 📍 35\.6615° N, 139.6694° E
 
 → [All Location unknown repos found in December 2026](lists/new/2026-12/location-unknown.md)
 

@@ -1,255 +1,255 @@
 {
-  "updated": "2026-12-08",
-  "waiting": 701,
+  "updated": "2026-12-09",
+  "waiting": 402,
   "next": [
-    {
-      "repo": "seeARMS/keystone",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "sherwinvishesh/clara",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "finiteloop/truss",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "petergyang/video-explainer",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "Developing-Gamer/agent-sim",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "itsthecsguy/ratchet",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "sandplus23/graphisoft-bimx",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "NVIDIA/GeoNeMo",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "marilynika/ai-product-academy-toolkit",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "ericflo/webgpu-virtual-mesh",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "nickvasilescu/os1-her",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "kitlangton/effect-institute",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "NVIDIA/cugeo",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "NVIDIA/AutoFA",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "wey-gu/ducter",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "lxe/ferrite",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "nyacg/computer-made-of-pages",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "jwuthri-cloud/QuireAi",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "NVIDIA/cuRF",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "Rrrima/fairy-cursor",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "asadm/mechpad",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "crismakes/Seven",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "raullenchai/tii-mceliece-gpu",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "progrium/9ux",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "francosae/maneki-vfx",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "sarwarner/dark-social-attribution",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "germanfndez/playgta",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "lxe/superharness",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "obra/edition",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "dcramer/mild",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "DeadInternetStudios/100x-engineer-skill",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "microsoft/FreeHand",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "Futureppo/fuck_baidunetdisk",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "NebuSec/ArtexPot",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "keklick1337/silent-hill-pc",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "eelbaz/Recursive-Self-Improving-Loopers",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "firecrawl/yoji",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "ChatAndBuild/conjectures",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "sresarehumantoo/ARTEX-CC",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "fzakaria/tabc",
-      "section": "rest-of-us",
-      "why": "new"
-    },
     {
       "repo": "jimjamzola/RH-Alpoge-Reconstruction",
       "section": "rest-of-us",
       "why": "new"
     },
     {
-      "repo": "fzakaria/tabernetes",
-      "section": "rest-of-us",
+      "repo": "zhojyu/nedo",
+      "section": "outside-us",
       "why": "new"
     },
     {
-      "repo": "sidharthrajaram/walle",
-      "section": "rest-of-us",
+      "repo": "HSgod/ps5-fpsunlocker-gta6",
+      "section": "outside-us",
       "why": "new"
     },
     {
-      "repo": "summythq/anathema",
-      "section": "rest-of-us",
+      "repo": "SamuelZ12/research-sources",
+      "section": "outside-us",
       "why": "new"
     },
     {
-      "repo": "antonpictures/youtube-punisher",
-      "section": "rest-of-us",
+      "repo": "Henglie/Evihcra",
+      "section": "location-unknown",
       "why": "new"
     },
     {
-      "repo": "Oathbreaker-AI/oathburn",
-      "section": "rest-of-us",
+      "repo": "liuhaisi2026212-maker/taishang-laojun",
+      "section": "location-unknown",
       "why": "new"
     },
     {
-      "repo": "north-cli55/nvidia-omniverse-create",
-      "section": "rest-of-us",
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "section": "location-unknown",
       "why": "new"
     },
     {
-      "repo": "allenai/olmicro",
-      "section": "rest-of-us",
+      "repo": "cheipstudio-cmyk/cheip-os",
+      "section": "location-unknown",
       "why": "new"
     },
     {
-      "repo": "patricianugroho/zettlr",
-      "section": "rest-of-us",
+      "repo": "GGBondLab/OpenHC",
+      "section": "location-unknown",
       "why": "new"
     },
     {
-      "repo": "ross-vladimir/alien-skin-blow-up",
-      "section": "rest-of-us",
+      "repo": "Root0ne/gguf-radar",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "Tasihi89/vibe-learning",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "Fanch-hui/agy-lab",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "scrolltide/ai-studio-skill",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "burakgon/OpenScreens",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "atomsprout/vphone-windows",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "Robbyant/lingbot-map-v2",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "hovocope135-tech/DSH-projects",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "agentnativeinc/v2",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "xuliang2024/video-watermark-remover",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "gityuanbao/liuxiaoyan-action",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "Danil0v3s/ui-catalogue",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "JamesDimachkie/make-the-film",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "ldjx7/multi-agent-account-manager",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "3kh0/portal-2",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "sa4hnd/YouDash",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "forguse/ref-to-pptx-skill",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "VivaLaVent/ps5-bazzite-deck",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "VRonGitHub/RustCord",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "smarkyie/NSP-Box",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "MiniMax-AI/MFlashKV",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "Swordpdf/ps5-mvfg",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "Sunghwan0112/spritecast",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "aarush-io/melo",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "cullenwebber/wprs",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "CityPulso/PulsoIcon-Package",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "Tencent-Hunyuan/Hy-Nomas",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "datawhalechina/how-agentic",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "Cindyzhan1/domain-aware-product-research-skill",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "CocoSgt/riemann-hypothesis-lean",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "laravel/go-framework",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "Renakoni/VoiceBag",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "SulphurS16/Regaliant",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "emo666/t2can-lane-change",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "MarkBlah/smsofdeath",
+      "section": "outside-us",
+      "why": "new"
+    },
+    {
+      "repo": "Lilpez/LPZ-Framegen",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "7788dev/PandaTv",
+      "section": "location-unknown",
+      "why": "new"
+    },
+    {
+      "repo": "molly554/whiteboard-ai-tutor",
+      "section": "location-unknown",
       "why": "new"
     }
   ]
