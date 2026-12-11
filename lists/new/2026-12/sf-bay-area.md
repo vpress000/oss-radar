@@ -2,7 +2,7 @@
 
 [← Back to the README](../../../README.md) · Sections: **SF Bay Area** · [Rest of US](rest-of-us.md) · [Outside US](outside-us.md) · [Location unknown](location-unknown.md)
 
-27 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-10.
+27 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-11.
 
 **Categories:** [AI & ML](#ai--ml) (6) · [Developer Tools](#developer-tools) (5) · [Infrastructure & DevOps](#infrastructure--devops) (2) · [Data & Databases](#data--databases) (2) · [Security](#security) (1) · [Web & Frontend](#web--frontend) (2) · [Mobile & Desktop](#mobile--desktop) (4) · [Science & Research](#science--research) (2) · [Hardware & IoT](#hardware--iot) (1) · [Games & Media](#games--media) (2)
 
