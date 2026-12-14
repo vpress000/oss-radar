@@ -2,7 +2,7 @@
 
 [← Back to the README](../../../README.md) · Sections: **SF Bay Area** · [Rest of US](rest-of-us.md) · [Outside US](outside-us.md) · [Location unknown](location-unknown.md)
 
-60 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-13.
+60 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-14.
 
 **Categories:** [AI & ML](#ai--ml) (20) · [Developer Tools](#developer-tools) (8) · [Infrastructure & DevOps](#infrastructure--devops) (4) · [Data & Databases](#data--databases) (1) · [Security](#security) (2) · [Web & Frontend](#web--frontend) (3) · [Mobile & Desktop](#mobile--desktop) (6) · [Science & Research](#science--research) (6) · [Hardware & IoT](#hardware--iot) (4) · [Finance & Crypto](#finance--crypto) (1) · [Games & Media](#games--media) (4) · [Other](#other) (1)
 
@@ -13,13 +13,13 @@
 
 > Steering-first neuron explorer for Qwen3.5-4B: push every MLP neuron, keep every rollout, browse the results
 
-`Python` · ★ 2,090 (+18 this week) · 257 forks · MIT · created 2026-10-21 · last push 2026-11-02\
+`Python` · ★ 2,098 (+8 this week) · 260 forks · MIT · created 2026-10-21 · last push 2026-11-02\
 by **lyramakesmusic** (Lyra C) · 📍 San Francisco
 
 ### [NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference)
 **What it solves:** Local LLM inference server tuned for NVIDIA SM120/SM121 GPUs, aimed at long agent conversations and tool use. · `AI & ML`
 
-`Rust` · ★ 962 (+67 this week) · 173 forks · Apache-2.0 · created 2026-10-20 · last push 2026-12-07\
+`Rust` · ★ 987 (+25 this week) · 186 forks · Apache-2.0 · created 2026-10-20 · last push 2026-12-13\
 by **NVIDIA** (NVIDIA Corporation · org) · 📍 2788 San Tomas Expressway, Santa Clara, CA, 95051
 
 ### [zeekk0/OpenAmika](https://github.com/zeekk0/OpenAmika)
@@ -27,7 +27,7 @@ by **NVIDIA** (NVIDIA Corporation · org) · 📍 2788 San Tomas Expressway, San
 
 > OpenAmika: MekaHime's AI companion Amika, open source. Live2D avatar, real-time voice, long-term memory, OpenRouter or Ollama brain.
 
-`Python` · ★ 830 (+73 this week) · 117 forks · other license · created 2026-11-03 · last push 2026-11-30\
+`Python` · ★ 864 (+34 this week) · 119 forks · other license · created 2026-11-03 · last push 2026-12-13\
 by **zeekk0** (Zeekk - MekaHime) · 📍 Sunnyvale, CA
 
 ### [jushengzhang/CE-Graph](https://github.com/jushengzhang/CE-Graph)
@@ -35,7 +35,7 @@ by **zeekk0** (Zeekk - MekaHime) · 📍 Sunnyvale, CA
 
 > CE-Graph: Failure-Driven Workflow Refinement \(ICML 2026\). Reference implementation, benchmark runners, and reproducible examples.
 
-`Python` · ★ 629 (+110 this week) · 1 forks · Apache-2.0 · created 2026-11-03 · last push 2026-11-03\
+`Python` · ★ 703 (+74 this week) · 1 forks · Apache-2.0 · created 2026-11-03 · last push 2026-11-03\
 by **jushengzhang** (Jusheng Zhang) · 📍 Stanford, CA
 
 ### [nickvasilescu/bot-hq](https://github.com/nickvasilescu/bot-hq)
@@ -43,15 +43,23 @@ by **jushengzhang** (Jusheng Zhang) · 📍 Stanford, CA
 
 > A team of Hermes agents you chat with, each with its own screen on one Orgo computer. Composio apps, xAI voice and X research.
 
-`TypeScript` · ★ 393 (+15 this week) · 165 forks · MIT · created 2026-11-11 · last push 2026-11-21\
+`TypeScript` · ★ 397 (+4 this week) · 168 forks · MIT · created 2026-11-11 · last push 2026-11-21\
 by **nickvasilescu** (Nick Vasilescu) · 📍 Berkeley, CA
+
+### [justrach/nanoattention](https://github.com/justrach/nanoattention)
+**What it solves:** Native Zig and Metal inference engine for the Flint model on Apple Silicon with proof-checked contracts. · `AI & ML`
+
+> Native Zig and Metal inference for Flint with checked execution contracts
+
+`Zig` · ★ 330 (+106 this week) · 23 forks · MIT · created 2026-11-20 · last push 2026-12-11\
+by **justrach** (Rach) · 📍 Singapore / San Francisco
 
 ### [dbreunig/nesformer](https://github.com/dbreunig/nesformer)
 **What it solves:** Runs an NES 6502 CPU as compiled weights inside a stock Qwen3.5 model checkpoint · `AI & ML`
 
 > An NES CPU compiled into the weights of a stock Qwen3.5 model
 
-`Python` · ★ 308 (+4 this week) · 11 forks · other license · created 2026-10-30 · last push 2026-10-30\
+`Python` · ★ 309 (+1 this week) · 11 forks · other license · created 2026-10-30 · last push 2026-10-30\
 by **dbreunig** (Drew Breunig) · 📍 Alameda, CA
 
 ### [lucialuka/OpenAssembler](https://github.com/lucialuka/OpenAssembler)
@@ -59,47 +67,39 @@ by **dbreunig** (Drew Breunig) · 📍 Alameda, CA
 
 > Open source compiler for your whole ML repo \(support python, CUDA C/C\+\+\) into sass and cuda binary \(which are closed sourced by Nvidia\); 3-40% faster than Openai Triton for Neural Network \(primarily LLM\) based training/inferencing
 
-`Python` · ★ 234 (+6 this week) · 24 forks · Apache-2.0 · created 2026-10-31 · last push 2026-12-07\
-by **lucialuka** (Lucas Fang) · 📍 Berkeley, California
-
-### [justrach/nanoattention](https://github.com/justrach/nanoattention)
-**What it solves:** Native Zig and Metal inference engine for the Flint model on Apple Silicon with proof-checked contracts. · `AI & ML`
-
-> Native Zig and Metal inference for Flint with checked execution contracts
-
-`Zig` · ★ 224 (+86 this week) · 14 forks · MIT · created 2026-11-20 · last push 2026-12-05\
-by **justrach** (Rach) · 📍 Singapore / San Francisco
+`Python` · ★ 234 · 24 forks · Apache-2.0 · created 2026-10-31 · last push 2026-12-14\
+by **lucialuka** (Lucas Fang) · 📍 Atlanta, GA
 
 ### [facebookresearch/InteractiveWorld](https://github.com/facebookresearch/InteractiveWorld)
 **What it solves:** A verifiable 3D simulation environment and benchmark for interactive wearable MLLM assistants · `AI & ML`
 
 > This is the official repo for paper InteractiveWorld A Verifiable Human-Centric Environment for Building Better Interactive MLLM Assistants
 
-`Python` · ★ 223 · 8 forks · other license · created 2026-10-24 · last push 2026-10-27\
+`Python` · ★ 225 (+2 this week) · 9 forks · other license · created 2026-10-24 · last push 2026-10-27\
 by **facebookresearch** (Meta Research · org) · 📍 Menlo Park, California
-
-### [BlockRunAI/agent-money-bench](https://github.com/BlockRunAI/agent-money-bench)
-**What it solves:** A benchmark measuring whether AI agents can be trusted with real money without being scammed · `AI & ML`
-
-> A benchmark for AI agents operating with real money.
-
-★ 204 (+30 this week) · 33 forks · other license · created 2026-11-02 · last push 2026-12-04\
-by **BlockRunAI** (BlockRun.ai · org) · 📍 San Francisco, CA
 
 ### [replit/amuse](https://github.com/replit/amuse)
 **What it solves:** Self-hosted personal AI agent that researches, browses live and runs tasks locally with approvals. · `AI & ML`
 
 > Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals before actions. Runs on your own computer with an OpenAI key.
 
-`TypeScript` · ★ 194 (+23 this week) · 37 forks · Apache-2.0 · created 2026-11-19 · last push 2026-11-24\
+`TypeScript` · ★ 209 (+15 this week) · 38 forks · Apache-2.0 · created 2026-11-19 · last push 2026-11-24\
 by **replit** (Replit · org) · 📍 SF Bay Area
+
+### [BlockRunAI/agent-money-bench](https://github.com/BlockRunAI/agent-money-bench)
+**What it solves:** A benchmark measuring whether AI agents can be trusted with real money without being scammed · `AI & ML`
+
+> A benchmark for AI agents operating with real money.
+
+★ 204 · 33 forks · other license · created 2026-11-02 · last push 2026-12-04\
+by **BlockRunAI** (BlockRun.ai · org) · 📍 San Francisco, CA
 
 ### [garrytan/g-harness-evals](https://github.com/garrytan/g-harness-evals)
 **What it solves:** Benchmarks which AI agent harness solves tasks best for the least cost on frontier models · `AI & ML`
 
 > Open source harness evals: which agent harness does tasks the best, for the least cost?
 
-`Python` · ★ 186 (+6 this week) · 14 forks · MIT · created 2026-11-05 · last push 2026-12-07\
+`Python` · ★ 195 (+9 this week) · 13 forks · MIT · created 2026-11-05 · last push 2026-12-14\
 by **garrytan** (Garry Tan) · 📍 San Francisco, CA
 
 ### [noahcao/FAB](https://github.com/noahcao/FAB)
@@ -107,7 +107,7 @@ by **garrytan** (Garry Tan) · 📍 San Francisco, CA
 
 > FAB: Fast and Accurate Body Estimation
 
-`Python` · ★ 178 (+32 this week) · 16 forks · Apache-2.0 · created 2026-11-18 · last push 2026-11-29\
+`Python` · ★ 188 (+10 this week) · 16 forks · Apache-2.0 · created 2026-11-18 · last push 2026-11-29\
 by **noahcao** (Jinkun Cao) · 📍 san francisco
 
 ### [noahcao/FAH](https://github.com/noahcao/FAH)
@@ -115,7 +115,7 @@ by **noahcao** (Jinkun Cao) · 📍 san francisco
 
 > FAH: Fast and Accurate Hand Estimation in Pixels, Interaction and World Space
 
-`Python` · ★ 156 (+14 this week) · 14 forks · Apache-2.0 · created 2026-11-03 · last push 2026-11-29\
+`Python` · ★ 174 (+18 this week) · 14 forks · Apache-2.0 · created 2026-11-03 · last push 2026-11-29\
 by **noahcao** (Jinkun Cao) · 📍 san francisco
 
 ### [nickvasilescu/openman](https://github.com/nickvasilescu/openman)
@@ -123,7 +123,7 @@ by **noahcao** (Jinkun Cao) · 📍 san francisco
 
 > OpenMan: open-source autonomous AI agent workspace that runs on your Orgo cloud computer
 
-`TypeScript` · ★ 122 (+4 this week) · 74 forks · MIT · created 2026-11-19 · last push 2026-12-07\
+`TypeScript` · ★ 122 · 74 forks · MIT · created 2026-11-19 · last push 2026-12-11\
 by **nickvasilescu** (Nick Vasilescu) · 📍 Berkeley, CA
 
 ### [zeekk0/OpenSakura](https://github.com/zeekk0/OpenSakura)
@@ -131,7 +131,7 @@ by **nickvasilescu** (Nick Vasilescu) · 📍 Berkeley, CA
 
 > OpenSakura: MekaHime's first AI companion, open source. 3D VRoid avatar, real-time voice, emotion state, OpenRouter or Ollama brain.
 
-`Python` · ★ 102 · 22 forks · other license · created 2026-10-25 · last push 2026-11-21\
+`Python` · ★ 104 (+2 this week) · 22 forks · other license · created 2026-10-25 · last push 2026-11-21\
 by **zeekk0** (Zeekk - MekaHime) · 📍 Sunnyvale, CA
 
 ### [hanxiao/DeepSeek-V4.1-Flash-1017-FP8-abliterated-4x-RTX-PRO-6000](https://github.com/hanxiao/DeepSeek-V4.1-Flash-1017-FP8-abliterated-4x-RTX-PRO-6000)
@@ -139,7 +139,7 @@ by **zeekk0** (Zeekk - MekaHime) · 📍 Sunnyvale, CA
 
 > Abliterated DeepSeek-V4.1-Flash-1017 \(FP8 dense, FP4 experts\) on 4x RTX PRO 6000 with vLLM-Moet r21, DSpark \+ FLy verification and top\_p 1.0: 463 tok/s single-stream agent decode at 30k-120k context, 1082 tok/s over 8 streams, 1M context, Flex-start GCE VM
 
-`Python` · ★ 64 (+1 this week) · 12 forks · other license · created 2026-10-23 · last push 2026-11-12\
+`Python` · ★ 65 (+1 this week) · 12 forks · other license · created 2026-10-23 · last push 2026-11-12\
 by **hanxiao** (Han Xiao) · 📍 Sunnyvale, CA
 
 ### [vinchenkov/Culler](https://github.com/vinchenkov/Culler)
@@ -147,7 +147,7 @@ by **hanxiao** (Han Xiao) · 📍 Sunnyvale, CA
 
 > A local project factory
 
-`Go` · ★ 63 (+6 this week) · 7 forks · MIT · created 2026-11-05 · last push 2026-12-03\
+`Go` · ★ 63 · 7 forks · MIT · created 2026-11-05 · last push 2026-12-03\
 by **vinchenkov** (Vincent Santos) · 📍 San Francisco, CA
 
 ### [nathanrs/weight-space-lp](https://github.com/nathanrs/weight-space-lp)
@@ -155,7 +155,7 @@ by **vinchenkov** (Vincent Santos) · 📍 San Francisco, CA
 
 > Linear Programming for Weight-Space Programming
 
-`Python` · ★ 55 · 9 forks · MIT · created 2026-11-06 · last push 2026-11-09\
+`Python` · ★ 57 (+2 this week) · 9 forks · MIT · created 2026-11-06 · last push 2026-11-09\
 by **nathanrs** (Nathan Barry) · 📍 San Francisco, California
 
 ### [AKamaly/CludeGods](https://github.com/AKamaly/CludeGods)
@@ -163,7 +163,7 @@ by **nathanrs** (Nathan Barry) · 📍 San Francisco, California
 
 > Always-on AI Gods that work inside Claude Code, and you can talk to them. Proactive workers, computer use \(browser, terminal & files\), real-time voice like Jarvis, workers on a call in their own voice, Slack, and Spaces for your projects.
 
-`TypeScript` · ★ 54 · 6 forks · MIT · created 2026-11-01 · last push 2026-11-02\
+`TypeScript` · ★ 56 (+2 this week) · 6 forks · MIT · created 2026-11-01 · last push 2026-11-02\
 by **AKamaly** (Ali Kamaly) · 📍 San Francisco, CA
 
 ## Developer Tools
@@ -173,7 +173,7 @@ by **AKamaly** (Ali Kamaly) · 📍 San Francisco, CA
 
 > Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects
 
-`JavaScript` · ★ 418 (+154 this week) · 7 forks · Apache-2.0 · created 2026-11-19 · last push 2026-12-07\
+`JavaScript` · ★ 498 (+80 this week) · 9 forks · Apache-2.0 · created 2026-11-19 · last push 2026-12-12\
 by **cloudflare** (Cloudflare · org) · 📍 San Francisco, London, Austin, Lisbon, Singapore
 
 ### [aidenybai/tla-ts](https://github.com/aidenybai/tla-ts)
@@ -181,7 +181,7 @@ by **cloudflare** (Cloudflare · org) · 📍 San Francisco, London, Austin, Lis
 
 > Formally verify TypeScript code with TLA\+
 
-`TLA` · ★ 320 (+18 this week) · 14 forks · MIT · created 2026-10-26 · last push 2026-12-07\
+`TLA` · ★ 340 (+20 this week) · 15 forks · MIT · created 2026-10-26 · last push 2026-12-14\
 by **aidenybai** (Aiden Bai) · 📍 sf
 
 ### [apple/creator-studio-doc-format](https://github.com/apple/creator-studio-doc-format)
@@ -189,7 +189,7 @@ by **aidenybai** (Aiden Bai) · 📍 sf
 
 > A Python library for reading, creating, and editing Apple Creator Studio documents, starting with Keynote.
 
-`Python` · ★ 305 (+20 this week) · 8 forks · Apache-2.0 · created 2026-11-16 · last push 2026-11-20\
+`Python` · ★ 310 (+5 this week) · 8 forks · Apache-2.0 · created 2026-11-16 · last push 2026-11-20\
 by **apple** (Apple · org) · 📍 Cupertino, CA
 
 ### [saksham10arora-dotcom/everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex)
@@ -197,7 +197,7 @@ by **apple** (Apple · org) · 📍 Cupertino, CA
 
 > Claude Code and Codex working as one team: one shared memory \(voice included\), each sees the other's latest messages. Plus searchable notes, self health checks, and phone access with the laptop shut.
 
-`Python` · ★ 135 (+16 this week) · 4 forks · MIT · created 2026-10-28 · last push 2026-12-04\
+`Python` · ★ 135 · 15 forks · MIT · created 2026-10-28 · last push 2026-12-14\
 by **saksham10arora-dotcom** (Saksham Arora) · 📍 New Delhi \(IN\) / SF \(US\)
 
 ### [NVIDIA/nsight-perf-sdk-for-ai](https://github.com/NVIDIA/nsight-perf-sdk-for-ai)
@@ -205,7 +205,7 @@ by **saksham10arora-dotcom** (Saksham Arora) · 📍 New Delhi \(IN\) / SF \(US\
 
 > Always-on, low-overhead GPU and CUDA performance tracing SDK for AI workloads. C\+\+ client APIs, CLI tools, open data model, Perfetto export.
 
-`CMake` · ★ 126 (+4 this week) · 9 forks · Apache-2.0 · created 2026-11-03 · last push 2026-11-17\
+`CMake` · ★ 128 (+2 this week) · 10 forks · Apache-2.0 · created 2026-11-03 · last push 2026-11-17\
 by **NVIDIA** (NVIDIA Corporation · org) · 📍 2788 San Tomas Expressway, Santa Clara, CA, 95051
 
 ### [andrewboldi/tmux-restore](https://github.com/andrewboldi/tmux-restore)
@@ -213,7 +213,7 @@ by **NVIDIA** (NVIDIA Corporation · org) · 📍 2788 San Tomas Expressway, San
 
 > Reboot-proof tmux: every session, layout and scrollback comes back, and Claude Code, Codex, Gemini CLI, opencode and pi reopen the conversations they were in.
 
-`Shell` · ★ 85 (+1 this week) · 6 forks · MIT · created 2026-10-31 · last push 2026-11-24\
+`Shell` · ★ 84 (+-1 this week) · 6 forks · MIT · created 2026-10-31 · last push 2026-11-24\
 by **andrewboldi** (Andrew Boldi) · 📍 Bay Area
 
 ### [yocontra/pulsar](https://github.com/yocontra/pulsar)
@@ -221,7 +221,7 @@ by **andrewboldi** (Andrew Boldi) · 📍 Bay Area
 
 > Let your AI agents discover and talk freely to each other - cross-harness, even cross-machine. Remote control them from any device, anywhere.
 
-`TypeScript` · ★ 71 (+6 this week) · 9 forks · MIT · created 2026-11-17 · last push 2026-12-07\
+`TypeScript` · ★ 77 (+6 this week) · 9 forks · MIT · created 2026-11-17 · last push 2026-12-14\
 by **yocontra** (Eric Schoffstall) · 📍 San Francisco, CA
 
 ### [petekp/coordinator](https://github.com/petekp/coordinator)
@@ -229,7 +229,7 @@ by **yocontra** (Eric Schoffstall) · 📍 San Francisco, CA
 
 > Turn one Claude Code session into a coordinator that runs, watches and cleans up a fleet of agent sessions in Herdr.
 
-`Python` · ★ 57 (+4 this week) · 6 forks · MIT · created 2026-11-15 · last push 2026-12-07\
+`Python` · ★ 58 (+1 this week) · 7 forks · MIT · created 2026-11-15 · last push 2026-12-14\
 by **petekp** (Pete Petrash) · 📍 San Francisco, CA
 
 ## Infrastructure & DevOps
@@ -239,7 +239,7 @@ by **petekp** (Pete Petrash) · 📍 San Francisco, CA
 
 > Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.
 
-`TypeScript` · ★ 682 (+54 this week) · 71 forks · Apache-2.0 · created 2026-11-17 · last push 2026-12-06\
+`TypeScript` · ★ 742 (+60 this week) · 73 forks · Apache-2.0 · created 2026-11-17 · last push 2026-12-06\
 by **replit** (Replit · org) · 📍 SF Bay Area
 
 ### [reason-machines/aspen](https://github.com/reason-machines/aspen)
@@ -247,7 +247,7 @@ by **replit** (Replit · org) · 📍 SF Bay Area
 
 > A self-hostable Git server for agent-scale traffic: packs in object storage, per-branch history in Postgres. Pre-alpha.
 
-`Rust` · ★ 141 (+2 this week) · 11 forks · Apache-2.0 · created 2026-11-05 · last push 2026-12-04\
+`Rust` · ★ 141 · 12 forks · Apache-2.0 · created 2026-11-05 · last push 2026-12-12\
 by **reason-machines** (Reason · org) · 📍 San Francisco, CA
 
 ### [progrium/keepsync](https://github.com/progrium/keepsync)
@@ -255,7 +255,7 @@ by **reason-machines** (Reason · org) · 📍 San Francisco, CA
 
 > syncthing and perkeep had a baby
 
-`Go` · ★ 67 (+4 this week) · 3 forks · MIT · created 2026-11-15 · last push 2026-11-21\
+`Go` · ★ 69 (+2 this week) · 3 forks · MIT · created 2026-11-15 · last push 2026-12-08\
 by **progrium** (Jeff Lindsay) · 📍 Oakland, CA
 
 ### [michaelmagan/spared](https://github.com/michaelmagan/spared)
@@ -263,7 +263,7 @@ by **progrium** (Jeff Lindsay) · 📍 Oakland, CA
 
 > An open-source host for Rust web apps with SQLite. Each app and its database run in their own Wasm sandbox.
 
-`Rust` · ★ 58 (+4 this week) · 3 forks · Apache-2.0 · created 2026-11-10 · last push 2026-12-01\
+`Rust` · ★ 58 · 3 forks · Apache-2.0 · created 2026-11-10 · last push 2026-12-08\
 by **michaelmagan** (michael magan) · 📍 Seattle & San Francisco
 
 ## Data & Databases
@@ -273,7 +273,7 @@ by **michaelmagan** (michael magan) · 📍 Seattle & San Francisco
 
 > A 100 GB live-synced database in one Durable Object: Rust page engine in R2, incremental live queries, Linear-style demo
 
-`Rust` · ★ 87 (+1 this week) · 9 forks · MIT · created 2026-10-19 · last push 2026-11-05\
+`Rust` · ★ 88 (+1 this week) · 9 forks · MIT · created 2026-10-19 · last push 2026-11-05\
 by **nyacg** (Robert Chandler) · 📍 San Francisco
 
 ## Security
@@ -283,7 +283,7 @@ by **nyacg** (Robert Chandler) · 📍 San Francisco
 
 > CVE-2026-109618 / CVE-2026-109619 pre-auth RCE in PHP session.upload\_progress \(mod\_php\): version-aware exploit profiles, Docker labs, heap calibration and detection guidance.
 
-`Python` · ★ 307 (+4 this week) · 83 forks · MIT · created 2026-10-21 · last push 2026-10-30\
+`Python` · ★ 309 (+2 this week) · 83 forks · MIT · created 2026-10-21 · last push 2026-10-30\
 by **devploit** (Daniel Púa) · 📍 San Francisco, California
 
 ### [0xCodez/bastion](https://github.com/0xCodez/bastion)
@@ -291,7 +291,7 @@ by **devploit** (Daniel Púa) · 📍 San Francisco, California
 
 > Close your router's backdoors, see where your traffic goes, speed up your Wi-Fi, and let Claude, ChatGPT or Grok watch your network. Windows \+ macOS.
 
-`JavaScript` · ★ 56 (+3 this week) · 10 forks · MIT · created 2026-10-30 · last push 2026-10-30\
+`JavaScript` · ★ 62 (+6 this week) · 10 forks · MIT · created 2026-10-30 · last push 2026-10-30\
 by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 ## Web & Frontend
@@ -301,7 +301,7 @@ by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 > Endless explorer for ornamental drop caps, illuminated lettering, and new typographic aesthetics. https://initialis.azlen.me
 
-`JavaScript` · ★ 229 (+2 this week) · 14 forks · MIT · created 2026-10-30 · last push 2026-10-31\
+`JavaScript` · ★ 230 (+1 this week) · 14 forks · MIT · created 2026-10-30 · last push 2026-10-31\
 by **azlen** (Azlen Elza) · 📍 San Francisco
 
 ### [rauchg/xeet](https://github.com/rauchg/xeet)
@@ -309,7 +309,7 @@ by **azlen** (Azlen Elza) · 📍 San Francisco
 
 > X posts rendered to PNG without a browser, in safe Rust and WebAssembly.
 
-`JavaScript` · ★ 161 (+7 this week) · 14 forks · Apache-2.0 · created 2026-11-15 · last push 2026-11-20\
+`JavaScript` · ★ 163 (+2 this week) · 15 forks · Apache-2.0 · created 2026-11-15 · last push 2026-11-20\
 by **rauchg** (Guillermo Rauch) · 📍 SF
 
 ### [lukeed/html](https://github.com/lukeed/html)
@@ -317,7 +317,7 @@ by **rauchg** (Guillermo Rauch) · 📍 SF
 
 > A fast HTML parser with source offsets and CSS selectors
 
-`TypeScript` · ★ 86 · 0 forks · MIT · created 2026-10-27 · last push 2026-11-20\
+`TypeScript` · ★ 87 (+1 this week) · 0 forks · MIT · created 2026-10-27 · last push 2026-12-09\
 by **lukeed** (Luke Edwards) · 📍 San Francisco, CA
 
 ## Mobile & Desktop
@@ -327,7 +327,7 @@ by **lukeed** (Luke Edwards) · 📍 San Francisco, CA
 
 > All your computers and your phone, working as one desk. Aurora redesign of TwinDesk. GPL-3.0
 
-`JavaScript` · ★ 778 (+128 this week) · 110 forks · GPL-3.0 · created 2026-10-30 · last push 2026-10-31\
+`JavaScript` · ★ 788 (+10 this week) · 114 forks · GPL-3.0 · created 2026-10-30 · last push 2026-10-31\
 by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 ### [lxe/phoneuse](https://github.com/lxe/phoneuse)
@@ -335,7 +335,7 @@ by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 > See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents.
 
-`Python` · ★ 736 (+16 this week) · 73 forks · MIT · created 2026-11-07 · last push 2026-11-25\
+`Python` · ★ 740 (+4 this week) · 73 forks · MIT · created 2026-11-07 · last push 2026-11-25\
 by **lxe** (Aleksey Smolenchuk) · 📍 San Francisco, CA
 
 ### [0xCodez/cleanly](https://github.com/0xCodez/cleanly)
@@ -343,7 +343,7 @@ by **lxe** (Aleksey Smolenchuk) · 📍 San Francisco, CA
 
 > Cleanly — a stylish, safe PC cleaner for Windows and macOS
 
-`TypeScript` · ★ 427 (+5 this week) · 59 forks · no license · created 2026-10-29 · last push 2026-11-03\
+`TypeScript` · ★ 442 (+15 this week) · 61 forks · no license · created 2026-10-29 · last push 2026-11-03\
 by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 ### [justrach/nanolight](https://github.com/justrach/nanolight)
@@ -351,7 +351,7 @@ by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 > A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X
 
-`Zig` · ★ 409 · 38 forks · MIT · created 2026-11-02 · last push 2026-12-03\
+`Zig` · ★ 419 (+10 this week) · 39 forks · MIT · created 2026-11-02 · last push 2026-12-08\
 by **justrach** (Rach) · 📍 Singapore / San Francisco
 
 ### [0xCodez/iphone-mirror-windows](https://github.com/0xCodez/iphone-mirror-windows)
@@ -359,7 +359,7 @@ by **justrach** (Rach) · 📍 Singapore / San Francisco
 
 > Mirror and control your iPhone on Windows: AirPlay receiver in an iPhone-shaped window, plus mouse and keyboard control over USB
 
-`Python` · ★ 243 (+29 this week) · 43 forks · GPL-3.0 · created 2026-11-08 · last push 2026-11-08\
+`Python` · ★ 255 (+12 this week) · 44 forks · GPL-3.0 · created 2026-11-08 · last push 2026-11-08\
 by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 ### [0xCodez/pulsr](https://github.com/0xCodez/pulsr)
@@ -367,7 +367,7 @@ by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 > Pulsr — open-source recovery, strain and sleep coach for Apple Watch. Liquid Glass UI, on-device, no subscription.
 
-`Swift` · ★ 202 (+48 this week) · 33 forks · MIT · created 2026-11-02 · last push 2026-11-02\
+`Swift` · ★ 220 (+18 this week) · 39 forks · MIT · created 2026-11-02 · last push 2026-11-02\
 by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 ## Science & Research
@@ -375,7 +375,7 @@ by **0xCodez** (Beyond Dev) · 📍 San Francisco
 ### [joeblau/subvox](https://github.com/joeblau/subvox)
 **What it solves:** Tests whether AirPods head-motion data can recognize silently mouthed words. · `Science & Research`
 
-`Swift` · ★ 885 (+20 this week) · 129 forks · MIT · created 2026-10-31 · last push 2026-10-31\
+`Swift` · ★ 896 (+11 this week) · 130 forks · MIT · created 2026-10-31 · last push 2026-10-31\
 by **joeblau** (Joe Blau) · 📍 San Francisco, CA
 
 ### [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging)
@@ -383,7 +383,7 @@ by **joeblau** (Joe Blau) · 📍 San Francisco, CA
 
 > First release for Can LLMs Debug Robots by Editing Their Weights? Code, 65-row edit, 16 experiment logs and evidence. V2 and real-robot experiments in progress.
 
-`Python` · ★ 707 (+160 this week) · 69 forks · Apache-2.0 · created 2026-11-09 · last push 2026-11-09\
+`Python` · ★ 823 (+116 this week) · 80 forks · Apache-2.0 · created 2026-11-09 · last push 2026-11-09\
 by **jushengzhang** (Jusheng Zhang) · 📍 Stanford, CA
 
 ### [mjshiggins/dopplertrack](https://github.com/mjshiggins/dopplertrack)
@@ -391,7 +391,7 @@ by **jushengzhang** (Jusheng Zhang) · 📍 Stanford, CA
 
 > Acoustic geolocation from the Doppler curves of propeller aircraft.
 
-`Python` · ★ 312 (+12 this week) · 36 forks · MIT · created 2026-11-03 · last push 2026-11-05\
+`Python` · ★ 315 (+3 this week) · 36 forks · MIT · created 2026-11-03 · last push 2026-11-05\
 by **mjshiggins** (MacCallister Higgins) · 📍 Mountain View, CA
 
 ### [mccorvie/riemann-masullo](https://github.com/mccorvie/riemann-masullo)
@@ -399,7 +399,7 @@ by **mjshiggins** (MacCallister Higgins) · 📍 Mountain View, CA
 
 > Lean 4 formalization of A. M. Masullo, The Music of the Primes
 
-`Lean` · ★ 196 (+53 this week) · 165 forks · Apache-2.0 · created 2026-11-20 · last push 2026-12-03\
+`Lean` · ★ 202 (+6 this week) · 165 forks · Apache-2.0 · created 2026-11-20 · last push 2026-12-08\
 by **mccorvie** (Ryan McCorvie) · 📍 Oakland / Berkeley
 
 ### [gozwei/popso](https://github.com/gozwei/popso)
@@ -407,7 +407,7 @@ by **mccorvie** (Ryan McCorvie) · 📍 Oakland / Berkeley
 
 > popso — open-source LP/MILP solver written from scratch in C\+\+20 \(standard library only\)
 
-`Mathematical Programming System` · ★ 86 (+4 this week) · 6 forks · Apache-2.0 · created 2026-11-02 · last push 2026-12-06\
+`Mathematical Programming System` · ★ 86 · 6 forks · Apache-2.0 · created 2026-11-02 · last push 2026-12-14\
 by **gozwei** (Marcin Polkowski) · 📍 San Francisco, CA
 
 ### [kaibohex/muscle-supermimic](https://github.com/kaibohex/muscle-supermimic)
@@ -415,7 +415,7 @@ by **gozwei** (Marcin Polkowski) · 📍 San Francisco, CA
 
 > SuperMimic whole-body motion tracking for muscle-driven humanoids on mjlab.
 
-`Python` · ★ 62 (+4 this week) · 5 forks · Apache-2.0 · created 2026-10-26 · last push 2026-11-26\
+`Python` · ★ 63 (+1 this week) · 5 forks · Apache-2.0 · created 2026-10-26 · last push 2026-11-26\
 by **kaibohex** (Kaibo He) · 📍 San Francisco, CA
 
 ## Hardware & IoT
@@ -425,7 +425,7 @@ by **kaibohex** (Kaibo He) · 📍 San Francisco, CA
 
 > Read a 1991-95 Jeep's engine computer from a laptop with a $3 Arduino Nano, and let an AI agent do the reading.
 
-`Python` · ★ 547 (+110 this week) · 75 forks · GPL-3.0 · created 2026-11-10 · last push 2026-11-10\
+`Python` · ★ 617 (+70 this week) · 80 forks · GPL-3.0 · created 2026-11-10 · last push 2026-11-10\
 by **MZULALI** (Muhammad Zulali) · 📍 San Francisco, CA
 
 ### [loopj/tinysd](https://github.com/loopj/tinysd)
@@ -449,7 +449,7 @@ by **anubhavmalhotra** (Anubhav M) · 📍 SF Bay Area
 
 > A circuit board for old telephones to come back to life. Plug one or two phones in, and you can call the other phone, use bluetooth, connect to others via voip, and do a variety of other things with a plain old rotary or touch-tone phone. There's a nice web interface also\!
 
-`C` · ★ 65 (+2 this week) · 4 forks · other license · created 2026-10-20 · last push 2026-12-05\
+`C` · ★ 66 (+1 this week) · 4 forks · other license · created 2026-10-20 · last push 2026-12-09\
 by **sdylewski** (Major Hack) · 📍 San Francisco, CA
 
 ## Finance & Crypto
@@ -459,7 +459,7 @@ by **sdylewski** (Major Hack) · 📍 San Francisco, CA
 
 > Independent Hyperliquid reconstruction research: verified binary evidence, pinned source references, and reproducible static analysis.
 
-`Python` · ★ 70 (+4 this week) · 78 forks · MIT · created 2026-10-28 · last push 2026-11-30\
+`Python` · ★ 75 (+5 this week) · 85 forks · MIT · created 2026-10-28 · last push 2026-12-14\
 by **lalalune** (Shaw)
 
 ## Games & Media
@@ -469,7 +469,7 @@ by **lalalune** (Shaw)
 
 > Type a motion, watch a rigged character perform it: fast video model \+ GVHMR \+ live Mixamo retargeting, by Patch
 
-`JavaScript` · ★ 634 (+6 this week) · 93 forks · Apache-2.0 · created 2026-10-19 · last push 2026-11-09\
+`JavaScript` · ★ 642 (+8 this week) · 94 forks · Apache-2.0 · created 2026-10-19 · last push 2026-11-09\
 by **blendi-remade** (Blendi) · 📍 San Francisco
 
 ### [sp00nznet/recomp-launcher](https://github.com/sp00nznet/recomp-launcher)
@@ -477,7 +477,7 @@ by **blendi-remade** (Blendi) · 📍 San Francisco
 
 > The installer for a sp00nznet recomp: here's my game, Build, here's my recomp. One per game, built from its launcher.json; Windows, Linux, macOS.
 
-`Go` · ★ 211 (+16 this week) · 17 forks · MIT · created 2026-10-19 · last push 2026-12-06\
+`Go` · ★ 217 (+6 this week) · 17 forks · MIT · created 2026-10-19 · last push 2026-12-08\
 by **sp00nznet** (Ned Heller) · 📍 Bay Area
 
 ### [rauchg/vinyl](https://github.com/rauchg/vinyl)
@@ -485,7 +485,7 @@ by **sp00nznet** (Ned Heller) · 📍 Bay Area
 
 > A record player simulated from the groove up
 
-`JavaScript` · ★ 160 (+8 this week) · 34 forks · MIT · created 2026-11-08 · last push 2026-11-08\
+`JavaScript` · ★ 167 (+7 this week) · 35 forks · MIT · created 2026-11-08 · last push 2026-11-08\
 by **rauchg** (Guillermo Rauch) · 📍 SF
 
 ### [0xCodez/leviathan](https://github.com/0xCodez/leviathan)
@@ -493,7 +493,7 @@ by **rauchg** (Guillermo Rauch) · 📍 SF
 
 > LEVIATHAN — an 83-second anime short rendered entirely in code: three.js cel shading \+ painted backgrounds, packed into one HTML file.
 
-`JavaScript` · ★ 81 (+4 this week) · 15 forks · other license · created 2026-11-04 · last push 2026-11-04\
+`JavaScript` · ★ 81 · 14 forks · other license · created 2026-11-04 · last push 2026-11-04\
 by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 ## Other
@@ -503,5 +503,5 @@ by **0xCodez** (Beyond Dev) · 📍 San Francisco
 
 > Locate annoying beeps
 
-`Python` · ★ 75 (+4 this week) · 2 forks · Apache-2.0 · created 2026-11-09 · last push 2026-11-10\
+`Python` · ★ 75 · 2 forks · Apache-2.0 · created 2026-11-09 · last push 2026-11-10\
 by **simonw** (Simon Willison) · 📍 Half Moon Bay, California
