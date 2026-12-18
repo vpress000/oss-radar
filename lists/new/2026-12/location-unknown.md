@@ -2,9 +2,9 @@
 
 [← Back to the README](../../../README.md) · Sections: [SF Bay Area](sf-bay-area.md) · [Rest of US](rest-of-us.md) · [Outside US](outside-us.md) · **Location unknown**
 
-46 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-17.
+138 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-18.
 
-**Categories:** [AI & ML](#ai--ml) (9) · [Developer Tools](#developer-tools) (8) · [Infrastructure & DevOps](#infrastructure--devops) (1) · [Security](#security) (1) · [Web & Frontend](#web--frontend) (1) · [Mobile & Desktop](#mobile--desktop) (10) · [Science & Research](#science--research) (2) · [Hardware & IoT](#hardware--iot) (3) · [Finance & Crypto](#finance--crypto) (1) · [Games & Media](#games--media) (9) · [Other](#other) (1)
+**Categories:** [AI & ML](#ai--ml) (32) · [Developer Tools](#developer-tools) (26) · [Infrastructure & DevOps](#infrastructure--devops) (6) · [Data & Databases](#data--databases) (1) · [Security](#security) (5) · [Web & Frontend](#web--frontend) (10) · [Mobile & Desktop](#mobile--desktop) (25) · [Science & Research](#science--research) (5) · [Hardware & IoT](#hardware--iot) (7) · [Finance & Crypto](#finance--crypto) (3) · [Games & Media](#games--media) (16) · [Other](#other) (2)
 
 ## AI & ML
 
@@ -15,6 +15,22 @@
 
 `Assembly` · ★ 7,786 (+1,306 this week) · 1,170 forks · MIT · created 2026-11-25 · last push 2026-12-14\
 by **alesha-pro** (Alexey Fateev)
+
+### [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+**What it solves:** Detects device hardware, picks a fitting local uncensored LLM, and installs and tunes it in Ollama. · `AI & ML`
+
+> Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+
+`Python` · ★ 6,439 · 659 forks · MIT · created 2026-12-10 · last push 2026-12-14\
+by **51bodila** (bodila)
+
+### [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)
+**What it solves:** vLLM-based LLM inference engine with custom NKI kernels for serving large MoE models on AWS Trainium. · `AI & ML`
+
+> Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
+
+`Python` · ★ 3,471 · 1,805 forks · Apache-2.0 · created 2026-12-05 · last push 2026-12-14\
+by **Covex-Code** (Covex Code · org)
 
 ### [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
 **What it solves:** Records the screen and voice and turns recordings or videos into transcripts and screenshots for AI agents. · `AI & ML`
@@ -31,6 +47,14 @@ by **clipy-recorder** (Clipy · org)
 
 `Python` · ★ 2,992 (+-563 this week) · 374 forks · MIT · created 2026-11-13 · last push 2026-12-09\
 by **opensetlabs** (Open Set Labs · org)
+
+### [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
+**What it solves:** Generates whole songs from text locally, streaming faster than playback on consumer hardware · `AI & ML`
+
+> ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C\+\+.
+
+`Python` · ★ 2,186 · 174 forks · Apache-2.0 · created 2026-12-11 · last push 2026-12-14\
+by **ACE-Music** (ACE Music · org)
 
 ### [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2)
 **What it solves:** Open generalist agent that plays full AAA games in real time on a consumer GPU. · `AI & ML`
@@ -54,6 +78,22 @@ by **sfumato-ai** (sfumato · org)
 `HTML` · ★ 1,968 (+739 this week) · 226 forks · MIT · created 2026-11-11 · last push 2026-12-14\
 by **Aaryan1524** (Aaryan)
 
+### [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3)
+**What it solves:** Real-time avatar animation and video editing with open-weight models and inference code · `AI & ML`
+
+> The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.
+
+`Python` · ★ 1,668 · 212 forks · other license · created 2026-12-07 · last push 2026-12-10\
+by **shengshu-ai** (GensPI · org)
+
+### [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)
+**What it solves:** Lets AI agents control Blender through a fast Rust MCP server with typed, transactional tools. · `AI & ML`
+
+> Blender MCP, in Rust. 20x faster tool calls.
+
+`Rust` · ★ 1,435 (+1,076 this week) · 108 forks · Apache-2.0 · created 2026-12-03 · last push 2026-12-14\
+by **EL4CTEO**
+
 ### [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo)
 **What it solves:** Agent skill that audits how AI assistants recommend your product and drafts fixes. · `AI & ML`
 
@@ -75,6 +115,146 @@ by **sous-labs** (org)
 
 `TypeScript` · ★ 1,220 (+409 this week) · 222 forks · MIT · created 2026-11-19 · last push 2026-12-14\
 by **infinitary-labs** (Infinitary Labs · org)
+
+### [xuliang2024/video-watermark-remover](https://github.com/xuliang2024/video-watermark-remover)
+**What it solves:** Removes video watermarks and hardcoded subtitles and does multilingual dubbing via inpainting · `AI & ML`
+
+> 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 \| AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hoste…
+
+`TypeScript` · ★ 1,094 (+393 this week) · 131 forks · Apache-2.0 · created 2026-11-24 · last push 2026-11-30\
+by **xuliang2024** (litter jump)
+
+### [Tasihi89/vibe-learning](https://github.com/Tasihi89/vibe-learning)
+**What it solves:** AI answers questions by drawing explanatory diagrams locally via your own Claude Code · `AI & ML`
+
+> 问一句，AI 边讲边画一张图讲给你听。在你自己的 Mac 上运行，用你自己的 Claude Code。
+
+`HTML` · ★ 912 (+180 this week) · 117 forks · MIT · created 2026-11-18 · last push 2026-11-21\
+by **Tasihi89** (Tasihi)
+
+### [ldjx7/multi-agent-account-manager](https://github.com/ldjx7/multi-agent-account-manager)
+**What it solves:** Cross-platform desktop and mobile app that isolates multiple AI assistant accounts and runs group chats across agents. · `AI & ML`
+
+`Rust` · ★ 899 (+224 this week) · 258 forks · Apache-2.0 · created 2026-11-18 · last push 2026-12-10\
+by **ldjx7** (ldjx)
+
+### [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win)
+**What it solves:** Windows AI agent that controls apps, files and Chrome, with Docker isolation and Telegram task input. · `AI & ML`
+
+> Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.
+
+`Python` · ★ 828 (+70 this week) · 9 forks · Apache-2.0 · created 2026-12-03 · last push 2026-12-07\
+by **sarvarbekabdupattoyev** (Sarvarbek)
+
+### [Renakoni/VoiceBag](https://github.com/Renakoni/VoiceBag)
+**What it solves:** Runs several open TTS and voice-cloning models offline on Android with GPU and NPU acceleration. · `AI & ML`
+
+> VoiceBag— 最好用的 Android 离线多模型 TTS 与音色克隆（误），支持 GPU/NPU 加速 \| Offline multi-model TTS & voice cloning on Android with GPU/NPU acceleration.
+
+`Kotlin` · ★ 803 (+193 this week) · 51 forks · AGPL-3.0 · created 2026-11-14 · last push 2026-12-06\
+by **Renakoni** (Sec)
+
+### [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects)
+**What it solves:** DeepSeek Harness plugin that splits a stated goal into tasks and manages each task's context and runs. · `AI & ML`
+
+> 探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.
+
+`JavaScript` · ★ 798 (+88 this week) · 24 forks · MIT · created 2026-11-17 · last push 2026-12-14\
+by **hovocope135-tech**
+
+### [blotato/contentskills](https://github.com/blotato/contentskills)
+**What it solves:** Lets AI agents script, edit and render short vertical videos locally, with a review web app. · `AI & ML`
+
+> Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000\+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.
+
+`JavaScript` · ★ 779 (+252 this week) · 192 forks · MIT · created 2026-11-21 · last push 2026-12-14\
+by **blotato** (org)
+
+### [Robbyant/lingbot-map-v2](https://github.com/Robbyant/lingbot-map-v2)
+**What it solves:** Streaming 3D reconstruction that predicts camera poses and dense geometry from RGB video. · `AI & ML`
+
+> LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction
+
+`Python` · ★ 769 (+58 this week) · 32 forks · other license · created 2026-11-26 · last push 2026-12-03\
+by **Robbyant** (org)
+
+### [weightspacelabs/theta](https://github.com/weightspacelabs/theta)
+**What it solves:** Encodes neural network weights into a latent space and decodes them back into working models. · `AI & ML`
+
+> Theta - a foundation model of neural networks
+
+`Python` · ★ 745 · 84 forks · MIT · created 2026-12-08 · last push 2026-12-11\
+by **weightspacelabs** (Weight Space Labs · org)
+
+### [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet)
+**What it solves:** Speeds up DPDFNet speech denoising on CPUs through graph optimization and batching. · `AI & ML`
+
+> Cut CPU usage by up to 82%-84% \(5.6x-6.4x faster\) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement
+
+`Python` · ★ 729 (+449 this week) · 59 forks · Apache-2.0 · created 2026-12-05 · last push 2026-12-10\
+by **suyash-singh101** (Suyash Singh)
+
+### [Cindyzhan1/domain-aware-product-research-skill](https://github.com/Cindyzhan1/domain-aware-product-research-skill)
+**What it solves:** Agent skill that helps designers find features, rules and edge cases in unfamiliar domains. · `AI & ML`
+
+> An open-source AI research partner for discovering hidden UX features, behaviours, and edge cases in unfamiliar domains.
+
+`CSS` · ★ 704 (+79 this week) · 75 forks · MIT · created 2026-11-19 · last push 2026-11-20\
+by **Cindyzhan1**
+
+### [Lcixs/BWM-Forge](https://github.com/Lcixs/BWM-Forge)
+**What it solves:** Generates controllable robot videos by having an agent write Blender scenes, then rendering realistic video. · `AI & ML`
+
+`Python` · ★ 674 (+143 this week) · 1 forks · Apache-2.0 · created 2026-11-11 · last push 2026-11-20\
+by **Lcixs**
+
+### [hokindeng/omni-reason](https://github.com/hokindeng/omni-reason)
+**What it solves:** General video model, dataset and benchmark that solve many computer vision tasks with video answers. · `AI & ML`
+
+> Omni-Reason: one video model, 300\+ computer vision tasks
+
+`Python` · ★ 667 (+304 this week) · 26 forks · Apache-2.0 · created 2026-11-25 · last push 2026-12-09\
+by **hokindeng** (Hokin Deng)
+
+### [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA)
+**What it solves:** Open pipeline, data and checkpoints for training real-time robot-use agents with SFT and RL. · `AI & ML`
+
+> Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+
+`Python` · ★ 666 · 36 forks · Apache-2.0 · created 2026-12-03 · last push 2026-12-14\
+by **roboterax** (RobotEra TECHNOLOGY CO.,LTD. · org)
+
+### [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia)
+**What it solves:** Single-binary C\+\+/CUDA LLM inference engine with high throughput and no Python runtime. · `AI & ML`
+
+> Bare-metal C\+\+20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat \(906 tok/s code DFlash2, 787 tok/s Native MTP\), 1M context \+ Vision on one 24 GiB GPU, zero Python
+
+`C\+\+` · ★ 619 · 75 forks · other license · created 2026-12-02 · last push 2026-12-14\
+by **sfumato-ai** (sfumato · org)
+
+### [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin)
+**What it solves:** Agent skills and scripts for building robotics workflows across simulation and real robots. · `AI & ML`
+
+> GDM Robotics Skills for agentic robotics workflows across simulation and real robots.
+
+`Python` · ★ 572 (+44 this week) · 53 forks · Apache-2.0 · created 2026-11-16 · last push 2026-12-14\
+by **google-deepmind** (Google DeepMind · org)
+
+### [jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen)
+**What it solves:** Experiment looping Qwen internally to reason more concisely, with weights and benchmarks. · `AI & ML`
+
+> Looped Qwen3.8 MLX experiment, benchmark evidence, and reproduction handoff
+
+`Python` · ★ 562 (+62 this week) · 66 forks · MIT · created 2026-11-24 · last push 2026-12-10\
+by **jasontitus** (Jason Titus)
+
+### [vovanphuc/HarmoChrono](https://github.com/vovanphuc/HarmoChrono)
+**What it solves:** Real-time streaming voice isolation and source separation running on CPU, WebGPU or WASM. · `AI & ML`
+
+> 48 kHz real-time streaming Voice Isolator \(\< 9 ms on CPU, zero PyTorch, pure Opset-17 ONNX, WebGPU/WASM\)
+
+`Python` · ★ 561 · 79 forks · other license · created 2026-12-07 · last push 2026-12-13\
+by **vovanphuc** (Vo Van Phuc)
 
 ## Developer Tools
 
@@ -110,6 +290,22 @@ by **RMvdesi**
 `Rust` · ★ 3,929 (+1,172 this week) · 220 forks · Apache-2.0 · created 2026-12-01 · last push 2026-12-01\
 by **openai** (OpenAI · org)
 
+### [anshpay/simbox](https://github.com/anshpay/simbox)
+**What it solves:** Orchestrates mobile app builds and test comparisons across Linux and Mac workers, including Apple simulators on Linux. · `Developer Tools`
+
+> Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+
+`Python` · ★ 3,241 · 300 forks · MIT · created 2026-12-08 · last push 2026-12-14\
+by **anshpay** (Ansh)
+
+### [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote)
+**What it solves:** Combines notes, canvas, databases and real Office file editing in one collaborative AI workspace · `Developer Tools`
+
+> There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office \(5k\+ stars on…
+
+`TypeScript` · ★ 2,835 · 251 forks · AGPL-3.0 · created 2026-12-02 · last push 2026-12-12\
+by **mrnote-ai**
+
 ### [laravel/go](https://github.com/laravel/go)
 **What it solves:** Full-stack web framework for Go in the Laravel ecosystem · `Developer Tools`
 
@@ -117,6 +313,14 @@ by **openai** (OpenAI · org)
 
 `TypeScript` · ★ 2,196 (+430 this week) · 91 forks · MIT · created 2026-11-10 · last push 2026-12-12\
 by **laravel** (Laravel · org)
+
+### [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)
+**What it solves:** Speeds up AI coding agents on Windows via a persistent command runner and MCP server · `Developer Tools`
+
+> Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
+
+`Rust` · ★ 2,165 · 143 forks · MIT · created 2026-12-06 · last push 2026-12-10\
+by **QwinkleTee**
 
 ### [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui)
 **What it solves:** Native Rust GUI framework rendering desktop apps entirely on the CPU with 40\+ widgets · `Developer Tools`
@@ -134,6 +338,30 @@ by **DEEIX-AI** (org)
 `Rust` · ★ 1,866 (+121 this week) · 116 forks · MIT · created 2026-11-22 · last push 2026-12-07\
 by **deterministic-machines** (Deterministic Machines · org)
 
+### [anomalyco/tear](https://github.com/anomalyco/tear)
+**What it solves:** Finds concurrency and state bugs via deterministic model-based and property testing across languages · `Developer Tools`
+
+> Deterministic simulation and model-based testing. Verify your code.
+
+`TypeScript` · ★ 1,756 · 48 forks · MIT · created 2026-12-10 · last push 2026-12-14\
+by **anomalyco** (Anomaly · org)
+
+### [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)
+**What it solves:** Declarative spec for defining multi-agent software factories as versioned config · `Developer Tools`
+
+> Open Factory Spec is an open, declarative specification for building software factories.
+
+★ 1,272 · 84 forks · MIT · created 2026-12-09 · last push 2026-12-13\
+by **warpdotdev** (Warp · org)
+
+### [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
+**What it solves:** Rewrites a repo into a smaller equivalent preserving selected behaviors via coding agents · `Developer Tools`
+
+> Rewrite any repo into a nano one. Half the code, and preserve all \(selected\) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD
+
+`Python` · ★ 1,156 · 68 forks · Apache-2.0 · created 2026-12-04 · last push 2026-12-14\
+by **NVlabs** (NVIDIA Research Projects · org)
+
 ### [anomalyco/openmono](https://github.com/anomalyco/openmono)
 **What it solves:** Open-licensed monospace font family for code and terminals, with 90 styles and ligatures. · `Developer Tools`
 
@@ -142,7 +370,125 @@ by **deterministic-machines** (Deterministic Machines · org)
 `TypeScript` · ★ 1,113 (+192 this week) · 24 forks · OFL-1.1 · created 2026-11-17 · last push 2026-12-12\
 by **anomalyco** (Anomaly · org)
 
+### [Henglie/Evihcra](https://github.com/Henglie/Evihcra)
+**What it solves:** Generates larger-than-original but standard-format archives for studying encoding overhead · `Developer Tools`
+
+> 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C\+\+ / Win32 \+ GDI\+ / CLI。
+
+`C\+\+` · ★ 1,061 (+288 this week) · 63 forks · Apache-2.0 · created 2026-11-28 · last push 2026-12-13\
+by **Henglie**
+
+### [andrewngcanton-gif/MCP-SuperAssistant-G](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G)
+**What it solves:** Chrome extension that connects Gemini Web and AI Studio to local MCP servers to work as a coding agent. · `Developer Tools`
+
+> Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.
+
+`TypeScript` · ★ 852 (+269 this week) · 81 forks · GPL-3.0 · created 2026-11-25 · last push 2026-12-11\
+by **andrewngcanton-gif**
+
+### [vercel-labs/tui](https://github.com/vercel-labs/tui)
+**What it solves:** TypeScript library for building terminal apps that compile to native executables. · `Developer Tools`
+
+> Fast terminal apps in TypeScript, compiled to native
+
+`TypeScript` · ★ 847 (+301 this week) · 38 forks · Apache-2.0 · created 2026-12-05 · last push 2026-12-14\
+by **vercel-labs** (Vercel Labs · org)
+
+### [papapitufo/atlas](https://github.com/papapitufo/atlas)
+**What it solves:** Claude Code plugin that maps a codebase as nested boxes you can open and shows what changed. · `Developer Tools`
+
+> Claude Code plugin: see a codebase as nested boxes, and what changed
+
+`JavaScript` · ★ 788 · 59 forks · MIT · created 2026-12-07 · last push 2026-12-14\
+by **papapitufo** (Roberto Moller) · 📍 North Jersey
+
+### [agentnativeinc/v2](https://github.com/agentnativeinc/v2)
+**What it solves:** Version control for agent-made video projects, with diffing, restore and sharing. · `Developer Tools`
+
+> Version control for video projects made with coding agents
+
+`Go` · ★ 762 (+57 this week) · 77 forks · MIT · created 2026-11-23 · last push 2026-12-12\
+by **agentnativeinc** (Agent Native · org)
+
+### [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)
+**What it solves:** Runs the macOS Gemini app as a background CLI and MCP subagent for coding agents. · `Developer Tools`
+
+> GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 \| Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
+
+`Python` · ★ 738 · 95 forks · MIT · created 2026-12-12 · last push 2026-12-14\
+by **hejingzhouai** (何境舟)
+
+### [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)
+**What it solves:** Lets Muse safely access local files, run sandboxed commands and dispatch tasks to coding agents. · `Developer Tools`
+
+> MuseLink securely connects Muse to Windows, Linux & macOS via Muse's official custom connector — no Muse account credentials. Per-Muse tokens, folder-scoped access, sandboxed commands, remote approval. UI & docs in 简体中文 · English · 日本語 · 한국어.
+
+`Rust` · ★ 723 (+177 this week) · 138 forks · MIT · created 2026-11-24 · last push 2026-12-14\
+by **Aenvo**
+
+### [morajabi/poo](https://github.com/morajabi/poo)
+**What it solves:** Finds and safely frees disk space used by dev builds, caches, simulators and agent worktrees. · `Developer Tools`
+
+> 💩 Find and safely free the disk space your dev work eats: builds, caches, simulators and agent worktrees. macOS menu bar app, CLI and MCP server.
+
+`Rust` · ★ 700 (+251 this week) · 31 forks · MIT · created 2026-11-15 · last push 2026-12-14\
+by **morajabi** (Mo Rajabi)
+
+### [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript)
+**What it solves:** Sandboxed, resumable JavaScript interpreter for running untrusted code against host-provided tools. · `Developer Tools`
+
+> A confined JavaScript runtime for programs that call schema-described tools
+
+`Rust` · ★ 695 (+119 this week) · 19 forks · MIT · created 2026-11-13 · last push 2026-12-13\
+by **anomalyco** (Anomaly · org)
+
+### [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything)
+**What it solves:** Deletes dead code, files, deps and assets only if your own tests still pass after each cut. · `Developer Tools`
+
+> Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.
+
+`Rust` · ★ 628 (+38 this week) · 47 forks · MIT · created 2026-11-23 · last push 2026-12-08\
+by **EL4CTEO**
+
+### [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller)
+**What it solves:** Uninstalls Windows programs with leftovers, explains each find, and can restore deletions. · `Developer Tools`
+
+> Open-source Windows uninstaller: removes programs with their leftovers, shows why each leftover was found, and can restore whatever it deleted. Rust \+ Tauri.
+
+`Rust` · ★ 619 (+120 this week) · 4 forks · MIT · created 2026-11-23 · last push 2026-12-14\
+by **Buggo404**
+
+### [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge)
+**What it solves:** Bridges cloud AI web clients to local repos over HTTPS via remote MCP with snapshots. · `Developer Tools`
+
+> Bridge cloud AI clients \(Gemini Web, Claude Web\) to your local repos over HTTPS. Native Remote MCP \(/mcp \+ OAuth 2.1\), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.
+
+`Python` · ★ 619 · 67 forks · MIT · created 2026-12-06 · last push 2026-12-13\
+by **mingzi206-gh** (明子206)
+
 ## Infrastructure & DevOps
+
+### [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+**What it solves:** Lets GPU and accelerator kernels read and write NVMe SSD blocks directly, locally or over RDMA. · `Infrastructure & DevOps`
+
+`C\+\+` · ★ 3,174 (+2,528 this week) · 326 forks · MIT · created 2026-12-05 · last push 2026-12-14\
+by **MiniMax-AI** (MiniMax · org)
+
+### [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+**What it solves:** Tiny native remote desktop host that streams low-latency HEVC to any browser over Tailscale or LAN. · `Infrastructure & DevOps`
+
+> 0\.5 MB native remote desktop \(mac\+win\+linux/omarchy\), ultra-low-latency, butter smooth, built on Tailscale.
+
+`C` · ★ 3,102 · 244 forks · AGPL-3.0 · created 2026-12-02 · last push 2026-12-14\
+by **LewisOrton** (Lewis Orton)
+
+### [freedns-my/freedns](https://github.com/freedns-my/freedns)
+**What it solves:** Runs a small free second-level domain registry with manual review and a record manager · `Infrastructure & DevOps`
+
+> Free second-level domain registry - plain PHP 8.2 \+ MySQL
+
+`PHP` · ★ 1,773 · 47 forks · other license · created 2026-11-24 · last push 2026-12-13\
+by **freedns-my** (FreeDns · org)
 
 ### [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS)
 **What it solves:** From-scratch arm64 operating system in Rust with a desktop, network stack and TLS, written by LLMs. · `Infrastructure & DevOps`
@@ -152,7 +498,41 @@ by **anomalyco** (Anomaly · org)
 `Rust` · ★ 1,029 (+221 this week) · 130 forks · MIT · created 2026-12-04 · last push 2026-12-04\
 by **DimitriFourny** (Dimitri Fourny)
 
+### [huladabang/luci-theme-maofan](https://github.com/huladabang/luci-theme-maofan)
+**What it solves:** Modern LuCI theme and home network dashboard for OpenWrt and ImmortalWrt routers. · `Infrastructure & DevOps`
+
+> MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10\+ 现代极简主题与家庭网络仪表盘
+
+`JavaScript` · ★ 867 (+283 this week) · 95 forks · Apache-2.0 · created 2026-12-02 · last push 2026-12-12\
+by **huladabang**
+
+### [erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub)
+**What it solves:** Turns VPN Gate volunteer nodes into a self-refreshing Mihomo subscription with health checks and failover. · `Infrastructure & DevOps`
+
+> 把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班
+
+`Python` · ★ 839 · 120 forks · MIT · created 2026-12-09 · last push 2026-12-14\
+by **erick-hj010**
+
+## Data & Databases
+
+### [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent)
+**What it solves:** Calibrated daily Google Trends search volume for agents via CLI and MCP · `Data & Databases`
+
+> Open-source \(MIT\) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors
+
+`TypeScript` · ★ 632 (+305 this week) · 3 forks · MIT · created 2026-11-25 · last push 2026-12-08\
+by **meka-im** (MEKA)
+
 ## Security
+
+### [sai2fast/zword](https://github.com/sai2fast/zword)
+**What it solves:** Rust decompiler and MCP server for analyzing binaries, built for AI agents and backed by evidence. · `Security`
+
+> The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+
+`Rust` · ★ 2,879 · 365 forks · Apache-2.0 · created 2026-12-07 · last push 2026-12-13\
+by **sai2fast** (Patrick Saif)
 
 ### [yiyihuohuo/WMPFWorkbench-go](https://github.com/yiyihuohuo/WMPFWorkbench-go)
 **What it solves:** Runs and debugs WeChat mini programs outside WeChat, with MCP tools for automation. · `Security`
@@ -162,7 +542,47 @@ by **DimitriFourny** (Dimitri Fourny)
 `Go` · ★ 938 (+97 this week) · 473 forks · Apache-2.0 · created 2026-11-16 · last push 2026-12-12\
 by **yiyihuohuo**
 
+### [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar)
+**What it solves:** Scans GGUF and other model files for hidden malware and poisoned chat templates, and makes clean copies. · `Security`
+
+> Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.
+
+`Python` · ★ 845 (+109 this week) · 88 forks · MIT · created 2026-11-27 · last push 2026-12-13\
+by **Root0ne** (Düzgün)
+
+### [vulnix0x4/a-better-antivirus](https://github.com/vulnix0x4/a-better-antivirus)
+**What it solves:** Detects infostealers by planting decoy credentials and freezing processes that read them. · `Security`
+
+> Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.1 s. Use it alongside your antivirus.
+
+`Go` · ★ 715 · 34 forks · GPL-3.0 · created 2026-11-17 · last push 2026-12-11\
+by **vulnix0x4** (Vulnix)
+
+### [Re13orn/IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt)
+**What it solves:** Downloads and decrypts App Store and TestFlight IPAs for iOS security research. · `Security`
+
+> Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery.
+
+`Go` · ★ 712 (+187 this week) · 75 forks · GPL-3.0 · created 2026-11-20 · last push 2026-12-14\
+by **Re13orn** (Yao-iiooii)
+
 ## Web & Frontend
+
+### [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin)
+**What it solves:** Skips sponsor segments and intros in Bilibili videos using crowdsourced timestamps. · `Web & Frontend`
+
+> 我将如闪电般空降！
+
+`TypeScript` · ★ 1,618 (+1,105 this week) · 95 forks · GPL-3.0 · created 2026-12-05 · last push 2026-12-13\
+by **BilibiliSponsorBlock** (Re: Bilibili Sponsor Block · org)
+
+### [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)
+**What it solves:** Claude skill that builds scroll-driven animated websites from real source builds and checks them with screenshots. · `Web & Frontend`
+
+> Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.
+
+`JavaScript` · ★ 1,347 (+621 this week) · 165 forks · other license · created 2026-11-23 · last push 2026-12-03\
+by **scrolltide**
 
 ### [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)
 **What it solves:** Agent skill and three.js kit for building interactive 3D how-it-works pages of machines. · `Web & Frontend`
@@ -171,6 +591,60 @@ by **yiyihuohuo**
 
 `JavaScript` · ★ 1,013 (+118 this week) · 128 forks · MIT · created 2026-11-25 · last push 2026-11-25\
 by **Moh4696** (m0h)
+
+### [laravel/go-framework](https://github.com/laravel/go-framework)
+**What it solves:** Full-stack Go web framework with routing, ORM, queues, migrations and broadcasting. · `Web & Frontend`
+
+> Laravel Go is a web application framework for building ambitious applications.
+
+`Go` · ★ 780 (+165 this week) · 164 forks · MIT · created 2026-11-10 · last push 2026-12-14\
+by **laravel** (Laravel · org)
+
+### [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss)
+**What it solves:** Self-hosted SEO rank tracking and AI-answer visibility monitoring on Cloudflare. · `Web & Frontend`
+
+> SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
+
+`TypeScript` · ★ 759 (+235 this week) · 20 forks · AGPL-3.0 · created 2026-11-25 · last push 2026-12-03\
+by **ankurmans** (ankur-shrestha) · 📍 127\.0.0.1
+
+### [bruceblay/materia-ui](https://github.com/bruceblay/materia-ui)
+**What it solves:** React and CSS component library with a retro RPG menu style, themes and sound effects. · `Web & Frontend`
+
+`TypeScript` · ★ 714 · 24 forks · MIT · created 2026-12-06 · last push 2026-12-08\
+by **bruceblay** (Bruce Blay)
+
+### [cullenwebber/wprs](https://github.com/cullenwebber/wprs)
+**What it solves:** Reimplements WordPress in Rust as a single binary with no PHP and multi-language WASM plugins. · `Web & Frontend`
+
+> WPRS: a standalone native Rust CMS compiled into a single binary. No PHP.
+
+`Rust` · ★ 695 (+60 this week) · 74 forks · other license · created 2026-11-15 · last push 2026-12-12\
+by **cullenwebber** (Cullen Webber)
+
+### [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments)
+**What it solves:** Gallery of reusable interactive UI controls and animations with exportable source. · `Web & Frontend`
+
+> A hands-on gallery of interactive UI and motion
+
+`JavaScript` · ★ 659 (+89 this week) · 67 forks · MIT · created 2026-11-26 · last push 2026-12-11\
+by **guanmo-ai** (观默)
+
+### [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab)
+**What it solves:** Real-time volumetric cloud renderer for WebGL 2 with seeded formations and lighting. · `Web & Frontend`
+
+> Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.
+
+`JavaScript` · ★ 598 · 61 forks · no license · created 2026-12-12 · last push 2026-12-13\
+by **lovisdotio**
+
+### [ankurmans/vertov-screen-recorder](https://github.com/ankurmans/vertov-screen-recorder)
+**What it solves:** Self-hostable screen recorder and video messaging with transcript editing and API. · `Web & Frontend`
+
+> Open-source screen recorder and video messaging for Show-First Work.
+
+`TypeScript` · ★ 584 (+-1 this week) · 9 forks · AGPL-3.0 · created 2026-11-21 · last push 2026-12-13\
+by **ankurmans** (ankur-shrestha) · 📍 127\.0.0.1
 
 ## Mobile & Desktop
 
@@ -228,6 +702,22 @@ by **Avaneesh-Inamdar** (ThisGuyCodes)
 `Swift` · ★ 2,674 (+1,407 this week) · 236 forks · MIT · created 2026-11-20 · last push 2026-12-14\
 by **onekb** (1kb)
 
+### [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)
+**What it solves:** Runs a virtual iOS device as a windowed app on x86-64 Windows via QEMU and Vulkan. · `Mobile & Desktop`
+
+> Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+
+`Swift` · ★ 2,158 (+1,440 this week) · 248 forks · other license · created 2026-12-06 · last push 2026-12-14\
+by **atomsprout** (AtomSprout · org)
+
+### [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid)
+**What it solves:** Runs full Android in a browser tab on a Linux kernel compiled to WebAssembly · `Mobile & Desktop`
+
+> 📱 Android 15, 16 and 17 \(LineageOS 22.2, 23.2 and 24\) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.
+
+`JavaScript` · ★ 1,578 · 178 forks · MIT · created 2026-12-06 · last push 2026-12-13\
+by **Aditya1404Sal** (Aditya Salunkhe)
+
 ### [nullmoth/daisy](https://github.com/nullmoth/daisy)
 **What it solves:** Converts Windows programs, 32-bit Mac apps and VST plug-ins ahead of time into native 64-bit Mac apps. · `Mobile & Desktop`
 
@@ -252,6 +742,106 @@ by **chanke17**
 `Standard ML` · ★ 987 (+113 this week) · 74 forks · no license · created 2026-11-24 · last push 2026-12-13\
 by **Chingyim**
 
+### [copymuse/iReloc](https://github.com/copymuse/iReloc)
+**What it solves:** Simulates iPhone location at accessory level without jailbreak, injection or resigning · `Mobile & Desktop`
+
+> iOS accessory-level location simulator\(Virtual Accessory GPS\)
+
+`Swift` · ★ 982 · 192 forks · AGPL-3.0 · created 2026-12-02 · last push 2026-12-10\
+by **copymuse** (CopyMuse)
+
+### [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord)
+**What it solves:** Native lightweight Discord client in Rust without Electron for Windows, Linux and macOS · `Mobile & Desktop`
+
+> Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.
+
+`Rust` · ★ 926 (+276 this week) · 120 forks · other license · created 2026-12-02 · last push 2026-12-14\
+by **VRonGitHub** (VR)
+
+### [huami1314/WCLab](https://github.com/huami1314/WCLab)
+**What it solves:** Toggles WeChat gray-release experiments on iPhone without injection, resigning or jailbreak · `Mobile & Desktop`
+
+> 微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱
+
+`Swift` · ★ 902 · 44 forks · GPL-3.0 · created 2026-12-06 · last push 2026-12-12\
+by **huami1314** (huami.)
+
+### [huami1314/Facet](https://github.com/huami1314/Facet)
+**What it solves:** iOS utility to customize Wallet card art, app icons, badges, status bar and system settings. · `Mobile & Desktop`
+
+> iOS Wallet card face, status bar & system customization utility \(iOS 16.0–27.3 RC\)
+
+`Swift` · ★ 806 · 55 forks · GPL-3.0 · created 2026-12-12 · last push 2026-12-14\
+by **huami1314** (huami.)
+
+### [GGBondLab/OpenHC](https://github.com/GGBondLab/OpenHC)
+**What it solves:** Open-source Android car head-unit receiver that is compatible with Huawei HiCar phone projection. · `Mobile & Desktop`
+
+> 兼容 HICAR 安卓车机接收端
+
+`Kotlin` · ★ 805 (+63 this week) · 181 forks · GPL-3.0 · created 2026-11-20 · last push 2026-11-26\
+by **GGBondLab**
+
+### [zyfzsi/NinebotDash](https://github.com/zyfzsi/NinebotDash)
+**What it solves:** Casts custom dashboards, navigation and telemetry to Ninebot and Zeeho scooter TFT displays. · `Mobile & Desktop`
+
+`Swift` · ★ 766 (+228 this week) · 91 forks · GPL-3.0 · created 2026-11-24 · last push 2026-12-12\
+by **zyfzsi**
+
+### [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop)
+**What it solves:** Native, keyboard-driven desktop email client for Gmail, Microsoft, IMAP and JMAP accounts. · `Mobile & Desktop`
+
+> Blazing fast mail. No bloat. A native email client written in Rust.
+
+`Rust` · ★ 756 · 52 forks · MIT · created 2026-11-20 · last push 2026-12-13\
+by **nimbra-mail** (Nimbra Mail · org)
+
+### [PIE-xu/WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass)
+**What it solves:** Enables WeChat's Liquid Glass UI on regular iPhones by inserting an experiment flag into local cache files. · `Mobile & Desktop`
+
+> 在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。
+
+`Objective-C` · ★ 730 (+328 this week) · 66 forks · GPL-3.0 · created 2026-12-05 · last push 2026-12-07\
+by **PIE-xu**
+
+### [Taocrypt/MicMask](https://github.com/Taocrypt/MicMask)
+**What it solves:** On-device real-time RVC voice changing on Android without root, fed into other apps' mic. · `Mobile & Desktop`
+
+> 安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 \| Real-time on-device AI voice changer for Android
+
+`Kotlin` · ★ 715 · 58 forks · GPL-3.0 · created 2026-11-19 · last push 2026-12-14\
+by **Taocrypt**
+
+### [mateusseiboth/android_device_pc_x86_64](https://github.com/mateusseiboth/android_device_pc_x86_64)
+**What it solves:** Device tree for running LineageOS on ordinary x86\_64 PCs, installed in a folder and booted via GRUB. · `Mobile & Desktop`
+
+> Árvore de dispositivo do LineageOS 24.0 para PCs x86\_64 \(instalação em pasta, boot pelo GRUB\)
+
+`C\+\+` · ★ 675 (+182 this week) · 38 forks · Apache-2.0 · created 2026-11-23 · last push 2026-12-13\
+by **mateusseiboth** (Mateus Seiboth)
+
+### [renzyxreal/WacOS](https://github.com/renzyxreal/WacOS)
+**What it solves:** Native Rust shell that replaces the Windows 11 desktop UI with a macOS-style one. · `Mobile & Desktop`
+
+`Rust` · ★ 667 · 84 forks · other license · created 2026-12-05 · last push 2026-12-14\
+by **renzyxreal**
+
+### [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board)
+**What it solves:** Desktop study app for Canvas students combining grades, GPA, schedule, notes and AI planning. · `Mobile & Desktop`
+
+> 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning \(Windows & macOS\)
+
+`TypeScript` · ★ 642 (+171 this week) · 12 forks · MIT · created 2026-11-30 · last push 2026-12-11\
+by **Donglai-Wang** (Donglai Wang)
+
+### [sohzm/winedroid](https://github.com/sohzm/winedroid)
+**What it solves:** Android compatibility layer running APKs on macOS, Linux and browser without Android OS. · `Mobile & Desktop`
+
+> run android apps on web, linux, macOS and windows
+
+`Rust` · ★ 558 (+31 this week) · 34 forks · other license · created 2026-11-20 · last push 2026-12-10\
+by **sohzm**
+
 ## Science & Research
 
 ### [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers)
@@ -270,6 +860,28 @@ by **google-deepmind** (Google DeepMind · org)
 `Lean` · ★ 1,353 (+41 this week) · 173 forks · Apache-2.0 · created 2026-11-25 · last push 2026-11-25\
 by **lsernau**
 
+### [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept)
+**What it solves:** Estimates calibrated paper acceptance probability by blind comparison against accepted peers · `Science & Research`
+
+> Calibrated paper acceptance probability & positioning for top AI conferences \(ICLR, NeurIPS, ICML\) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.
+
+`Python` · ★ 949 · 60 forks · MIT · created 2026-12-08 · last push 2026-12-14\
+by **mikutyan4**
+
+### [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning)
+**What it solves:** Research code testing whether replayed organoid neural signals change LLM agent behavior in a survival game. · `Science & Research`
+
+> Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.
+
+`Python` · ★ 878 (+187 this week) · 165 forks · MIT · created 2026-11-24 · last push 2026-12-10\
+by **brainintelli**
+
+### [OliverDOU776/What-Do-Tabulated-Isotherms-Certify-](https://github.com/OliverDOU776/What-Do-Tabulated-Isotherms-Certify-)
+**What it solves:** Computes certified IAST selectivity intervals from pure-gas isotherm tables for adsorbent screening. · `Science & Research`
+
+`Python` · ★ 637 (+102 this week) · 0 forks · no license · created 2026-11-09 · last push 2026-12-04\
+by **OliverDOU776** (ZijiaWang-Dell)
+
 ## Hardware & IoT
 
 ### [ferloom/Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor)
@@ -279,6 +891,14 @@ by **lsernau**
 
 `Rust` · ★ 2,019 (+402 this week) · 172 forks · GPL-3.0 · created 2026-11-22 · last push 2026-12-13\
 by **ferloom** (Krzysztof Langiewicz)
+
+### [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows)
+**What it solves:** Provides an open-source Rust kernel-mode NVIDIA driver for Windows. · `Hardware & IoT`
+
+> The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver
+
+`Rust` · ★ 1,482 (+998 this week) · 81 forks · other license · created 2026-12-03 · last push 2026-12-14\
+by **nvdriver** (org)
 
 ### [bve/OpenOSC](https://github.com/bve/OpenOSC)
 **What it solves:** Replacement firmware for ZT703S/ZT706S handheld scopemeters with many new features. · `Hardware & IoT`
@@ -296,7 +916,37 @@ by **bve** (Val)
 `Python` · ★ 1,084 (+3 this week) · 129 forks · no license · created 2026-11-25 · last push 2026-11-25\
 by **open-embodied**
 
+### [EVWD1337/NinebotDebug](https://github.com/EVWD1337/NinebotDebug)
+**What it solves:** Android BLE app to authenticate with, diagnose and flash firmware on Ninebot e-scooter dashboards. · `Hardware & IoT`
+
+> 面向九号电动仪表调试的 Android BLE 工具
+
+`Java` · ★ 946 (+392 this week) · 191 forks · MIT · created 2026-11-26 · last push 2026-12-14\
+by **EVWD1337** (恶世)
+
+### [nolan2628/ZVE10-Plugin](https://github.com/nolan2628/ZVE10-Plugin)
+**What it solves:** Camera plugin that unlocks extra features such as film filters, oversampling and custom controls on the Sony ZV-E10. · `Hardware & IoT`
+
+`C` · ★ 701 (+188 this week) · 80 forks · GPL-3.0 · created 2026-11-25 · last push 2026-12-14\
+by **nolan2628**
+
+### [HamRadioDude/NanoVNA-DipStick](https://github.com/HamRadioDude/NanoVNA-DipStick)
+**What it solves:** Easy handheld antenna analyzer firmware turning a NanoVNA into a pick-band-read-SWR tool. · `Hardware & IoT`
+
+> Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVNA-D
+
+`C` · ★ 620 · 81 forks · GPL-3.0 · created 2026-12-06 · last push 2026-12-14\
+by **HamRadioDude**
+
 ## Finance & Crypto
+
+### [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)
+**What it solves:** Tested Python library and MCP server for quant finance formulas, plus a strategy significance checker. · `Finance & Crypto`
+
+> The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+
+`Python` · ★ 3,842 · 850 forks · MIT · created 2026-12-09 · last push 2026-12-10\
+by **51bodila** (bodila)
 
 ### [Wangdev0/ebti](https://github.com/Wangdev0/ebti)
 **What it solves:** Normalizes Solana, Robinhood Chain and CSV trades into verifiable event records. · `Finance & Crypto`
@@ -305,6 +955,14 @@ by **open-embodied**
 
 `TypeScript` · ★ 1,148 (+-2 this week) · 129 forks · MIT · created 2026-11-30 · last push 2026-12-01\
 by **Wangdev0** (Ebti)
+
+### [jackson-cmd/zeus-options-terminal](https://github.com/jackson-cmd/zeus-options-terminal)
+**What it solves:** Self-hosted options trading terminal with positions, Greeks, risk, backtests and news. · `Finance & Crypto`
+
+> Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news \(Finviz · WSJ · MarketWatch · Benzinga\), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端
+
+`Python` · ★ 649 (+121 this week) · 54 forks · other license · created 2026-11-12 · last push 2026-12-13\
+by **jackson-cmd** (Anonymous)
 
 ## Games & Media
 
@@ -362,11 +1020,27 @@ by **lobomfz** (lobo)
 `C` · ★ 1,655 (+659 this week) · 213 forks · GPL-2.0 · created 2026-11-08 · last push 2026-12-14\
 by **TomorrowX6** (AzusaMoe) · 📍 光坂高校演劇部
 
+### [GS-ZeroHook/ZeroHook](https://github.com/GS-ZeroHook/ZeroHook)
+**What it solves:** Blocks overlay DLLs, telemetry and background bloat on Windows to improve game frame pacing. · `Games & Media`
+
+> Keep your games hook-free: blocks overlay DLLs, telemetry, and vendor bloat for steadier 1% lows, with a live DLL hook detector. Free, open-source, nothing deleted, 100% reversible. • Get control over your PC again, it just works™
+
+`PowerShell` · ★ 1,308 (+851 this week) · 49 forks · GPL-3.0 · created 2026-11-26 · last push 2026-12-13\
+by **GS-ZeroHook**
+
 ### [ReTerryDavis/ReVIctory](https://github.com/ReTerryDavis/ReVIctory)
 **What it solves:** Runs a user-supplied console title natively on Windows PCs with modern rendering features. · `Games & Media`
 
 `Rust` · ★ 1,183 (+51 this week) · 258 forks · GPL-3.0 · created 2026-11-27 · last push 2026-12-09\
 by **ReTerryDavis**
+
+### [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)
+**What it solves:** Turns a flat image into a 60fps 2.5D parallax video via RGBA layer decomposition · `Games & Media`
+
+> Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. \(Antigravity Agent Skill\)
+
+`Python` · ★ 1,121 · 116 forks · MIT · created 2026-12-09 · last push 2026-12-13\
+by **maobao-ai** (akula\_lin)
 
 ### [liu-qingyuan/together-cinema](https://github.com/liu-qingyuan/together-cinema)
 **What it solves:** Self-hosted watch-party server with synced playback, shared library, danmaku comments and voice. · `Games & Media`
@@ -376,6 +1050,44 @@ by **ReTerryDavis**
 `Python` · ★ 1,006 (+172 this week) · 13 forks · MIT · created 2026-11-23 · last push 2026-12-14\
 by **liu-qingyuan** (Liu Qingyuan)
 
+### [DominikScholz/walzer](https://github.com/DominikScholz/walzer)
+**What it solves:** Write songs in JavaScript and play them in apps through a small Rust/WASM audio engine. · `Games & Media`
+
+> The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.
+
+`TypeScript` · ★ 794 · 67 forks · MIT · created 2026-12-07 · last push 2026-12-11\
+by **DominikScholz** (Dominik Scholz)
+
+### [YuuLuo/spire-advisor](https://github.com/YuuLuo/spire-advisor)
+**What it solves:** Shows real-time AI move advice and optional auto-play in Slay the Spire 2 using a local model. · `Games & Media`
+
+> Real-time AI advisor & auto-play mod for Slay the Spire 2 \(powered by SpireNet, with bundled zero-Python local inference server\)
+
+`Python` · ★ 727 · 45 forks · MIT · created 2026-11-29 · last push 2026-12-11\
+by **YuuLuo**
+
+### [seek0999v2/Polaris](https://github.com/seek0999v2/Polaris)
+**What it solves:** Windows companion app showing Fortnite shop, map spawns and patch changes datamined from game files. · `Games & Media`
+
+> Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.
+
+`JavaScript` · ★ 681 · 4 forks · other license · created 2026-12-10 · last push 2026-12-14\
+by **seek0999v2** (Seek)
+
+### [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen)
+**What it solves:** Injects frame generation into a PS5 game on jailbroken consoles to raise 30 FPS to 60. · `Games & Media`
+
+> Frame generation for PPSA38500 on a jailbroken PS5: 30 -\> 60 FPS with MihawkGen \+ Guard and Lossless Scaling\!
+
+`C` · ★ 632 (+38 this week) · 27 forks · GPL-3.0 · created 2026-11-29 · last push 2026-12-08\
+by **Lilpez** (Lpz)
+
+### [kevintngo/cinderwatch](https://github.com/kevintngo/cinderwatch)
+**What it solves:** Self-playing 3D isometric tower defense in a single HTML file with generated assets. · `Games & Media`
+
+`HTML` · ★ 584 (+48 this week) · 141 forks · MIT · created 2026-11-24 · last push 2026-11-24\
+by **kevintngo** (Kevin Ngo)
+
 ## Other
 
 ### [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng)
@@ -383,3 +1095,11 @@ by **liu-qingyuan** (Liu Qingyuan)
 
 `C` · ★ 1,396 (+166 this week) · 52 forks · GPL-3.0 · created 2026-11-30 · last push 2026-12-12\
 by **EchoStretch** (Echo Stretch)
+
+### [achun1107/xianyu-auto-listing](https://github.com/achun1107/xianyu-auto-listing)
+**What it solves:** Automates creating and publishing Xianyu marketplace listings, including images, titles and categories. · `Other`
+
+> 闲鱼自动化上架工具：输一句「城市 明星」自动出图、算标题/分类/规格并发布到闲鱼店铺（Xianyu / Goofish auto listing for proxy-bidding & ticketing）
+
+`JavaScript` · ★ 723 (+315 this week) · 13 forks · no license · created 2026-11-13 · last push 2026-12-02\
+by **achun1107** (achun)

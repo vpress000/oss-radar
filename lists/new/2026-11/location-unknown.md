@@ -2,9 +2,9 @@
 
 [← Back to the README](../../../README.md) · Sections: [SF Bay Area](sf-bay-area.md) · [Rest of US](rest-of-us.md) · [Outside US](outside-us.md) · **Location unknown**
 
-509 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-17.
+515 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-18.
 
-**Categories:** [AI & ML](#ai--ml) (133) · [Developer Tools](#developer-tools) (65) · [Infrastructure & DevOps](#infrastructure--devops) (7) · [Data & Databases](#data--databases) (5) · [Security](#security) (27) · [Web & Frontend](#web--frontend) (34) · [Mobile & Desktop](#mobile--desktop) (86) · [Science & Research](#science--research) (18) · [Hardware & IoT](#hardware--iot) (17) · [Finance & Crypto](#finance--crypto) (6) · [Games & Media](#games--media) (108) · [Other](#other) (3)
+**Categories:** [AI & ML](#ai--ml) (135) · [Developer Tools](#developer-tools) (65) · [Infrastructure & DevOps](#infrastructure--devops) (8) · [Data & Databases](#data--databases) (5) · [Security](#security) (27) · [Web & Frontend](#web--frontend) (35) · [Mobile & Desktop](#mobile--desktop) (86) · [Science & Research](#science--research) (18) · [Hardware & IoT](#hardware--iot) (17) · [Finance & Crypto](#finance--crypto) (6) · [Games & Media](#games--media) (110) · [Other](#other) (3)
 
 ## AI & ML
 
@@ -514,6 +514,14 @@ by **WollyMonjac**
 `Python` · ★ 632 (+12 this week) · 33 forks · MIT · created 2026-11-13 · last push 2026-12-06\
 by **logitcai** (wangz cai)
 
+### [Tencent-Hunyuan/Hy-Nomas](https://github.com/Tencent-Hunyuan/Hy-Nomas)
+**What it solves:** Interactive world generation model controlled by text and camera input, with training and inference code. · `AI & ML`
+
+> Hy-Nomas: Towards Free-form Interactive World Generation
+
+`Python` · ★ 631 (+4 this week) · 62 forks · other license · created 2026-10-21 · last push 2026-11-12\
+by **Tencent-Hunyuan** (org)
+
 ### [jackson-cmd/claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop)
 **What it solves:** Runs several Claude Desktop accounts side by side on a Mac, all sharing one Claude Code setup. · `AI & ML`
 
@@ -551,6 +559,14 @@ by **yyfz** (Yifan Wang)
 
 `Python` · ★ 613 (+21 this week) · 120 forks · MIT · created 2026-11-03 · last push 2026-11-14\
 by **kairothq** (Divy Kairoth)
+
+### [molly554/whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor)
+**What it solves:** Open-source whiteboard AI tutor with a drawing protocol plus an LLM teaching benchmark. · `AI & ML`
+
+> Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards.
+
+`HTML` · ★ 611 (+18 this week) · 31 forks · MIT · created 2026-11-11 · last push 2026-12-14\
+by **molly554** (Molly)
 
 ### [10291124jcjc-dotcom/ai-anime-series](https://github.com/10291124jcjc-dotcom/ai-anime-series)
 **What it solves:** Claude skill and scripts for producing recurring-character AI animated episodes from one prompt. · `AI & ML`
@@ -1604,6 +1620,14 @@ by **serveroshq** (ServerOS · org) · 📍 United Kingdom
 `Rust` · ★ 768 (+29 this week) · 125 forks · Apache-2.0 · created 2026-10-24 · last push 2026-12-14\
 by **zeabur-oss** (Zeabur Open Source · org)
 
+### [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck)
+**What it solves:** Builds a Bazzite Steam gaming-mode Linux image that runs on PlayStation 5 hardware. · `Infrastructure & DevOps`
+
+> Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5
+
+`Python` · ★ 677 (+16 this week) · 28 forks · 0BSD · created 2026-10-20 · last push 2026-12-14\
+by **VivaLaVent**
+
 ### [vercel-labs/screen-relay](https://github.com/vercel-labs/screen-relay)
 **What it solves:** Streams and controls desktops at low latency for people in browsers and AI agents via CLI. · `Infrastructure & DevOps`
 
@@ -2049,6 +2073,14 @@ by **Moh4696** (m0h)
 
 `TypeScript` · ★ 725 (+10 this week) · 53 forks · no license · created 2026-10-20 · last push 2026-11-30\
 by **guanmo-ai** (观默)
+
+### [CityPulso/PulsoIcon-Package](https://github.com/CityPulso/PulsoIcon-Package)
+**What it solves:** Animated icon library across many frameworks, usable as a drop-in replacement for lucide-react. · `Web & Frontend`
+
+> Animated React icons — every Lucide icon plus extra icons and brand logos, each with its own hand-written motion. Drop-in replacement for lucide-react, built on Motion.
+
+`TypeScript` · ★ 634 (+2 this week) · 26 forks · other license · created 2026-11-04 · last push 2026-12-13\
+by **CityPulso** (org)
 
 ### [kailashsr38/ascii-magic-art](https://github.com/kailashsr38/ascii-magic-art)
 **What it solves:** Library and CLI of animated ASCII art pieces to use in terminals, web pages and READMEs. · `Web & Frontend`
@@ -3551,6 +3583,22 @@ by **momusdigital**
 
 `JavaScript` · ★ 663 (+13 this week) · 2 forks · MIT · created 2026-11-03 · last push 2026-12-14\
 by **cuiyucheng0104-afk**
+
+### [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box)
+**What it solves:** Packages extracted Switch 2 game folders into NSP/NUP archives for emulators. · `Games & Media`
+
+> NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.
+
+`Python` · ★ 655 (+8 this week) · 41 forks · MIT · created 2026-10-31 · last push 2026-11-03\
+by **smarkyie**
+
+### [Sunghwan0112/spritecast](https://github.com/Sunghwan0112/spritecast)
+**What it solves:** Claude Code plugin generating consistent animated game sprites at a chosen camera angle using 3D guidance. · `Games & Media`
+
+> Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs \(3D-guided\)
+
+`Python` · ★ 655 (+16 this week) · 73 forks · MIT · created 2026-11-03 · last push 2026-12-12\
+by **Sunghwan0112** (Steve Baek)
 
 ### [Moessif/code-video-showcase](https://github.com/Moessif/code-video-showcase)
 **What it solves:** Agent skill that renders beat-synced showcase videos from code, synthesized audio and FFmpeg. · `Games & Media`

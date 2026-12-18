@@ -7,9 +7,9 @@ A weekly directory of **new and fast-rising open-source repositories**, with the
 
 Every listed repo has been checked by Claude to make sure it is real software that solves a specific problem.
 
-_Updated 2026-12-17 · 1,391 repos listed · 6,032 tracked · 698 waiting for review_
+_Updated 2026-12-18 · 1,635 repos listed · 5,977 tracked · 399 waiting for review_
 
-> ⏳ **698 repos are waiting for review.** Claude checks up to 300 a night, and each repo appears here once it passes.
+> ⏳ **399 repos are waiting for review.** Claude checks up to 300 a night, and each repo appears here once it passes.
 
 ## 🔥 Gaining traction this week
 
@@ -167,13 +167,13 @@ by **HKUDS** (✨Data Intelligence Lab@HKU✨ · org) · 📍 Hong Kong
 `Rust` · ★ 6,096 (+4,713 this week, +341%) · 363 forks · Apache-2.0 · created 2026-11-25 · last push 2026-12-14\
 by **rokartur** (Artur Rok) · 📍 Katowice, Poland
 
-##### [Koimsurai/Arke](https://github.com/Koimsurai/Arke)
-**What it solves:** Fast GPU-rendered Windows file explorer that stays responsive on huge folders · `Mobile & Desktop`
+##### [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)
+**What it solves:** Provides React UI components rendered as refracting WebGL glass with spring physics. · `Web & Frontend`
 
-> A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
+> Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.
 
-`Rust` · ★ 13,282 (+8,803 this week, +197%) · 555 forks · AGPL-3.0 · created 2026-11-08 · last push 2026-12-14\
-by **Koimsurai** · 📍 Taipei
+`TypeScript` · ★ 6,669 (+4,568 this week, +217%) · 359 forks · MIT · created 2026-10-29 · last push 2026-12-12\
+by **bilalgursen** (Bilal Abdullah Gürşen) · 📍 İstanbul
 
 ### Location unknown
 
@@ -205,29 +205,27 @@ by **Ray-lea** (Raylea)
 
 #### Fastest growing (at least +100 stars)
 
-##### [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai)
-**What it solves:** Local desktop bridge that lets AI agents drive Muse accounts over REST and MCP. · `AI & ML`
+##### [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+**What it solves:** Lets GPU and accelerator kernels read and write NVMe SSD blocks directly, locally or over RDMA. · `Infrastructure & DevOps`
 
-> Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees \(identity, memory, skills\) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows \+ experimental Linux. Not affiliated with Meta.
+`C\+\+` · ★ 3,174 (+2,528 this week, +391%) · 326 forks · MIT · created 2026-12-05 · last push 2026-12-14\
+by **MiniMax-AI** (MiniMax · org)
 
-`TypeScript` · ★ 2,617 (+1,707 this week, +188%) · 141 forks · MIT · created 2026-11-03 · last push 2026-12-11\
-by **andrew-babo** (Andrew Babo)
+##### [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)
+**What it solves:** Lets AI agents control Blender through a fast Rust MCP server with typed, transactional tools. · `AI & ML`
 
-##### [alpersamur3/asoft-ios-android](https://github.com/alpersamur3/asoft-ios-android)
-**What it solves:** Runs iOS 16 and later in an Android app on unrooted phones via QEMU emulation. · `Mobile & Desktop`
+> Blender MCP, in Rust. 20x faster tool calls.
 
-> iOS in an Android app, Thats it :\)
+`Rust` · ★ 1,435 (+1,076 this week, +300%) · 108 forks · Apache-2.0 · created 2026-12-03 · last push 2026-12-14\
+by **EL4CTEO**
 
-`Java` · ★ 1,053 (+658 this week, +167%) · 163 forks · MIT · created 2026-11-04 · last push 2026-12-13\
-by **alpersamur3** (Alper Samur)
+##### [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin)
+**What it solves:** Skips sponsor segments and intros in Bilibili videos using crowdsourced timestamps. · `Web & Frontend`
 
-##### [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
-**What it solves:** Modern Windows task manager built in Rust with per-core stats, history and service management · `Developer Tools`
+> 我将如闪电般空降！
 
-> 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-
-`Rust` · ★ 18,989 (+11,237 this week, +145%) · 626 forks · AGPL-3.0 · created 2026-10-12 · last push 2026-12-11\
-by **Ray-lea** (Raylea)
+`TypeScript` · ★ 1,618 (+1,105 this week, +215%) · 95 forks · GPL-3.0 · created 2026-12-05 · last push 2026-12-13\
+by **BilibiliSponsorBlock** (Re: Bilibili Sponsor Block · org)
 
 → [Full ranking for 2026-W51](lists/traction/2026-W51.md)
 
@@ -235,25 +233,175 @@ by **Ray-lea** (Raylea)
 
 ### SF Bay Area
 
-_Nothing new this week yet._
+#### [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)
+**What it solves:** One pretrained foundation model that embeds and decodes EEG, MEG, iEEG, fMRI and fNIRS recordings. · `Science & Research`
+
+> Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
+
+`Jupyter Notebook` · ★ 1,574 · 219 forks · MIT · created 2026-12-09 · last push 2026-12-09\
+by **facebookresearch** (Meta Research · org) · 📍 Menlo Park, California
+
+#### [juansebsol/re-pixel](https://github.com/juansebsol/re-pixel)
+**What it solves:** Desktop app and CLI for upscaling and restoring images locally with AI models. · `AI & ML`
+
+> RePixel is an open-source desktop application for AI image upscaling, enhancement and restoration, written in Rust.
+
+`Rust` · ★ 1,027 · 54 forks · Apache-2.0 · created 2026-11-24 · last push 2026-12-12\
+by **juansebsol** (Sebastian Solano) · 📍 San Francisco, CA
+
+#### [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router)
+**What it solves:** Scores each prompt on your machine and sends it to the cheapest Claude model that can handle it. · `AI & ML`
+
+> Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.
+
+`Python` · ★ 714 · 153 forks · Apache-2.0 · created 2026-11-25 · last push 2026-12-12\
+by **sherwinvishesh** (Sherwin Vishesh Jathanna) · 📍 San Francisco Bay Area, CA, US
+
+#### [facebookresearch/loopmap](https://github.com/facebookresearch/loopmap)
+**What it solves:** Structure-from-motion that loops a feedforward transformer to refine camera poses and depth. · `Science & Research`
+
+> LoopMap: Structure-from-Motion by Looping a Feedforward Transformer
+
+`Python` · ★ 677 · 33 forks · other license · created 2026-12-04 · last push 2026-12-11\
+by **facebookresearch** (Meta Research · org) · 📍 Menlo Park, California
+
+#### [lxe/inference-optimization](https://github.com/lxe/inference-optimization)
+**What it solves:** Searchable knowledge base of LLM inference optimization techniques, with measured results and an API. · `AI & ML`
+
+> A Markdown-first library of inference optimization techniques, with ranked search and a read-only API.
+
+`JavaScript` · ★ 281 · 37 forks · CC0-1.0 · created 2026-12-09 · last push 2026-12-12\
+by **lxe** (Aleksey Smolenchuk) · 📍 San Francisco, CA
 
 → [All SF Bay Area repos found in December 2026](lists/new/2026-12/sf-bay-area.md)
 
 ### Rest of US
 
-_Nothing new this week yet._
+#### [google/anneal](https://github.com/google/anneal)
+**What it solves:** Formally verifies Rust programs, including unsafe code, against specifications in Lean 4. · `Developer Tools`
+
+> Formal verification for Rust programs in Lean 4
+
+`Lean` · ★ 4,574 · 146 forks · Apache-2.0 · created 2026-11-24 · last push 2026-12-14\
+by **google** (Google · org) · 📍 United States of America
+
+#### [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)
+**What it solves:** Agent skill that matches, fixes, audits and draws UI icons, with a bundled SVG checker. · `Developer Tools`
+
+> One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.
+
+`Python` · ★ 762 · 44 forks · MIT · created 2026-12-09 · last push 2026-12-09\
+by **Jaksenc** (Jaksen Charles) · 📍 NYC
+
+#### [ge0rgegarcia/tornadocash-redux](https://github.com/ge0rgegarcia/tornadocash-redux)
+**What it solves:** Python CLI and local web UI for depositing to and withdrawing from Tornado Cash contracts. · `Finance & Crypto`
+
+> A Python rewrite of Tornado Cash Classic with a CLI, local Web UI, faster proof generation, and batch deposits. Hope you like it\! 😉☕️
+
+`Python` · ★ 237 · 8 forks · GPL-3.0 · created 2026-11-16 · last push 2026-12-12\
+by **ge0rgegarcia** (George Garcia) · 📍 Seattle
+
+#### [slavingia/mote](https://github.com/slavingia/mote)
+**What it solves:** Minimal low-token AI agent with file-based memory, skills, git history and an MCP client. · `AI & ML`
+
+> A small, token-frugal single agent: a soul, memory, skills, git, and a tiny MCP client
+
+`Python` · ★ 229 · 18 forks · MIT · created 2026-11-23 · last push 2026-12-10\
+by **slavingia** (Sahil Lavingia) · 📍 New York, NY
+
+#### [0xSero/claude-exit](https://github.com/0xSero/claude-exit)
+**What it solves:** Backs up and verifies Claude Code sessions, then fully uninstalls Claude software. · `Developer Tools`
+
+> Salvage all Claude Code sessions and data, verify the backup, then completely remove every trace of Claude software
+
+`Shell` · ★ 211 · 20 forks · MIT · created 2026-12-10 · last push 2026-12-10\
+by **0xSero** · 📍 United States
 
 → [All Rest of US repos found in December 2026](lists/new/2026-12/rest-of-us.md)
 
 ### Outside US
 
-_Nothing new this week yet._
+#### [tiann/iDroid](https://github.com/tiann/iDroid)
+**What it solves:** Runs unmodified iOS natively on Android inside an app using a replacement XNU kernel layer. · `Mobile & Desktop`
+
+> Open an app. You're in iOS.
+
+`C\+\+` · ★ 12,203 · 1,321 forks · GPL-3.0 · created 2026-12-09 · last push 2026-12-14\
+by **tiann** (weishu) · 📍 Hong Kong
+
+#### [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
+**What it solves:** Windows D3D12 compatibility layer and launcher for running a user-supplied Xbox Series title on PC. · `Games & Media`
+
+> VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+
+`HLSL` · ★ 8,867 · 912 forks · GPL-3.0 · created 2026-12-06 · last push 2026-12-14\
+by **skuza-oss** (SKUZA) · 📍 Algeria
+
+#### [Misakago/banana-live2d-studio](https://github.com/Misakago/banana-live2d-studio)
+**What it solves:** WebGL2 Live2D-style avatar studio with local face tracking, physics and tools for building characters. · `Games & Media`
+
+> Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.
+
+`TypeScript` · ★ 3,180 · 362 forks · AGPL-3.0 · created 2026-12-09 · last push 2026-12-14\
+by **Misakago** (Yang Xiao) · 📍 Shanghai, China
+
+#### [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
+**What it solves:** Research on generating images, video, text and audio as a single SVG code representation. · `AI & ML`
+
+★ 3,170 · 133 forks · no license · created 2026-12-08 · last push 2026-12-11\
+by **QwenLM** (Qwen · org) · 📍 China
+
+#### [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+**What it solves:** Uses leftover AI subscription quota overnight to build projects from your notes and sessions · `Developer Tools`
+
+> Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+
+`Rust` · ★ 1,310 · 128 forks · MIT · created 2026-12-08 · last push 2026-12-14\
+by **erkamyaman** (erKam) · 📍 Istanbul, Türkiye \(Turkey\)
 
 → [All Outside US repos found in December 2026](lists/new/2026-12/outside-us.md)
 
 ### Location unknown
 
-_Nothing new this week yet._
+#### [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+**What it solves:** Detects device hardware, picks a fitting local uncensored LLM, and installs and tunes it in Ollama. · `AI & ML`
+
+> Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+
+`Python` · ★ 6,439 · 659 forks · MIT · created 2026-12-10 · last push 2026-12-14\
+by **51bodila** (bodila)
+
+#### [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)
+**What it solves:** Tested Python library and MCP server for quant finance formulas, plus a strategy significance checker. · `Finance & Crypto`
+
+> The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+
+`Python` · ★ 3,842 · 850 forks · MIT · created 2026-12-09 · last push 2026-12-10\
+by **51bodila** (bodila)
+
+#### [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)
+**What it solves:** vLLM-based LLM inference engine with custom NKI kernels for serving large MoE models on AWS Trainium. · `AI & ML`
+
+> Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
+
+`Python` · ★ 3,471 · 1,805 forks · Apache-2.0 · created 2026-12-05 · last push 2026-12-14\
+by **Covex-Code** (Covex Code · org)
+
+#### [anshpay/simbox](https://github.com/anshpay/simbox)
+**What it solves:** Orchestrates mobile app builds and test comparisons across Linux and Mac workers, including Apple simulators on Linux. · `Developer Tools`
+
+> Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+
+`Python` · ★ 3,241 · 300 forks · MIT · created 2026-12-08 · last push 2026-12-14\
+by **anshpay** (Ansh)
+
+#### [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+**What it solves:** Tiny native remote desktop host that streams low-latency HEVC to any browser over Tailscale or LAN. · `Infrastructure & DevOps`
+
+> 0\.5 MB native remote desktop \(mac\+win\+linux/omarchy\), ultra-low-latency, butter smooth, built on Tailscale.
+
+`C` · ★ 3,102 · 244 forks · AGPL-3.0 · created 2026-12-02 · last push 2026-12-14\
+by **LewisOrton** (Lewis Orton)
 
 → [All Location unknown repos found in December 2026](lists/new/2026-12/location-unknown.md)
 

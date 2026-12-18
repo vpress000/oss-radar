@@ -2,11 +2,19 @@
 
 [← Back to the README](../../../README.md) · Sections: **SF Bay Area** · [Rest of US](rest-of-us.md) · [Outside US](outside-us.md) · [Location unknown](location-unknown.md)
 
-26 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-17.
+44 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-18.
 
-**Categories:** [AI & ML](#ai--ml) (6) · [Developer Tools](#developer-tools) (5) · [Infrastructure & DevOps](#infrastructure--devops) (2) · [Data & Databases](#data--databases) (2) · [Security](#security) (1) · [Web & Frontend](#web--frontend) (2) · [Mobile & Desktop](#mobile--desktop) (4) · [Science & Research](#science--research) (1) · [Hardware & IoT](#hardware--iot) (1) · [Games & Media](#games--media) (2)
+**Categories:** [AI & ML](#ai--ml) (13) · [Developer Tools](#developer-tools) (6) · [Infrastructure & DevOps](#infrastructure--devops) (3) · [Data & Databases](#data--databases) (2) · [Security](#security) (1) · [Web & Frontend](#web--frontend) (3) · [Mobile & Desktop](#mobile--desktop) (5) · [Science & Research](#science--research) (6) · [Hardware & IoT](#hardware--iot) (1) · [Games & Media](#games--media) (4)
 
 ## AI & ML
+
+### [juansebsol/re-pixel](https://github.com/juansebsol/re-pixel)
+**What it solves:** Desktop app and CLI for upscaling and restoring images locally with AI models. · `AI & ML`
+
+> RePixel is an open-source desktop application for AI image upscaling, enhancement and restoration, written in Rust.
+
+`Rust` · ★ 1,027 · 54 forks · Apache-2.0 · created 2026-11-24 · last push 2026-12-12\
+by **juansebsol** (Sebastian Solano) · 📍 San Francisco, CA
 
 ### [petergyang/video-explainer](https://github.com/petergyang/video-explainer)
 **What it solves:** Agent skill that generates short narrated explainer videos from a topic, doc, codebase or URL. · `AI & ML`
@@ -16,6 +24,14 @@
 `Python` · ★ 850 (+47 this week) · 99 forks · MIT · created 2026-11-15 · last push 2026-11-25\
 by **petergyang** (Peter Yang) · 📍 Bay Area, CA
 
+### [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router)
+**What it solves:** Scores each prompt on your machine and sends it to the cheapest Claude model that can handle it. · `AI & ML`
+
+> Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.
+
+`Python` · ★ 714 · 153 forks · Apache-2.0 · created 2026-11-25 · last push 2026-12-12\
+by **sherwinvishesh** (Sherwin Vishesh Jathanna) · 📍 San Francisco Bay Area, CA, US
+
 ### [NVIDIA/GeoNeMo](https://github.com/NVIDIA/GeoNeMo)
 **What it solves:** Gives AI agents GPU-accelerated geospatial tools, skills and a shared knowledge base. · `AI & ML`
 
@@ -23,6 +39,14 @@ by **petergyang** (Peter Yang) · 📍 Bay Area, CA
 
 `Python` · ★ 314 (+63 this week) · 49 forks · Apache-2.0 · created 2026-11-20 · last push 2026-12-01\
 by **NVIDIA** (NVIDIA Corporation · org) · 📍 2788 San Tomas Expressway, Santa Clara, CA, 95051
+
+### [lxe/inference-optimization](https://github.com/lxe/inference-optimization)
+**What it solves:** Searchable knowledge base of LLM inference optimization techniques, with measured results and an API. · `AI & ML`
+
+> A Markdown-first library of inference optimization techniques, with ranked search and a read-only API.
+
+`JavaScript` · ★ 281 · 37 forks · CC0-1.0 · created 2026-12-09 · last push 2026-12-12\
+by **lxe** (Aleksey Smolenchuk) · 📍 San Francisco, CA
 
 ### [nickvasilescu/os1-her](https://github.com/nickvasilescu/os1-her)
 **What it solves:** Voice-first personal assistant desktop app that delegates tasks to background agents. · `AI & ML`
@@ -47,6 +71,38 @@ by **NVIDIA** (NVIDIA Corporation · org) · 📍 2788 San Tomas Expressway, San
 
 `TypeScript` · ★ 118 (+5 this week) · 93 forks · Apache-2.0 · created 2026-11-09 · last push 2026-12-14\
 by **wey-gu** (Wey Gu) · 📍 SF
+
+### [facebookresearch/Mini-Frontier-Lab](https://github.com/facebookresearch/Mini-Frontier-Lab)
+**What it solves:** Benchmark that tests whether AI agents can do LLM training tasks, from pretraining to serving. · `AI & ML`
+
+> Can agents automate AI research and train language models from scratch?
+
+`Python` · ★ 111 · 10 forks · MIT · created 2026-12-06 · last push 2026-12-06\
+by **facebookresearch** (Meta Research · org) · 📍 Menlo Park, California
+
+### [simonw/cohere-transcribe-ui](https://github.com/simonw/cohere-transcribe-ui)
+**What it solves:** Local web UI for transcribing files, recordings and live speech with Cohere Transcribe 2 models. · `AI & ML`
+
+> A web UI for running the Cohere Transcribe 2 models on a Mac
+
+`Zig` · ★ 96 · 12 forks · Apache-2.0 · created 2026-12-07 · last push 2026-12-10\
+by **simonw** (Simon Willison) · 📍 Half Moon Bay, California
+
+### [Yueeeeeeee/MRPD](https://github.com/Yueeeeeeee/MRPD)
+**What it solves:** Merges RL-trained expert LLMs into one model by replaying their training logs. · `AI & ML`
+
+> Off-Policy Consolidation of Long-Horizon RL Experts
+
+`Python` · ★ 73 · 11 forks · Apache-2.0 · created 2026-11-19 · last push 2026-11-19\
+by **Yueeeeeeee** (Zhenrui) · 📍 Mountain View, CA
+
+### [0hq/superpro](https://github.com/0hq/superpro)
+**What it solves:** Runs one query through several LLMs in council, sweep or adversarial modes for deeper answers. · `AI & ML`
+
+> superpro mode
+
+`Python` · ★ 51 · 2 forks · MIT · created 2026-12-09 · last push 2026-12-09\
+by **0hq** (Will DePue) · 📍 San Francisco, California
 
 ### [dcramer/mild](https://github.com/dcramer/mild)
 **What it solves:** Manages a Gmail inbox with LLM-suggested labels and rules on a machine you own. · `AI & ML`
@@ -98,6 +154,14 @@ by **itsthecsguy** (thecsguy) · 📍 San Francisco, CA
 `TypeScript` · ★ 55 (+2 this week) · 8 forks · MIT · created 2026-11-25 · last push 2026-12-13\
 by **lxe** (Aleksey Smolenchuk) · 📍 San Francisco, CA
 
+### [vjeux/slean](https://github.com/vjeux/slean)
+**What it solves:** Drop-in Rust reimplementation of the Lean 4 toolchain that runs faster and uses less memory. · `Developer Tools`
+
+> A fast, Lean 4-compatible implementation in Rust \(experimental\)
+
+`Rust` · ★ 55 · 3 forks · Apache-2.0 · created 2026-12-08 · last push 2026-12-14\
+by **vjeux** (Christopher Chedeau) · 📍 East Palo Alto, California
+
 ## Infrastructure & DevOps
 
 ### [lxe/ferrite](https://github.com/lxe/ferrite)
@@ -115,6 +179,14 @@ by **lxe** (Aleksey Smolenchuk) · 📍 San Francisco, CA
 
 `TypeScript` · ★ 100 (+4 this week) · 10 forks · MIT · created 2026-12-02 · last push 2026-12-09\
 by **nyacg** (Robert Chandler) · 📍 San Francisco
+
+### [basedanarki/swapdrive](https://github.com/basedanarki/swapdrive)
+**What it solves:** CLI that offloads cold folders to R2/S3 as stubs and keeps hot files on local SSD. · `Infrastructure & DevOps`
+
+> Fast native Rust hot/cold object storage, folder mirror backup, and agent-first swap CLI for Cloudflare R2, S3, and APFS/Linux reflinks
+
+`Rust` · ★ 67 · 1 forks · MIT · created 2026-12-07 · last push 2026-12-08\
+by **basedanarki** (anarki) · 📍 SF
 
 ## Data & Databases
 
@@ -153,6 +225,14 @@ by **raullenchai** (Raullen Chai) · 📍 San Francisco
 
 `TypeScript` · ★ 300 (+96 this week) · 35 forks · Apache-2.0 · created 2026-12-03 · last push 2026-12-10\
 by **ericflo** (Eric Florenzano) · 📍 San Francisco, CA
+
+### [aidenybai/fast-justify](https://github.com/aidenybai/fast-justify)
+**What it solves:** Justifies web paragraphs with Knuth-Plass line breaking to avoid uneven word gaps. · `Web & Frontend`
+
+> Fast paragraph justification for the web
+
+`TypeScript` · ★ 106 · 1 forks · MIT · created 2026-12-10 · last push 2026-12-11\
+by **aidenybai** (Aiden Bai) · 📍 sf
 
 ### [obra/edition](https://github.com/obra/edition)
 **What it solves:** Self-hosted RSS reader that clusters overlapping stories into neutral cited briefings. · `Web & Frontend`
@@ -196,7 +276,37 @@ by **asadm** (Asad Memon) · 📍 San Francisco Bay Area
 `C` · ★ 66 (+3 this week) · 2 forks · other license · created 2026-11-10 · last push 2026-12-04\
 by **progrium** (Jeff Lindsay) · 📍 Oakland, CA
 
+### [joeblau/broski](https://github.com/joeblau/broski)
+**What it solves:** Animated 3D persona view for iPhone, iPad and Mac SwiftUI apps, with gestures and face tracking. · `Mobile & Desktop`
+
+`Swift` · ★ 57 · 10 forks · no license · created 2026-12-08 · last push 2026-12-13\
+by **joeblau** (Joe Blau) · 📍 San Francisco, CA
+
 ## Science & Research
+
+### [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)
+**What it solves:** One pretrained foundation model that embeds and decodes EEG, MEG, iEEG, fMRI and fNIRS recordings. · `Science & Research`
+
+> Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
+
+`Jupyter Notebook` · ★ 1,574 · 219 forks · MIT · created 2026-12-09 · last push 2026-12-09\
+by **facebookresearch** (Meta Research · org) · 📍 Menlo Park, California
+
+### [facebookresearch/loopmap](https://github.com/facebookresearch/loopmap)
+**What it solves:** Structure-from-motion that loops a feedforward transformer to refine camera poses and depth. · `Science & Research`
+
+> LoopMap: Structure-from-Motion by Looping a Feedforward Transformer
+
+`Python` · ★ 677 · 33 forks · other license · created 2026-12-04 · last push 2026-12-11\
+by **facebookresearch** (Meta Research · org) · 📍 Menlo Park, California
+
+### [qiayuanl/roto](https://github.com/qiayuanl/roto)
+**What it solves:** Retargets human motion clips onto MuJoCo humanoid robots with whole-trajectory SQP optimization. · `Science & Research`
+
+> Whole-trajectory SQP retargeting of human motion to humanoid robots
+
+`Python` · ★ 231 · 12 forks · Apache-2.0 · created 2026-12-07 · last push 2026-12-07\
+by **qiayuanl** (Qiayuan Liao) · 📍 Berkeley
 
 ### [NVIDIA/cugeo](https://github.com/NVIDIA/cugeo)
 **What it solves:** GPU libraries for vector geometry queries, raster processing and coordinate transforms. · `Science & Research`
@@ -205,6 +315,22 @@ by **progrium** (Jeff Lindsay) · 📍 Oakland, CA
 
 `C\+\+` · ★ 187 (+23 this week) · 12 forks · Apache-2.0 · created 2026-11-20 · last push 2026-11-30\
 by **NVIDIA** (NVIDIA Corporation · org) · 📍 2788 San Tomas Expressway, Santa Clara, CA, 95051
+
+### [facebookresearch/grog3d](https://github.com/facebookresearch/grog3d)
+**What it solves:** Generates complete 3D scene meshes from a few unposed images. · `Science & Research`
+
+> Official pytorch implementation of "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views"
+
+`Python` · ★ 76 · 4 forks · other license · created 2026-12-07 · last push 2026-12-11\
+by **facebookresearch** (Meta Research · org) · 📍 Menlo Park, California
+
+### [facebookresearch/surround](https://github.com/facebookresearch/surround)
+**What it solves:** Generates camera-controlled 360-degree video from a few input images. · `Science & Research`
+
+> Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning
+
+`Python` · ★ 55 · 3 forks · other license · created 2026-12-09 · last push 2026-12-11\
+by **facebookresearch** (Meta Research · org) · 📍 Menlo Park, California
 
 ## Hardware & IoT
 
@@ -233,3 +359,19 @@ by **francosae** (Paul) · 📍 San Francisco, CA
 
 `TypeScript` · ★ 54 (+1 this week) · 11 forks · other license · created 2026-11-24 · last push 2026-11-29\
 by **germanfndez** (Germán Fernández) · 📍 San Francisco, California
+
+### [azselim/localsend-nx](https://github.com/azselim/localsend-nx)
+**What it solves:** Sends files and text between a homebrew Nintendo Switch and other devices over the LocalSend protocol. · `Games & Media`
+
+> Unofficial LocalSend client for Nintendo Switch homebrew. "Airdrop" files and text between your Switch and phones or computers over Wi-Fi.
+
+`C\+\+` · ★ 53 · 1 forks · Apache-2.0 · created 2026-12-01 · last push 2026-12-10\
+by **azselim** (Adam Selim) · 📍 sf
+
+### [tyscorp/openpete](https://github.com/tyscorp/openpete)
+**What it solves:** Native PC port of the PS1 Spyro trilogy, built by recompiling your own disc's game code. · `Games & Media`
+
+> Spyro 1/2/3 Recompilation
+
+`C` · ★ 50 · 7 forks · MIT · created 2026-11-20 · last push 2026-12-10\
+by **tyscorp** (Tyson Cleary) · 📍 San Francisco, CA

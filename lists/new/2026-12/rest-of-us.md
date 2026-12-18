@@ -2,9 +2,9 @@
 
 [← Back to the README](../../../README.md) · Sections: [SF Bay Area](sf-bay-area.md) · **Rest of US** · [Outside US](outside-us.md) · [Location unknown](location-unknown.md)
 
-96 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-17.
+161 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-18.
 
-**Categories:** [AI & ML](#ai--ml) (29) · [Developer Tools](#developer-tools) (16) · [Infrastructure & DevOps](#infrastructure--devops) (7) · [Data & Databases](#data--databases) (1) · [Security](#security) (4) · [Web & Frontend](#web--frontend) (6) · [Mobile & Desktop](#mobile--desktop) (10) · [Science & Research](#science--research) (5) · [Hardware & IoT](#hardware--iot) (3) · [Games & Media](#games--media) (15)
+**Categories:** [AI & ML](#ai--ml) (45) · [Developer Tools](#developer-tools) (31) · [Infrastructure & DevOps](#infrastructure--devops) (7) · [Data & Databases](#data--databases) (1) · [Security](#security) (8) · [Web & Frontend](#web--frontend) (11) · [Mobile & Desktop](#mobile--desktop) (15) · [Science & Research](#science--research) (12) · [Hardware & IoT](#hardware--iot) (7) · [Finance & Crypto](#finance--crypto) (1) · [Games & Media](#games--media) (22) · [Other](#other) (1)
 
 ## AI & ML
 
@@ -78,6 +78,14 @@ by **Blackfrost-AI** (Terrell A Lancaster) · 📍 Las Vegas, NV
 `Python` · ★ 287 (+165 this week) · 17 forks · MIT · created 2026-12-01 · last push 2026-12-13\
 by **Hongyang-Du** (Hongyang Du) · 📍 United States
 
+### [slavingia/mote](https://github.com/slavingia/mote)
+**What it solves:** Minimal low-token AI agent with file-based memory, skills, git history and an MCP client. · `AI & ML`
+
+> A small, token-frugal single agent: a soul, memory, skills, git, and a tiny MCP client
+
+`Python` · ★ 229 · 18 forks · MIT · created 2026-11-23 · last push 2026-12-10\
+by **slavingia** (Sahil Lavingia) · 📍 New York, NY
+
 ### [PyModel/verdict](https://github.com/PyModel/verdict)
 **What it solves:** macOS menu bar app that runs Decider models locally and serves a decisions API. · `AI & ML`
 
@@ -102,6 +110,14 @@ by **willdphan** (William Phan) · 📍 USA
 `Kotlin` · ★ 200 (+9 this week) · 17 forks · Apache-2.0 · created 2026-11-23 · last push 2026-12-10\
 by **mallahyari** (Mehdi Allahyari) · 📍 Atlanta
 
+### [Generated-Computers/GCPU](https://github.com/Generated-Computers/GCPU)
+**What it solves:** Runs LLM agents, their sandbox and tools inside one persistent GPU graph to cut latency. · `AI & ML`
+
+> The operating system for AI agents, running entirely inside the GPU.
+
+`Python` · ★ 197 · 22 forks · Apache-2.0 · created 2026-12-09 · last push 2026-12-14\
+by **Generated-Computers** (Generated Computers · org) · 📍 United States of America
+
 ### [Kiteretsu77/CodecOPSD](https://github.com/Kiteretsu77/CodecOPSD)
 **What it solves:** Prunes redundant reference tokens with a video codec to speed up reference-conditioned image and video generation. · `AI & ML`
 
@@ -118,6 +134,14 @@ by **Kiteretsu77** · 📍 Charlottesville, Virginia
 `JavaScript` · ★ 193 (+39 this week) · 18 forks · other license · created 2026-11-27 · last push 2026-11-27\
 by **jasonc00person** (Jason Cooperson) · 📍 Austin, TX
 
+### [dyfcalid/code-any-shape](https://github.com/dyfcalid/code-any-shape)
+**What it solves:** Generates editable Blender 3D programs from a single image with a 4B vision-language model. · `AI & ML`
+
+> ✏️ Code Any Shape: one image in, an editable 3D program out. A 4B vision-language model that writes GeoFunc programs \(executed in Blender\) in a single forward pass.
+
+`Python` · ★ 185 · 9 forks · Apache-2.0 · created 2026-12-07 · last push 2026-12-12\
+by **dyfcalid** (Zehan Zheng) · 📍 Baltimore, USA
+
 ### [Horace-Maxwell/factpack](https://github.com/Horace-Maxwell/factpack)
 **What it solves:** Self-hosted agent that reads hundreds of sources and sends a daily, fact-checked news brief to chat apps. · `AI & ML`
 
@@ -125,6 +149,14 @@ by **jasonc00person** (Jason Cooperson) · 📍 Austin, TX
 
 `Python` · ★ 168 (+89 this week) · 19 forks · Apache-2.0 · created 2026-11-30 · last push 2026-12-11\
 by **Horace-Maxwell** (Horace) · 📍 Pittsburgh
+
+### [future-agi/omega](https://github.com/future-agi/omega)
+**What it solves:** TypeScript framework for long-running, durable multi-agent AI teams. · `AI & ML`
+
+> Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams \(Apache-2.0\)
+
+`TypeScript` · ★ 163 · 15 forks · Apache-2.0 · created 2026-12-10 · last push 2026-12-14\
+by **future-agi** (Future AGI · org) · 📍 United States of America
 
 ### [allenai/dr-tulu2](https://github.com/allenai/dr-tulu2)
 **What it solves:** Training and evaluation code for a small deep research agent trained with RL in simulated search environments. · `AI & ML`
@@ -142,6 +174,22 @@ by **allenai** (Ai2 · org) · 📍 Seattle, WA
 `Python` · ★ 111 (+6 this week) · 5 forks · Apache-2.0 · created 2026-12-01 · last push 2026-12-13\
 by **Iturintel** (Itur AI · org) · 📍 United States of America
 
+### [raspy135/Tsuki](https://github.com/raspy135/Tsuki)
+**What it solves:** Turns daily LLM usage into nightly continual-RL weight updates on the same GPU. · `AI & ML`
+
+> Pure-Rust O\(1\)-VRAM continual RL & self-distillation engine for SmallTide \(Qwen4-35B-A3B\). Serves by day, learns by night
+
+`Rust` · ★ 106 · 13 forks · no license · created 2026-12-10 · last push 2026-12-13\
+by **raspy135** (raspy) · 📍 Santa Barbara, CA, USA
+
+### [browser-use/ui-harness](https://github.com/browser-use/ui-harness)
+**What it solves:** Lets AI agents control your logged-in Chrome and native macOS apps over MCP. · `AI & ML`
+
+> Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.
+
+`Go` · ★ 103 · 6 forks · MIT · created 2026-12-08 · last push 2026-12-11\
+by **browser-use** (Browser Use · org) · 📍 United States of America
+
 ### [raspy135/SmallTide](https://github.com/raspy135/SmallTide)
 **What it solves:** Runs large MoE language models on 16 GB GPUs by loading experts adaptively. · `AI & ML`
 
@@ -149,6 +197,22 @@ by **Iturintel** (Itur AI · org) · 📍 United States of America
 
 `Rust` · ★ 97 (+35 this week) · 13 forks · MIT · created 2026-11-22 · last push 2026-12-13\
 by **raspy135** (raspy) · 📍 Santa Barbara, CA, USA
+
+### [GoyalIshaan/one_piece](https://github.com/GoyalIshaan/one_piece)
+**What it solves:** Runs and evaluates multi-agent swarms with recursive delegation on software tasks. · `AI & ML`
+
+> A modular swarm RLM harness for software engineering, systems optimization, and research. Experiment with recursive delegation, team structures, and verification.
+
+`TypeScript` · ★ 93 · 0 forks · MIT · created 2026-11-21 · last push 2026-12-13\
+by **GoyalIshaan** (Ishaan Goyal) · 📍 Champaign, Illinois, USA
+
+### [StS-Apotheosis/Apotheosis](https://github.com/StS-Apotheosis/Apotheosis)
+**What it solves:** Plays Slay the Spire at Ascension 20 using a deep RL model, with advise and search modes. · `AI & ML`
+
+> Slay the Spire AI targeting A20H
+
+`Rust` · ★ 93 · 12 forks · MIT · created 2026-12-04 · last push 2026-12-12\
+by **StS-Apotheosis** (org) · 📍 United States of America
 
 ### [LucianoCirino/h3-side-by-side-chain](https://github.com/LucianoCirino/h3-side-by-side-chain)
 **What it solves:** ComfyUI workflows for long, chained character swaps in video using MiniMax H3 latent pinning. · `AI & ML`
@@ -196,6 +260,14 @@ by **sybil-solutions** (Sybil Solutions · org) · 📍 United States of America
 `Cuda` · ★ 74 (+2 this week) · 7 forks · Apache-2.0 · created 2026-11-16 · last push 2026-11-23\
 by **dangxingyu** (Xingyu Dang) · 📍 Princeton, NJ
 
+### [AgentExams/OlympicBench](https://github.com/AgentExams/OlympicBench)
+**What it solves:** Benchmarks coding agents writing humanoid controllers for simulated Olympic events. · `AI & ML`
+
+> OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid, scored against human world records.
+
+`TypeScript` · ★ 73 · 0 forks · Apache-2.0 · created 2026-12-08 · last push 2026-12-14\
+by **AgentExams** (Agent Exams · org) · 📍 United States of America
+
 ### [modulate-ai/velma-mcp](https://github.com/modulate-ai/velma-mcp)
 **What it solves:** MCP server that gives agents deepfake detection, PII redaction and transcription via Velma. · `AI & ML`
 
@@ -228,6 +300,14 @@ by **0xSero** · 📍 United States
 `Python` · ★ 64 (+6 this week) · 1 forks · MIT · created 2026-11-21 · last push 2026-12-11\
 by **modulate-ai** (Modulate · org) · 📍 Cambridge, MA
 
+### [anthropics/multi-agent-political-economy](https://github.com/anthropics/multi-agent-political-economy)
+**What it solves:** Harness and prompts to reproduce five multi-agent experiments on cooperation and coordination failures. · `AI & ML`
+
+> Prompts and harness for five simulated multi-agent experiments.
+
+`Python` · ★ 56 · 4 forks · Apache-2.0 · created 2026-12-04 · last push 2026-12-07\
+by **anthropics** (Anthropic · org) · 📍 United States of America
+
 ### [maddiedreese/shard](https://github.com/maddiedreese/shard)
 **What it solves:** Pools compute across Macs and PCs over Ethernet to run bigger local GGUF models via llama.cpp RPC · `AI & ML`
 
@@ -236,7 +316,63 @@ by **modulate-ai** (Modulate · org) · 📍 Cambridge, MA
 `Shell` · ★ 56 (+2 this week) · 7 forks · MIT · created 2026-12-02 · last push 2026-12-02\
 by **maddiedreese** (Maddie D. Reese) · 📍 San Diego, California
 
+### [jcpsimmons/refusal-dimmer](https://github.com/jcpsimmons/refusal-dimmer)
+**What it solves:** Reimplements runtime refusal-direction ablation on Gemma with measurements and a matching detector. · `AI & ML`
+
+> Switch off refusals in Gemma 4 12B at runtime with one 15 KB vector and a forward hook. Zero weights changed.
+
+`Python` · ★ 55 · 17 forks · MIT · created 2026-12-08 · last push 2026-12-08\
+by **jcpsimmons** (Dr. Josh C. Simmons) · 📍 Phoenix, AZ
+
+### [paolotosolini/nano-banana-3-layer-explode](https://github.com/paolotosolini/nano-banana-3-layer-explode)
+**What it solves:** Splits photos and 360-degree panoramas into depth layers and lets users explore them in a 3D viewer. · `AI & ML`
+
+> Split photos and 360° panoramas into layers with Nano Banana 3, then explore them in 3D \(Three.js\)
+
+`TypeScript` · ★ 54 · 6 forks · MIT · created 2026-12-10 · last push 2026-12-10\
+by **paolotosolini** · 📍 Bellevue WA
+
+### [bespokelabsai/multi-agent-coordination-bench](https://github.com/bespokelabsai/multi-agent-coordination-bench)
+**What it solves:** Benchmark of long-horizon tasks that measures how well teams of AI agents coordinate. · `AI & ML`
+
+> Multi Agent Coordination Bench, a benchmark of natively multi-agent long-horizon tasks that measure the coordination capabilities of frontier models.
+
+`Python` · ★ 52 · 3 forks · Apache-2.0 · created 2026-11-18 · last push 2026-12-12\
+by **bespokelabsai** (Bespoke Labs · org) · 📍 United States of America
+
+### [allenai/RobotDLSS](https://github.com/allenai/RobotDLSS)
+**What it solves:** Turns simulated robot videos into photorealistic, pixel-aligned frames using reference photos. · `AI & ML`
+
+> RobotDLSS: Sim-to-Real Rendering from Reference Images \(inference code\)
+
+`Python` · ★ 51 · 1 forks · other license · created 2026-11-15 · last push 2026-12-10\
+by **allenai** (Ai2 · org) · 📍 Seattle, WA
+
+### [arthuryeti/advnt-screen-parser](https://github.com/arthuryeti/advnt-screen-parser)
+**What it solves:** Parses iOS screenshots on CPU into tap-ready UI elements for mobile agents, using icon detection and OCR. · `AI & ML`
+
+> CPU-fast iOS screen parser for mobile AI agents: 99-class YOLOv11m ONNX icon detector \(95.3% mAP@50, 94.9% recall\) \+ RapidOCR \+ geometric UI tree
+
+`Python` · ★ 50 · 7 forks · other license · created 2026-11-26 · last push 2026-11-26\
+by **arthuryeti** (Arthur Itey) · 📍 Paris, France \(Remote / Reloc OK\)
+
+### [Yuchi-Wang02/ink-and-motion](https://github.com/Yuchi-Wang02/ink-and-motion)
+**What it solves:** Agent skill that helps visual AI agents with art direction and composition for illustrations. · `AI & ML`
+
+> Art direction for visual AI agents. Find the idea that holds a scene together, learn from real prompts and drawings, and turn the idea into a working interaction.
+
+`Python` · ★ 50 · 1 forks · MIT · created 2026-12-04 · last push 2026-12-09\
+by **Yuchi-Wang02** (Yuchi Wang) · 📍 Washington, DC
+
 ## Developer Tools
+
+### [google/anneal](https://github.com/google/anneal)
+**What it solves:** Formally verifies Rust programs, including unsafe code, against specifications in Lean 4. · `Developer Tools`
+
+> Formal verification for Rust programs in Lean 4
+
+`Lean` · ★ 4,574 · 146 forks · Apache-2.0 · created 2026-11-24 · last push 2026-12-14\
+by **google** (Google · org) · 📍 United States of America
 
 ### [githubnext/projections](https://github.com/githubnext/projections)
 **What it solves:** Generates customizable visual representations of a codebase and its changes so reviewers can follow pull requests. · `Developer Tools`
@@ -245,6 +381,14 @@ by **maddiedreese** (Maddie D. Reese) · 📍 San Diego, California
 
 `Rust` · ★ 1,215 (+960 this week) · 32 forks · MIT · created 2026-11-14 · last push 2026-12-14\
 by **githubnext** (GitHub Next · org) · 📍 United States of America
+
+### [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)
+**What it solves:** Agent skill that matches, fixes, audits and draws UI icons, with a bundled SVG checker. · `Developer Tools`
+
+> One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.
+
+`Python` · ★ 762 · 44 forks · MIT · created 2026-12-09 · last push 2026-12-09\
+by **Jaksenc** (Jaksen Charles) · 📍 NYC
 
 ### [firecrawl/yoji](https://github.com/firecrawl/yoji)
 **What it solves:** Desktop app unifying tasks, calendar, inbox and AI agents on a Convex deployment you own. · `Developer Tools`
@@ -270,6 +414,22 @@ by **sidharthrajaram** (Sid Rajaram) · 📍 United States of America, Earth
 `Python` · ★ 248 · 1 forks · MIT · created 2026-11-17 · last push 2026-11-30\
 by **ccarter01011** (Charles) · 📍 San Antonio, Tx
 
+### [0xSero/claude-exit](https://github.com/0xSero/claude-exit)
+**What it solves:** Backs up and verifies Claude Code sessions, then fully uninstalls Claude software. · `Developer Tools`
+
+> Salvage all Claude Code sessions and data, verify the backup, then completely remove every trace of Claude software
+
+`Shell` · ★ 211 · 20 forks · MIT · created 2026-12-10 · last push 2026-12-10\
+by **0xSero** · 📍 United States
+
+### [sybil-solutions/canvi](https://github.com/sybil-solutions/canvi)
+**What it solves:** Self-hosted tailnet canvas where agents publish docs and people edit and comment back. · `Developer Tools`
+
+> A canvas for a tailnet: agents publish, people edit and comment
+
+`JavaScript` · ★ 186 · 19 forks · no license · created 2026-12-04 · last push 2026-12-11\
+by **sybil-solutions** (Sybil Solutions · org) · 📍 United States of America
+
 ### [jmschrei/auto-optimize](https://github.com/jmschrei/auto-optimize)
 **What it solves:** Claude Code skill that iteratively optimizes code speed and memory with benchmarks and dashboards. · `Developer Tools`
 
@@ -278,6 +438,22 @@ by **ccarter01011** (Charles) · 📍 San Antonio, Tx
 `Python` · ★ 161 (+14 this week) · 9 forks · MIT · created 2026-11-21 · last push 2026-11-29\
 by **jmschrei** (Jacob Schreiber) · 📍 Worcester, MA
 
+### [stefanpenner/git-mq](https://github.com/stefanpenner/git-mq)
+**What it solves:** Git-native local merge queue with stacked worktrees for parallel coding agents. · `Developer Tools`
+
+> Local PRs, stacked worktrees, and a merge queue in Git refs — for coding agents.
+
+`Rust` · ★ 126 · 3 forks · MIT · created 2026-12-08 · last push 2026-12-14\
+by **stefanpenner** (Stefan Penner) · 📍 Salt Lake City, Utah
+
+### [expo/ibex](https://github.com/expo/ibex)
+**What it solves:** Small TypeScript VM that shares data directly with Rust and has capability security. · `Developer Tools`
+
+> JIT-less TypeScript VM where Rust and TypeScript share data directly. Fast. Petite. CapSec.
+
+`Rust` · ★ 122 · 6 forks · MIT · created 2026-12-02 · last push 2026-12-14\
+by **expo** (Expo · org) · 📍 United States of America
+
 ### [foursmith/vl](https://github.com/foursmith/vl)
 **What it solves:** Terminal UI for reading code, reviewing git diffs and making quick edits. · `Developer Tools`
 
@@ -285,6 +461,14 @@ by **jmschrei** (Jacob Schreiber) · 📍 Worcester, MA
 
 `Go` · ★ 118 (+6 this week) · 4 forks · MIT · created 2026-11-15 · last push 2026-12-11\
 by **foursmith** (Foursmith · org) · 📍 United States of America
+
+### [mattt/mdexclude](https://github.com/mattt/mdexclude)
+**What it solves:** Command-line tool to add or remove folders from macOS Spotlight's exclusion list. · `Developer Tools`
+
+> Exclude folders from Spotlight indexing on macOS
+
+`Swift` · ★ 108 · 0 forks · MIT · created 2026-12-10 · last push 2026-12-10\
+by **mattt** (Mattt) · 📍 Portland, OR
 
 ### [dmmulroy/rex-sdk](https://github.com/dmmulroy/rex-sdk)
 **What it solves:** Typed Effect-based TypeScript SDK for controlling Rex terminal sessions, panes and tunnels. · `Developer Tools`
@@ -310,6 +494,14 @@ by **alecharmon** (Alec) · 📍 nyc
 `Rust` · ★ 85 (+13 this week) · 10 forks · Apache-2.0 · created 2026-11-20 · last push 2026-12-14\
 by **praveenperera** (Praveen Perera) · 📍 Austin, TX
 
+### [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
+**What it solves:** Speeds up Rust builds using an LLVM-free backend and a shared machine-wide build store. · `Developer Tools`
+
+> Faster Rust builds without LLVM. flint runs your normal cargo commands with an LLVM-free backend and a build store every checkout on the machine shares.
+
+`Rust` · ★ 76 · 5 forks · MIT · created 2026-12-07 · last push 2026-12-12\
+by **Ataraxy-Labs** (Ataraxy Labs Inc. · org) · 📍 United States of America
+
 ### [hazemdawahi/fewer](https://github.com/hazemdawahi/fewer)
 **What it solves:** Cuts Claude Code token usage by trimming context and carrying state across chats. · `Developer Tools`
 
@@ -334,6 +526,14 @@ by **DandanITman** (Dan) · 📍 Washington DC
 `Python` · ★ 70 (+3 this week) · 3 forks · OFL-1.1 · created 2026-11-26 · last push 2026-11-26\
 by **HelixDB** (org) · 📍 United States of America
 
+### [rebasedinc/subrosa](https://github.com/rebasedinc/subrosa)
+**What it solves:** Rust build system and test runner that shares verified outputs across worktrees and agents. · `Developer Tools`
+
+> The foundation for the future of Rust tooling.
+
+`Rust` · ★ 68 · 3 forks · Apache-2.0 · created 2026-12-07 · last push 2026-12-14\
+by **rebasedinc** (Rebased · org) · 📍 United States of America
+
 ### [graiz/KittyBrowser](https://github.com/graiz/KittyBrowser)
 **What it solves:** Renders headless Chrome pages in a terminal pane so users and coding agents can browse together. · `Developer Tools`
 
@@ -341,6 +541,22 @@ by **HelixDB** (org) · 📍 United States of America
 
 `Rust` · ★ 66 (+3 this week) · 7 forks · MIT · created 2026-11-13 · last push 2026-12-13\
 by **graiz** (Greg Raiz) · 📍 Boston, MA
+
+### [seandavi/pi-freehand](https://github.com/seandavi/pi-freehand)
+**What it solves:** Adds a minimal-tool Freehand mode to the pi coding agent with usage metering across runs. · `Developer Tools`
+
+> Freehand mode for pi: one bash tool, a minimal prompt, and a meter that rolls up usage from nested pi runs
+
+`TypeScript` · ★ 66 · 6 forks · other license · created 2026-12-05 · last push 2026-12-05\
+by **seandavi** (Sean Davis) · 📍 Ellicott City, MD, USA
+
+### [guxxx270/x-mem](https://github.com/guxxx270/x-mem)
+**What it solves:** Shared local Markdown memory for multiple coding agents, with retrieval and rule hooks. · `Developer Tools`
+
+> 给编程 agent 用的本地 Markdown 记忆（Go 单文件）
+
+`Go` · ★ 65 · 0 forks · no license · created 2026-11-26 · last push 2026-12-13\
+by **guxxx270** (Quanju Gu) · 📍 Los Angeles
 
 ### [githubnext/superego](https://github.com/githubnext/superego)
 **What it solves:** Desktop app and daemon that keep coding agents running across machines. · `Developer Tools`
@@ -356,6 +572,14 @@ by **githubnext** (GitHub Next · org) · 📍 United States of America
 `HTML` · ★ 61 · 3 forks · MIT · created 2026-11-20 · last push 2026-12-07\
 by **ClarkOhlenbusch** (Clark Ohlenbusch) · 📍 Boston, MA
 
+### [jdegoes/shem](https://github.com/jdegoes/shem)
+**What it solves:** Durable, typed actors and functions on Effect, with providers for memory, SQLite, Effect Cluster, Cloudflare and Golem. · `Developer Tools`
+
+> Shem: durable, typed actors and functions on Effect — with Schemas for everything
+
+`TypeScript` · ★ 60 · 0 forks · Apache-2.0 · created 2026-12-07 · last push 2026-12-14\
+by **jdegoes** (John A. De Goes) · 📍 Maryland, USA
+
 ### [fzakaria/borrir](https://github.com/fzakaria/borrir)
 **What it solves:** Borrow checker, zero-libc stdlib and package manager operating directly on raw LLVM IR · `Developer Tools`
 
@@ -363,6 +587,30 @@ by **ClarkOhlenbusch** (Clark Ohlenbusch) · 📍 Boston, MA
 
 `Rust` · ★ 58 (+5 this week) · 3 forks · MIT · created 2026-11-28 · last push 2026-12-07\
 by **fzakaria** (Farid Zakaria) · 📍 Santa Cruz, CA
+
+### [masterhej/cybercenter](https://github.com/masterhej/cybercenter)
+**What it solves:** Terminal dashboard that combines system telemetry, live global data feeds and audio visualization in one binary. · `Developer Tools`
+
+> High-DPI Linux terminal control wall with Kitty GPU graphics, keyless live global feeds, 6-page system telemetry, and real-time audio DSP. By CYBER FRACTURE.
+
+`Rust` · ★ 58 · 0 forks · MPL-2.0 · created 2026-12-12 · last push 2026-12-14\
+by **masterhej** (Master Hej) · 📍 USA
+
+### [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory)
+**What it solves:** Runs AI coding agents in sandboxes and checks their PRs offline with gates and human approval of exact commits. · `Developer Tools`
+
+> Open-source, local-first software factory for AI coding agents — sandboxed runs with zero write credentials, offline deterministic gates, team governance, and exact-commit human approvals.
+
+`TypeScript` · ★ 55 · 11 forks · Apache-2.0 · created 2026-11-22 · last push 2026-12-14\
+by **agentrail-co** (Agentrail · org) · 📍 United States of America
+
+### [CharlesHoskinson/selune](https://github.com/CharlesHoskinson/selune)
+**What it solves:** Lets several coding agents edit one MoonBit repo in sandboxed worktrees, verified before each commit. · `Developer Tools`
+
+> Selûne — Agentic programming platform for MoonBit 1.0 RC1 with MARS 1.0 formal obligations, isolated worktree cells, repository LLM wiki, and SelûneCraft WebGL2 voxel sandbox
+
+`JavaScript` · ★ 53 · 16 forks · Apache-2.0 · created 2026-11-29 · last push 2026-12-12\
+by **CharlesHoskinson** (Charles Hoskinson) · 📍 Boulder, Colorado
 
 ## Infrastructure & DevOps
 
@@ -450,6 +698,38 @@ by **NebuSec** (Nebula Security · org) · 📍 United States of America
 `Go` · ★ 575 (+85 this week) · 258 forks · AGPL-3.0 · created 2026-11-21 · last push 2026-12-13\
 by **sresarehumantoo** (Owen Pierce) · 📍 Detroit, MI
 
+### [therandomsecurityguy/aperture](https://github.com/therandomsecurityguy/aperture)
+**What it solves:** Monitors and governs AI coding agents across a fleet with audit trails and enforcement. · `Security`
+
+> See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.
+
+`Go` · ★ 169 · 13 forks · BSD-3-Clause · created 2026-12-03 · last push 2026-12-14\
+by **therandomsecurityguy** (Derek C.) · 📍 Austin, TX
+
+### [falsidge/bedROP](https://github.com/falsidge/bedROP)
+**What it solves:** Exploit entrypoint that runs homebrew JS payloads via Minecraft Bedrock on Switch 2. · `Security`
+
+> Minecraft Bedrock switch entrypoint
+
+`JavaScript` · ★ 110 · 7 forks · no license · created 2026-12-05 · last push 2026-12-11\
+by **falsidge** · 📍 California
+
+### [CamouBrowser/camouwolf](https://github.com/CamouBrowser/camouwolf)
+**What it solves:** Anti-detect Chromium build that spoofs consistent device fingerprints for scraping and agents. · `Security`
+
+> Stealth browser for chrome
+
+`C` · ★ 89 · 11 forks · other license · created 2026-11-18 · last push 2026-12-14\
+by **CamouBrowser** (Camoubrowser · org) · 📍 United States of America
+
+### [PeterPotter1980/FindMe](https://github.com/PeterPotter1980/FindMe)
+**What it solves:** Scans public sources for your personal data and generates removal requests to data brokers. · `Security`
+
+> Find out what the internet knows about you, then start getting it removed. Free downloads for Windows and Android: 15 built-in scans, auto-pivot, a graded dossier and removal letters. No account needed; free API keys improve web results.
+
+★ 84 · 13 forks · other license · created 2026-12-04 · last push 2026-12-12\
+by **PeterPotter1980** (Mr. D.) · 📍 Wichita, KS, USA
+
 ### [hgarrereyn/STITCHplusplus](https://github.com/hgarrereyn/STITCHplusplus)
 **What it solves:** Fuzzes APIs by chaining typed endpoint stubs into programs to find crashes and failed checks. · `Security`
 
@@ -476,6 +756,14 @@ by **tracebit-com** (Tracebit · org) · 📍 United States of America
 `TypeScript` · ★ 334 (+71 this week) · 80 forks · MIT · created 2026-11-24 · last push 2026-12-03\
 by **jasonc00person** (Jason Cooperson) · 📍 Austin, TX
 
+### [finktheartist/capsule-club-ui](https://github.com/finktheartist/capsule-club-ui)
+**What it solves:** Drop-in 3D cel-shaded Web Components for playful UI controls. · `Web & Frontend`
+
+> Playful 3D cel-shaded gacha UI components with 50 holographic die-cut vinyl stickers, WebGL2 MRT ink outlines, studio foley audio, and zero-build Web Components.
+
+`HTML` · ★ 161 · 17 forks · other license · created 2026-12-06 · last push 2026-12-07\
+by **finktheartist** (Justin Finkelman) · 📍 Chicago, IL
+
 ### [finktheartist/aura-clash-ui](https://github.com/finktheartist/aura-clash-ui)
 **What it solves:** Drop-in web components with WebGL fighting-game effects for common UI controls. · `Web & Frontend`
 
@@ -491,6 +779,28 @@ by **finktheartist** (Justin Finkelman) · 📍 Chicago, IL
 
 `Rust` · ★ 125 (+7 this week) · 3 forks · Apache-2.0 · created 2026-12-01 · last push 2026-12-12\
 by **wesleygrimes** (Wes Grimes) · 📍 North Carolina, USA
+
+### [KylonAI/self-driving-seo](https://github.com/KylonAI/self-driving-seo)
+**What it solves:** Agent skills and scripts that audit Search Console, draft SEO fixes and watch published pages. · `Web & Frontend`
+
+> An open-source SEO loop run by AI agents: Find, Draft, You publish, Watch. Packaged as Skills, scripts, and Automation templates for Kylon, Claude Code, or Codex.
+
+`Python` · ★ 88 · 11 forks · MIT · created 2026-12-08 · last push 2026-12-13\
+by **KylonAI** (Kylon · org) · 📍 United States of America
+
+### [finktheartist/cutout](https://github.com/finktheartist/cutout)
+**What it solves:** Twelve illustrated, interactive web component controls usable as standalone scripts. · `Web & Frontend`
+
+`JavaScript` · ★ 83 · 5 forks · MIT · created 2026-12-12 · last push 2026-12-12\
+by **finktheartist** (Justin Finkelman) · 📍 Chicago, IL
+
+### [lobehub/lobe-live2d-editor](https://github.com/lobehub/lobe-live2d-editor)
+**What it solves:** Converts a single character illustration into an animated Live2D-style model in the browser. · `Web & Frontend`
+
+> Turn one character illustration into an animated Live2D-style model in the browser \(WebGL2, no Cubism SDK\)
+
+`TypeScript` · ★ 77 · 8 forks · MIT · created 2026-12-09 · last push 2026-12-14\
+by **lobehub** (LobeHub · org) · 📍 United States of America
 
 ### [scripting/BonBon](https://github.com/scripting/BonBon)
 **What it solves:** Desktop browser for reading and navigating websites made of Markdown files. · `Web & Frontend`
@@ -515,6 +825,14 @@ by **vcarl** (Carl Vitullo) · 📍 NYC
 
 `HTML` · ★ 68 (+9 this week) · 8 forks · MIT · created 2026-11-27 · last push 2026-12-09\
 by **Duncansport** (ben duncan) · 📍 Londonderry New Hampshire USA
+
+### [Zakii360/Glide](https://github.com/Zakii360/Glide)
+**What it solves:** Browser extension that animates the text caret and customizes the mouse pointer in Firefox and Chrome. · `Web & Frontend`
+
+> The \*\*BEST\*\* cursor and caret customization extension\!
+
+`JavaScript` · ★ 58 · 0 forks · MIT · created 2026-12-03 · last push 2026-12-14\
+by **Zakii360** (Zakiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii) · 📍 New York City
 
 ## Mobile & Desktop
 
@@ -590,6 +908,22 @@ by **Najip** (Najip Ali Munajat) · 📍 Tasikmalaya, West Java, ID
 `Rust` · ★ 78 (+12 this week) · 10 forks · GPL-3.0 · created 2026-11-29 · last push 2026-12-14\
 by **oxcar** (Óscar) · 📍 Madrid • Mexico City • Washington DC
 
+### [jaytel0/direct-screen-sharing](https://github.com/jaytel0/direct-screen-sharing)
+**What it solves:** Shares a second Mac's screen over Thunderbolt so one display, keyboard and mouse run both. · `Mobile & Desktop`
+
+> Real-time, low-latency screen sharing over a direct Thunderbolt connection. Swipe between Macs in Mission Control with one display, keyboard, and mouse.
+
+`Swift` · ★ 72 · 3 forks · MIT · created 2026-12-13 · last push 2026-12-13\
+by **jaytel0** (Jaytel) · 📍 New York
+
+### [blackpaw-studio/appwright](https://github.com/blackpaw-studio/appwright)
+**What it solves:** Lets users write, compile and run SwiftUI apps directly on an iPhone, with an optional AI coding agent. · `Mobile & Desktop`
+
+> Build SwiftUI apps on your iPhone, with an optional AI agent. Install via SideStore.
+
+`Swift` · ★ 58 · 7 forks · AGPL-3.0 · created 2026-12-10 · last push 2026-12-14\
+by **blackpaw-studio** (Blackpaw Studio · org) · 📍 United States of America
+
 ### [Stratechery/duo-desktop](https://github.com/Stratechery/duo-desktop)
 **What it solves:** Controls Macs, PCs and Linux machines remotely from an iPhone with a separate trackpad. · `Mobile & Desktop`
 
@@ -597,6 +931,28 @@ by **oxcar** (Óscar) · 📍 Madrid • Mexico City • Washington DC
 
 `Swift` · ★ 57 (+2 this week) · 6 forks · MIT · created 2026-11-21 · last push 2026-12-01\
 by **Stratechery** (org) · 📍 United States of America
+
+### [wes/spool](https://github.com/wes/spool)
+**What it solves:** Fast, keyboard-driven, GPU-rendered email client for macOS and Linux. · `Mobile & Desktop`
+
+> A fast, keyboard-driven email client for macOS, in Rust on gpui.
+
+`Rust` · ★ 56 · 3 forks · MIT · created 2026-11-16 · last push 2026-12-08\
+by **wes** (Wes Edling) · 📍 Albuquerque
+
+### [PopaSpinka/PopkaDisplay](https://github.com/PopaSpinka/PopkaDisplay)
+**What it solves:** Turns a Raspberry Pi 5 or Android tablet into a wireless or USB second display for a Mac. · `Mobile & Desktop`
+
+> Turn a Raspberry Pi 5 or an Android tablet into a wireless second display for your Mac
+
+`Swift` · ★ 52 · 11 forks · MIT · created 2026-12-02 · last push 2026-12-12\
+by **PopaSpinka** (slava kalachev) · 📍 Brooklyn
+
+### [olioDuan/LightBox](https://github.com/olioDuan/LightBox)
+**What it solves:** Local photo culling that flags blurry or missed shots and moves rejects into a reversible quarantine. · `Mobile & Desktop`
+
+`Python` · ★ 51 · 0 forks · other license · created 2026-11-26 · last push 2026-12-03\
+by **olioDuan** · 📍 New York City
 
 ## Science & Research
 
@@ -607,6 +963,14 @@ by **Stratechery** (org) · 📍 United States of America
 
 `TeX` · ★ 668 (+69 this week) · 250 forks · GPL-3.0 · created 2026-11-24 · last push 2026-11-25\
 by **ChatAndBuild** (org) · 📍 United States of America
+
+### [jimjamzola/RH-Alpoge-Reconstruction](https://github.com/jimjamzola/RH-Alpoge-Reconstruction)
+**What it solves:** Human-readable manuscripts and Lean checks that reconstruct a formal proof of the Riemann hypothesis. · `Science & Research`
+
+> An attempt to make the proof of the Riemann hypothesis human readable
+
+`TeX` · ★ 432 (+5 this week) · 45 forks · CC-BY-4.0 · created 2026-11-21 · last push 2026-12-12\
+by **jimjamzola** (Jimmie Adriazola) · 📍 Tempe, Arizona
 
 ### [pengzhangzhi/Fig1-Atlas](https://github.com/pengzhangzhi/Fig1-Atlas)
 **What it solves:** Searchable atlas of Figure 1s from ML papers, labeled by the argument each makes, to help design new ones. · `Science & Research`
@@ -624,6 +988,14 @@ by **pengzhangzhi** (Fred) · 📍 USA
 `Python` · ★ 111 (+3 this week) · 3 forks · Apache-2.0 · created 2026-11-24 · last push 2026-11-26\
 by **DollhouseRobotics** (Dollhouse Robotics · org) · 📍 United States of America
 
+### [google/spindle](https://github.com/google/spindle)
+**What it solves:** Client-side Rust/WASM genome browser for BAM, VCF, BigWig and other genomic files. · `Science & Research`
+
+> A fast rust\+wasm genome browser
+
+`JavaScript` · ★ 107 · 10 forks · Apache-2.0 · created 2026-11-26 · last push 2026-12-11\
+by **google** (Google · org) · 📍 United States of America
+
 ### [pachterlab/Fignimble](https://github.com/pachterlab/Fignimble)
 **What it solves:** Assembles publication multi-panel figures and posters from Python and matplotlib, editable on a canvas. · `Science & Research`
 
@@ -640,7 +1012,53 @@ by **pachterlab** (Pachter Lab · org) · 📍 Pasadena, CA
 `Lean` · ★ 97 · 15 forks · Apache-2.0 · created 2026-11-29 · last push 2026-11-29\
 by **AxiomMath** (org) · 📍 United States of America
 
+### [amazon-far/forget-me-not](https://github.com/amazon-far/forget-me-not)
+**What it solves:** Training code for long-horizon visual memory in RL policies for humanoid robot control. · `Science & Research`
+
+> Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning
+
+`Python` · ★ 90 · 7 forks · Apache-2.0 · created 2026-12-02 · last push 2026-12-09\
+by **amazon-far** (Amazon FAR · org) · 📍 United States of America
+
+### [Sujar-Henry/pitch-replay](https://github.com/Sujar-Henry/pitch-replay)
+**What it solves:** Turns football tracking data into interactive replays with stats and MP4 export. · `Science & Research`
+
+> Turn football broadcast footage or open tracking data into an interactive replay with live stats
+
+`Python` · ★ 89 · 14 forks · MIT · created 2026-12-08 · last push 2026-12-08\
+by **Sujar-Henry** (Sujar Henry) · 📍 Washington DC- Baltimore Area
+
+### [wyh030410/paper-daily](https://github.com/wyh030410/paper-daily)
+**What it solves:** Fetches daily arXiv papers, filters by keywords, summarizes with an LLM and emails digests. · `Science & Research`
+
+`Python` · ★ 85 · 7 forks · MIT · created 2026-12-03 · last push 2026-12-03\
+by **wyh030410** (Yuhui Wang) · 📍 New York
+
+### [HenryBao912/greybrick](https://github.com/HenryBao912/greybrick)
+**What it solves:** Neural texture compression for PBR materials, benchmarked against ASTC and RTXNTC. · `Science & Research`
+
+> Neural texture compression for PBR materials. About 2x less memory than ASTC at the same quality on a 30-material benchmark, and 0.8 dB behind NVIDIA RTXNTC. PyTorch, Metal, Unity.
+
+`Python` · ★ 65 · 8 forks · MIT · created 2026-12-03 · last push 2026-12-14\
+by **HenryBao912** (henryb) · 📍 Irvine, California
+
+### [shuxint/interimlook](https://github.com/shuxint/interimlook)
+**What it solves:** Computes group-sequential boundaries and Type I error for clinical trials with interim analyses. · `Science & Research`
+
+> clinical-trials group-sequential interim-analysis alpha-spending type-i-error
+
+`R` · ★ 57 · 0 forks · other license · created 2026-11-23 · last push 2026-11-27\
+by **shuxint** · 📍 Washington DC
+
 ## Hardware & IoT
+
+### [blosmo/holodisc](https://github.com/blosmo/holodisc)
+**What it solves:** Burns visible holographic images onto blank Blu-ray and DVD discs using a standard burner. · `Hardware & IoT`
+
+> Free, open source macOS & Windows app that burns real 3D rainbow holograms onto blank Blu-ray and DVD discs with an ordinary USB burner.
+
+`Swift` · ★ 151 · 12 forks · other license · created 2026-12-10 · last push 2026-12-14\
+by **blosmo** (Cosmo Scharf) · 📍 New York
 
 ### [gizlet/os](https://github.com/gizlet/os)
 **What it solves:** Debian-based Linux system image and launcher for R36S-family handheld game consoles. · `Hardware & IoT`
@@ -665,6 +1083,40 @@ by **kichappa** (kichapps) · 📍 Atlanta, GA
 
 `C\+\+` · ★ 66 (+15 this week) · 6 forks · MIT · created 2026-11-19 · last push 2026-12-14\
 by **zrecore** (Alex Albino) · 📍 Pacific Coast, Highway 1, California
+
+### [jakehandy/h1](https://github.com/jakehandy/h1)
+**What it solves:** Custom firmware adding instruments, sequencer and USB MIDI to the M-VAVE FM-1 synth. · `Hardware & IoT`
+
+> handy-1 \(h1\) is a fun, vibrant firmware for the M-VAVE FM-1
+
+`C` · ★ 61 · 16 forks · MIT · created 2026-11-18 · last push 2026-11-27\
+by **jakehandy** (Jake Handy) · 📍 Nashville, TN
+
+### [valleytechsolutions/Quartermaster](https://github.com/valleytechsolutions/Quartermaster)
+**What it solves:** Wardriving software that scans Wi-Fi, Bluetooth, aircraft and LoRa on Cardputer and Pi handhelds and uploads WiGLE logs. · `Hardware & IoT`
+
+> Wi-Fi and Bluetooth wardriving for M5Stack CardputerZero and DIY Raspberry Pi handhelds with Waveshare LCD HATs.
+
+`Python` · ★ 59 · 5 forks · GPL-3.0 · created 2026-11-22 · last push 2026-12-14\
+by **valleytechsolutions** (Your Pal Kal) · 📍 Springfield, VA
+
+### [jeromykovatana/opengate-studio](https://github.com/jeromykovatana/opengate-studio)
+**What it solves:** Enables 3:2 open-gate recording on certain Sony cameras through temporary patches in camera RAM. · `Hardware & IoT`
+
+> Unlock 3:2 Open Gate \(3840x2560\), native MP4 \+ Gyroflow metadata, 3:2 HDMI & All-Intra on Sony FX3, a7S III & ZV-E1. Volatile RAM only — macOS app & CLI.
+
+`C` · ★ 53 · 0 forks · GPL-3.0 · created 2026-11-24 · last push 2026-12-11\
+by **jeromykovatana** (Jeromy Kovatana) · 📍 Meridian, Idaho
+
+## Finance & Crypto
+
+### [ge0rgegarcia/tornadocash-redux](https://github.com/ge0rgegarcia/tornadocash-redux)
+**What it solves:** Python CLI and local web UI for depositing to and withdrawing from Tornado Cash contracts. · `Finance & Crypto`
+
+> A Python rewrite of Tornado Cash Classic with a CLI, local Web UI, faster proof generation, and batch deposits. Hope you like it\! 😉☕️
+
+`Python` · ★ 237 · 8 forks · GPL-3.0 · created 2026-11-16 · last push 2026-12-12\
+by **ge0rgegarcia** (George Garcia) · 📍 Seattle
 
 ## Games & Media
 
@@ -736,6 +1188,14 @@ by **gavndev** (Gavin Griggs) · 📍 Houston, United States
 `Python` · ★ 106 (+40 this week) · 7 forks · MIT · created 2026-11-29 · last push 2026-12-08\
 by **Aaronstanley78** (ASFFX) · 📍 USA
 
+### [TrollTaylor/stranded-together](https://github.com/TrollTaylor/stranded-together)
+**What it solves:** Adds two-player online co-op with full story support to Death Stranding Director's Cut. · `Games & Media`
+
+> DEATH STRANDING DIRECTORS CUT online co-op mod with full campaign and story support.
+
+`C\+\+` · ★ 102 · 7 forks · no license · created 2026-11-16 · last push 2026-12-14\
+by **TrollTaylor** (Taylor) · 📍 Texas
+
 ### [ps4star/AlbaRecomp](https://github.com/ps4star/AlbaRecomp)
 **What it solves:** Statically recompiles a user's own Steam copy of FF XIII-2 into native Windows, macOS and Linux builds. · `Games & Media`
 
@@ -760,6 +1220,22 @@ by **boutell** (Tom Boutell) · 📍 Philadelphia, PA USA
 `C` · ★ 92 (+18 this week) · 14 forks · other license · created 2026-11-16 · last push 2026-12-12\
 by **NightSightProductions** (org) · 📍 United States of America
 
+### [Paragon-Tweaks/moonlight-obs](https://github.com/Paragon-Tweaks/moonlight-obs)
+**What it solves:** OBS source plugin that streams a gaming PC into OBS over LAN via Moonlight/Sunshine. · `Games & Media`
+
+> Native low-latency Moonlight / Sunshine source plugin for OBS Studio \(\~3 ms LAN delay, no capture card\), by Paragon Tweaks
+
+`C\+\+` · ★ 88 · 2 forks · GPL-3.0 · created 2026-12-07 · last push 2026-12-09\
+by **Paragon-Tweaks** (Paragon Tweaks · org) · 📍 United States of America
+
+### [usehoplite/cine3](https://github.com/usehoplite/cine3)
+**What it solves:** Sets up a post-production workspace so AI agents can edit, grade and deliver video. · `Games & Media`
+
+> A video production environment for agents
+
+`Python` · ★ 85 · 8 forks · MIT · created 2026-11-25 · last push 2026-12-12\
+by **usehoplite** (Hoplite · org) · 📍 United States of America
+
 ### [OBERON-gg/miranda](https://github.com/OBERON-gg/miranda)
 **What it solves:** Compatibility layer that runs an Xbox Series game dump natively on Windows PCs. · `Games & Media`
 
@@ -776,6 +1252,30 @@ by **OBERON-gg** (OBERON · org) · 📍 United States of America
 `Python` · ★ 72 (+3 this week) · 3 forks · no license · created 2026-11-22 · last push 2026-12-14\
 by **amcchord** (Austin McChord) · 📍 Cambridge, MA
 
+### [alanfrigo/pixel-studio](https://github.com/alanfrigo/pixel-studio)
+**What it solves:** Generates and cleans AI pixel art into grid-exact game sprites, tilesets and textures. · `Games & Media`
+
+> Open-source AI pixel art studio for game developers: generate, edit, animate and export sprites, icons, sprite sheets, seamless textures, autotile tilesets, tile maps and nine-slice UI with exact pixel-grid control. Works with OpenRouter, OpenAI and PixelLab.
+
+`TypeScript` · ★ 66 · 8 forks · MIT · created 2026-11-19 · last push 2026-12-11\
+by **alanfrigo** (Alan Frigo) · 📍 Curitiba - PR
+
+### [Zexyen/Moon-River](https://github.com/Zexyen/Moon-River)
+**What it solves:** Statically recompiles a user's own Switch game dump into a native PC build with a Vulkan renderer. · `Games & Media`
+
+> Unofficial static recompilation of Bayonetta 2. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.
+
+`C` · ★ 58 · 2 forks · GPL-3.0 · created 2026-11-25 · last push 2026-12-14\
+by **Zexyen** (Kevin Alvarez) · 📍 Miami, Florida
+
+### [xirtus/Splicy](https://github.com/xirtus/Splicy)
+**What it solves:** Rust video editor that combines a non-linear editing timeline with a live VJ performance mode. · `Games & Media`
+
+> Splicy Video Editor
+
+`Rust` · ★ 57 · 3 forks · GPL-3.0 · created 2026-11-16 · last push 2026-12-09\
+by **xirtus** (Andreas Xirtus) · 📍 Santa Cruz, California
+
 ### [JiltedValkyrie/SH4DER-PVR](https://github.com/JiltedValkyrie/SH4DER-PVR)
 **What it solves:** Graphics effects library for the Sega Dreamcast using the SH-4 CPU and PowerVR chip · `Games & Media`
 
@@ -783,3 +1283,21 @@ by **amcchord** (Austin McChord) · 📍 Cambridge, MA
 
 `C` · ★ 54 (+3 this week) · 3 forks · other license · created 2026-11-11 · last push 2026-12-14\
 by **JiltedValkyrie** (Emerald May) · 📍 Metro Atlanta, USA
+
+### [luaupawed/roblox-movement-system](https://github.com/luaupawed/roblox-movement-system)
+**What it solves:** Configurable Roblox movement framework with sprint, slide, foot IK, vaulting and fall rolls. · `Games & Media`
+
+> Movement system for Roblox in Luau: sprint, stamina, crouch, slide, foot IK, edge balance, vaulting and fall rolls, with ID-based animation slots.
+
+`Lua` · ★ 53 · 1 forks · MIT · created 2026-12-08 · last push 2026-12-09\
+by **luaupawed** · 📍 United States
+
+## Other
+
+### [0xSero/anthropic-gdpr-toolkit](https://github.com/0xSero/anthropic-gdpr-toolkit)
+**What it solves:** Templates and offline generator for filing GDPR/CCPA privacy requests with Anthropic. · `Other`
+
+> Public, zero-PII GDPR / UK GDPR / CCPA / global privacy rights templates & offline generator aligned with Anthropic's Privacy Policy
+
+`HTML` · ★ 116 · 4 forks · other license · created 2026-12-10 · last push 2026-12-10\
+by **0xSero** · 📍 United States

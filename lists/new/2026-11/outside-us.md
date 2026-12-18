@@ -2,9 +2,9 @@
 
 [← Back to the README](../../../README.md) · Sections: [SF Bay Area](sf-bay-area.md) · [Rest of US](rest-of-us.md) · **Outside US** · [Location unknown](location-unknown.md)
 
-212 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-17.
+214 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-18.
 
-**Categories:** [AI & ML](#ai--ml) (48) · [Developer Tools](#developer-tools) (33) · [Infrastructure & DevOps](#infrastructure--devops) (14) · [Data & Databases](#data--databases) (3) · [Security](#security) (11) · [Web & Frontend](#web--frontend) (10) · [Mobile & Desktop](#mobile--desktop) (36) · [Science & Research](#science--research) (5) · [Hardware & IoT](#hardware--iot) (19) · [Finance & Crypto](#finance--crypto) (3) · [Games & Media](#games--media) (29) · [Other](#other) (1)
+**Categories:** [AI & ML](#ai--ml) (49) · [Developer Tools](#developer-tools) (33) · [Infrastructure & DevOps](#infrastructure--devops) (14) · [Data & Databases](#data--databases) (3) · [Security](#security) (11) · [Web & Frontend](#web--frontend) (10) · [Mobile & Desktop](#mobile--desktop) (37) · [Science & Research](#science--research) (5) · [Hardware & IoT](#hardware--iot) (19) · [Finance & Crypto](#finance--crypto) (3) · [Games & Media](#games--media) (29) · [Other](#other) (1)
 
 ## AI & ML
 
@@ -221,6 +221,14 @@ by **CXP-2024** (Sandrone) · 📍 Beijing
 
 `JavaScript` · ★ 585 (+23 this week) · 93 forks · AGPL-3.0 · created 2026-11-11 · last push 2026-11-11\
 by **op7418** (歸藏) · 📍 beijing
+
+### [fendouai/ViralForge](https://github.com/fendouai/ViralForge)
+**What it solves:** Deconstructs viral short-video scripts and rebuilds structures as editable, costed variants. · `AI & ML`
+
+> Agent-native viral video studio: deconstruct scripts, replicate structures, export editable projects and costed variants. Website: https://wearai.net/ai-video-generator
+
+`TypeScript` · ★ 583 (+7 this week) · 23 forks · Apache-2.0 · created 2026-11-11 · last push 2026-12-07\
+by **fendouai** · 📍 shenzhen
 
 ### [diego3g/craft](https://github.com/diego3g/craft)
 **What it solves:** Agent skills that write a design brief and design complete UI screens with all states. · `AI & ML`
@@ -1087,6 +1095,14 @@ by **lordnordic-debug** (LordNordic) · 📍 Colombia
 
 `Rust` · ★ 719 (+117 this week) · 56 forks · MIT · created 2026-11-15 · last push 2026-12-14\
 by **alztrk** (Alican Öztürk) · 📍 Istanbul, Turkey
+
+### [sa4hnd/YouDash](https://github.com/sa4hnd/YouDash)
+**What it solves:** Runs the native YouTube app on Apple CarPlay displays with ad blocking and car-friendly layouts. · `Mobile & Desktop`
+
+> YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard. Open-source iOS integration. Formerly YouTube Car.
+
+`Objective-C` · ★ 704 (+35 this week) · 74 forks · GPL-3.0 · created 2026-11-14 · last push 2026-11-15\
+by **sa4hnd** (Sehind Hemzani) · 📍 Iraq
 
 ### [nobcdz/CarUp](https://github.com/nobcdz/CarUp)
 **What it solves:** Android head-unit app that lets an iPhone connect over wired or wireless CarPlay. · `Mobile & Desktop`
