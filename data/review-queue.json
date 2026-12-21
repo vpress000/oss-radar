@@ -1,255 +1,255 @@
 {
-  "updated": "2026-12-20",
-  "waiting": 399,
+  "updated": "2026-12-21",
+  "waiting": 1264,
   "next": [
     {
-      "repo": "cheipstudio-cmyk/cheip-os",
-      "section": "location-unknown",
+      "repo": "51bodila/101-percent-of-astra-6.3",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "kido-sh/kido",
-      "section": "location-unknown",
+      "repo": "facebookincubator/origami-oss",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Kenzamn/lily",
-      "section": "location-unknown",
+      "repo": "PostHog/tastelab",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "greydanus/pengpt",
-      "section": "location-unknown",
+      "repo": "facebookresearch/code-proof",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "ACDevkit/Kerosene",
-      "section": "location-unknown",
+      "repo": "51bodila/Gemini-TradingAgents",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "EricTechPro/jarvis",
-      "section": "outside-us",
+      "repo": "facebookresearch/DeFormer",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "zhenbai123/GPT-code-video-skills",
-      "section": "location-unknown",
+      "repo": "Santoshs2000/reason-studios-reason-13-intro",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "stubbi/asm",
-      "section": "outside-us",
+      "repo": "Yildiz-zhu/vmix-basic-hd",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "inclusionAI/CodeWorldModel",
-      "section": "location-unknown",
+      "repo": "workswarmloud/spine-professional",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "10291124jcjc-dotcom/guiji-wedding-mv",
-      "section": "location-unknown",
+      "repo": "HungEvans90/toon-boom-harmony-24-premium",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "0x1A6C1A9Y/focus-clock",
-      "section": "location-unknown",
+      "repo": "jie-aslan7279/phoenix-fd",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "nyanshiba/muse-tan",
-      "section": "outside-us",
+      "repo": "Abdullah-green/fraps",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "matheusmongarde/zapflow",
-      "section": "location-unknown",
+      "repo": "latasanchez/cyberlink-powerdirector-365",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "zhaoyang51/vpn-tizi-fanqiang",
-      "section": "location-unknown",
+      "repo": "tendaikuznetsov/audio-imperia-talos-vol-1",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "goccy/go-linux",
-      "section": "outside-us",
+      "repo": "51bodila/jailbreak-ai",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Orbmu2k/NvidiaGsyncTweaks",
-      "section": "location-unknown",
+      "repo": "colonelpanic8/freefall",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "zahT3/china",
-      "section": "location-unknown",
+      "repo": "Samraaj/Pocketdive",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "agnogad/ohmyrust",
-      "section": "location-unknown",
+      "repo": "JLSteenwyk/iris",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
-      "section": "location-unknown",
+      "repo": "0xCodez/astra-3d-studio",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "eyang8216/Taylor-Cone-Solver",
-      "section": "location-unknown",
+      "repo": "syscl/NoLive",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "WeChatCV/WeGen2",
-      "section": "location-unknown",
+      "repo": "eugene-ivanov-3/wavefunction-spartan",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "OliverDOU776/Transporting-Root-Evidence-for-Repeated-Adsorption-Ranking",
-      "section": "location-unknown",
+      "repo": "mehmetbarbosa/cinesamples-hollywoodwinds",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "EfimSafonov/best-sdd-tools",
-      "section": "location-unknown",
+      "repo": "Morozovmiguel7/ansys-fluent-2024-r2",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "relithlab/appkin",
-      "section": "location-unknown",
+      "repo": "JORDANLAB19/thermo-scientific-amira",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Lumidarin/agy-capsule",
-      "section": "location-unknown",
+      "repo": "BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "anomalyco/baku",
-      "section": "location-unknown",
+      "repo": "qiao/openpiano",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "cnzotero/zotero-community",
-      "section": "location-unknown",
+      "repo": "kyegomez/Open-Neon",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "AlexSergey/fresher",
-      "section": "location-unknown",
+      "repo": "justrach/firelang",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "bikini/minecraft2shell",
-      "section": "location-unknown",
+      "repo": "51bodila/multi-model-cheat-codes",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Exploit-Garbage/Plumb",
-      "section": "location-unknown",
+      "repo": "msr2604/readytoship",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "wycocoyu/agy-context-dashboard",
-      "section": "location-unknown",
+      "repo": "kevinlinxc/badapple-in-an-emoji",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "matheusmongarde/garimpo",
-      "section": "location-unknown",
+      "repo": "0xCodez/astra-101",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "abedegno/borland-reborn",
-      "section": "location-unknown",
+      "repo": "taeold/unoci",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "tianacloud/dsh-tiana",
-      "section": "location-unknown",
+      "repo": "facebookresearch/ArtRL",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Nyxera0x/blueprint",
-      "section": "location-unknown",
+      "repo": "itsthecsguy/loopy",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "keptaduona/wickline",
-      "section": "location-unknown",
+      "repo": "bgub/frostlight",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Keel62155/Classy",
-      "section": "location-unknown",
+      "repo": "lihenggui/ADBlocker",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Cam396/ProjectMalum",
-      "section": "location-unknown",
+      "repo": "Gloaming02/silverpalace-auto",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "stubbi/qed",
-      "section": "outside-us",
+      "repo": "msr2604/mobile-thennow",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "doorlessai/explainer-video",
-      "section": "location-unknown",
+      "repo": "facebookresearch/leanified-hoare-logic",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "coytx/gora",
-      "section": "location-unknown",
+      "repo": "makermate/own_everything",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "mannietech15/system-design-mastery",
-      "section": "location-unknown",
+      "repo": "51bodila/awesome-grokbot-trading",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "HappyFox001/CleanJepa",
-      "section": "outside-us",
+      "repo": "Rika321/ruddy-app",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Haruhi764/OmniCAD-Skill",
-      "section": "outside-us",
+      "repo": "alibi85/blade-runner.nvim",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "IgorAherne/Spellcast3d",
-      "section": "location-unknown",
+      "repo": "kaedendev/airband",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "VoiceStudio-Labs/VoiceStudio",
-      "section": "location-unknown",
+      "repo": "petravicaleksas/Neurex",
+      "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "boracomet/go-anything",
-      "section": "outside-us",
+      "repo": "anthropics/rattle",
+      "section": "rest-of-us",
       "why": "new"
     },
     {
-      "repo": "vix0e0e/VIctory-LITE",
-      "section": "location-unknown",
+      "repo": "Bndrwe/bob",
+      "section": "rest-of-us",
       "why": "new"
     },
     {
-      "repo": "ampdonortrolley/antimicrox-Enhanced",
-      "section": "location-unknown",
+      "repo": "emberian/swarmholler",
+      "section": "rest-of-us",
       "why": "new"
     },
     {
-      "repo": "YuuLuo/spirenet",
-      "section": "location-unknown",
+      "repo": "Sudhendra/pretrain-index",
+      "section": "rest-of-us",
       "why": "new"
     }
   ]

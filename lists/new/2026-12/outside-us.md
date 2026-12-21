@@ -2,7 +2,7 @@
 
 [← Back to the README](../../../README.md) · Sections: [SF Bay Area](sf-bay-area.md) · [Rest of US](rest-of-us.md) · **Outside US** · [Location unknown](location-unknown.md)
 
-51 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-20.
+51 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-21.
 
 **Categories:** [AI & ML](#ai--ml) (12) · [Developer Tools](#developer-tools) (9) · [Infrastructure & DevOps](#infrastructure--devops) (2) · [Security](#security) (2) · [Web & Frontend](#web--frontend) (4) · [Mobile & Desktop](#mobile--desktop) (9) · [Science & Research](#science--research) (2) · [Hardware & IoT](#hardware--iot) (1) · [Finance & Crypto](#finance--crypto) (1) · [Games & Media](#games--media) (9)
 
@@ -13,7 +13,7 @@
 
 > Game-Anything: Play Games. Learn Anything
 
-`JavaScript` · ★ 7,201 (+5,789 this week) · 683 forks · MIT · created 2026-12-06 · last push 2026-12-14\
+`JavaScript` · ★ 8,772 (+1,571 this week) · 844 forks · MIT · created 2026-12-06 · last push 2026-12-20\
 by **HKUDS** (✨Data Intelligence Lab@HKU✨ · org) · 📍 Hong Kong
 
 ### [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
@@ -21,13 +21,13 @@ by **HKUDS** (✨Data Intelligence Lab@HKU✨ · org) · 📍 Hong Kong
 
 > Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
 
-`Python` · ★ 5,146 (+1,518 this week) · 410 forks · MIT · created 2026-11-25 · last push 2026-12-12\
+`Python` · ★ 5,892 (+746 this week) · 487 forks · MIT · created 2026-11-25 · last push 2026-12-16\
 by **baidu** (Baidu · org) · 📍 Beijing, China
 
 ### [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 **What it solves:** Research on generating images, video, text and audio as a single SVG code representation. · `AI & ML`
 
-★ 3,170 · 133 forks · no license · created 2026-12-08 · last push 2026-12-11\
+★ 3,751 (+581 this week) · 175 forks · no license · created 2026-12-08 · last push 2026-12-11\
 by **QwenLM** (Qwen · org) · 📍 China
 
 ### [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)
@@ -35,15 +35,15 @@ by **QwenLM** (Qwen · org) · 📍 China
 
 > ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references
 
-`C\+\+` · ★ 2,470 (+248 this week) · 278 forks · Apache-2.0 · created 2026-11-19 · last push 2026-12-14\
+`C\+\+` · ★ 2,717 (+247 this week) · 302 forks · Apache-2.0 · created 2026-11-19 · last push 2026-12-16\
 by **nihui** · 📍 Shanghai
 
 ### [tarpetos/mimvox](https://github.com/tarpetos/mimvox)
 **What it solves:** Local desktop app to clone your voice for TTS and dub videos in 60\+ languages. · `AI & ML`
 
-> Clone your own voice on your own computer: speak any text in 60\+ languages and dub videos into another language in your voice. Fully local. Early version.
+> Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.
 
-`Python` · ★ 2,352 (+1,103 this week) · 234 forks · other license · created 2026-11-12 · last push 2026-12-14\
+`Rust` · ★ 2,658 (+306 this week) · 279 forks · other license · created 2026-11-12 · last push 2026-12-21\
 by **tarpetos** (Taras Hevlich) · 📍 Czech Republic
 
 ### [luka0x12/Lyra](https://github.com/luka0x12/Lyra)
@@ -51,15 +51,23 @@ by **tarpetos** (Taras Hevlich) · 📍 Czech Republic
 
 > A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
 
-`Python` · ★ 1,982 (+226 this week) · 249 forks · Apache-2.0 · created 2026-12-02 · last push 2026-12-03\
+`Python` · ★ 2,044 (+62 this week) · 265 forks · Apache-2.0 · created 2026-12-02 · last push 2026-12-03\
 by **luka0x12** (Luka) · 📍 Serbia
+
+### [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything)
+**What it solves:** Turns any data into a schema-grounded ontology with provenance via Rust CLI and engine. · `AI & ML`
+
+> Turn any data \(text, PDF, Office, HWP, images, audio, video\) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
+
+`Rust` · ★ 1,681 (+1,097 this week) · 182 forks · Apache-2.0 · created 2026-12-06 · last push 2026-12-21\
+by **gogoymh** (Minhyeong Yu) · 📍 Seoul, Korea
 
 ### [Tencent/WePocketModel](https://github.com/Tencent/WePocketModel)
 **What it solves:** Compact 2B/4B on-device model covering multimodal embedding, generation and decision tasks with one backbone. · `AI & ML`
 
 > A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.
 
-`Python` · ★ 1,292 (+272 this week) · 28 forks · other license · created 2026-11-16 · last push 2026-12-11\
+`Python` · ★ 1,320 (+28 this week) · 28 forks · other license · created 2026-11-16 · last push 2026-12-18\
 by **Tencent** (org) · 📍 Shenzhen, China
 
 ### [Belluxx/sharp-search](https://github.com/Belluxx/sharp-search)
@@ -67,40 +75,32 @@ by **Tencent** (org) · 📍 Shenzhen, China
 
 > Search MCP that passes bot checks. No browser, no API keys.
 
-`Python` · ★ 1,076 (+229 this week) · 87 forks · MIT · created 2026-11-25 · last push 2026-12-06\
+`Python` · ★ 1,121 (+45 this week) · 91 forks · MIT · created 2026-11-25 · last push 2026-12-19\
 by **Belluxx** (Pietro Bellodi) · 📍 Italy
-
-### [SamuelZ12/research-sources](https://github.com/SamuelZ12/research-sources)
-**What it solves:** CLI that lets AI agents read X, Reddit, Hacker News, YouTube and other sites that web search covers poorly. · `AI & ML`
-
-> Lets AI agents read what web search misses on X, Reddit and more
-
-`Python` · ★ 805 (+30 this week) · 47 forks · MIT · created 2026-11-20 · last push 2026-12-13\
-by **SamuelZ12** (Samuel Zhang) · 📍 toronto
 
 ### [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)
 **What it solves:** Turns text into 9:16 animated videos with voice and music, and edits footage into reels, via UI, CLI, REST or MCP. · `AI & ML`
 
 > Text to vertical video in 160\+ styles: AI codes each scene \(HTML/SVG/WebGL\), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.
 
-`JavaScript` · ★ 797 (+217 this week) · 241 forks · MIT · created 2026-11-27 · last push 2026-12-13\
+`JavaScript` · ★ 967 (+170 this week) · 291 forks · MIT · created 2026-11-27 · last push 2026-12-18\
 by **lumtekvn** (Lumtek) · 📍 Việt Nam
-
-### [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything)
-**What it solves:** Turns any data into a schema-grounded ontology with provenance via Rust CLI and engine. · `AI & ML`
-
-> Turn any data \(text, PDF, Office, HWP, images, audio, video\) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
-
-`Rust` · ★ 584 · 75 forks · Apache-2.0 · created 2026-12-06 · last push 2026-12-14\
-by **gogoymh** (Minhyeong Yu) · 📍 Seoul, Korea
 
 ### [yungSNAT/reformed-agent](https://github.com/yungSNAT/reformed-agent)
 **What it solves:** Runs an autonomous agent runtime as Rust binaries with no Python or Node · `AI & ML`
 
-> The best Rust port of Hermes Agent that runs without Python or Node.js
+> Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.
 
-`Rust` · ★ 547 (+201 this week) · 26 forks · MIT · created 2026-11-09 · last push 2026-12-14\
+`Rust` · ★ 898 (+351 this week) · 125 forks · MIT · created 2026-11-09 · last push 2026-12-21\
 by **yungSNAT** (IG-88) · 📍 Australia
+
+### [SamuelZ12/research-sources](https://github.com/SamuelZ12/research-sources)
+**What it solves:** CLI that lets AI agents read X, Reddit, Hacker News, YouTube and other sites that web search covers poorly. · `AI & ML`
+
+> Lets AI agents read what web search misses on X, Reddit and more
+
+`Python` · ★ 810 (+5 this week) · 47 forks · MIT · created 2026-11-20 · last push 2026-12-21\
+by **SamuelZ12** (Samuel Zhang) · 📍 toronto
 
 ## Developer Tools
 
@@ -109,7 +109,7 @@ by **yungSNAT** (IG-88) · 📍 Australia
 
 > Visual Studio Code, rebuilt in Rust
 
-`Rust` · ★ 6,096 (+4,713 this week) · 363 forks · Apache-2.0 · created 2026-11-25 · last push 2026-12-14\
+`Rust` · ★ 14,317 (+8,221 this week) · 866 forks · Apache-2.0 · created 2026-11-25 · last push 2026-12-21\
 by **rokartur** (Artur Rok) · 📍 Katowice, Poland
 
 ### [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)
@@ -117,7 +117,7 @@ by **rokartur** (Artur Rok) · 📍 Katowice, Poland
 
 > A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.
 
-`Rust` · ★ 2,977 (+485 this week) · 61 forks · AGPL-3.0 · created 2026-11-26 · last push 2026-12-13\
+`Rust` · ★ 3,037 (+60 this week) · 66 forks · AGPL-3.0 · created 2026-11-26 · last push 2026-12-21\
 by **beautifulrem** · 📍 Singapore
 
 ### [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
@@ -125,7 +125,7 @@ by **beautifulrem** · 📍 Singapore
 
 > Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 
-`Rust` · ★ 1,310 · 128 forks · MIT · created 2026-12-08 · last push 2026-12-14\
+`Rust` · ★ 2,382 (+1,072 this week) · 222 forks · MIT · created 2026-12-08 · last push 2026-12-21\
 by **erkamyaman** (erKam) · 📍 Istanbul, Türkiye \(Turkey\)
 
 ### [mattzcarey/everystate](https://github.com/mattzcarey/everystate)
@@ -133,15 +133,23 @@ by **erkamyaman** (erKam) · 📍 Istanbul, Türkiye \(Turkey\)
 
 > lightning fast, formal verification engine
 
-`Rust` · ★ 1,266 (+41 this week) · 53 forks · MIT · created 2026-11-12 · last push 2026-12-14\
+`Rust` · ★ 1,296 (+30 this week) · 52 forks · MIT · created 2026-11-12 · last push 2026-12-20\
 by **mattzcarey** (Matt) · 📍 London, UK
+
+### [allswebtech/hoprig](https://github.com/allswebtech/hoprig)
+**What it solves:** Sets up Claude Code and OpenCode machines and manages their sessions from one dashboard. · `Developer Tools`
+
+> Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.
+
+`JavaScript` · ★ 1,184 (+490 this week) · 108 forks · Apache-2.0 · created 2026-11-14 · last push 2026-12-21\
+by **allswebtech** (AllsWeb · org) · 📍 Jaipur, India
 
 ### [forguse/ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill)
 **What it solves:** Agent skill that designs slides from visual references, previews them as HTML and exports editable PPTX. · `Developer Tools`
 
 > Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill
 
-`Python` · ★ 885 (+220 this week) · 115 forks · MIT · created 2026-11-28 · last push 2026-12-14\
+`Python` · ★ 967 (+82 this week) · 123 forks · MIT · created 2026-11-28 · last push 2026-12-14\
 by **forguse** (forguse MA) · 📍 Nanjing City
 
 ### [Fanch-hui/agy-lab](https://github.com/Fanch-hui/agy-lab)
@@ -149,32 +157,24 @@ by **forguse** (forguse MA) · 📍 Nanjing City
 
 > 将你的GPT订阅、第三方模型接入agy Isolated local experiment harness for Antigravity on macOS \(Apple Silicon and Intel\), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.
 
-`JavaScript` · ★ 850 (+122 this week) · 62 forks · MIT · created 2026-11-26 · last push 2026-12-14\
+`JavaScript` · ★ 921 (+71 this week) · 73 forks · MIT · created 2026-11-26 · last push 2026-12-20\
 by **Fanch-hui** (Fanch) · 📍 China
 
-### [allswebtech/hoprig](https://github.com/allswebtech/hoprig)
-**What it solves:** Sets up Claude Code and OpenCode machines and manages their sessions from one dashboard. · `Developer Tools`
+### [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard)
+**What it solves:** Offers a native, local-only macOS project manager with agent/MCP access · `Developer Tools`
 
-> Hoprig sets up a computer for Claude Code and OpenCode, puts every session on one dashboard, also on a phone, and moves it to another provider at a usage limit.
+> A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.
 
-`JavaScript` · ★ 694 (+323 this week) · 72 forks · Apache-2.0 · created 2026-11-14 · last push 2026-12-14\
-by **allswebtech** (AllsWeb · org) · 📍 Jaipur, India
+`Rust` · ★ 893 (+403 this week) · 174 forks · MIT · created 2026-12-04 · last push 2026-12-18\
+by **igorsyrbu** (Igor Syrbu) · 📍 Montreal, Canada
 
 ### [0xtlt/forge](https://github.com/0xtlt/forge)
 **What it solves:** Replaces LLVM as the rustc codegen backend and shares compiled crates through a cache. · `Developer Tools`
 
 > Drop-in Rust compiler backend and shared build cache. Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 
-`Rust` · ★ 529 (+237 this week) · 38 forks · Apache-2.0 · created 2026-11-14 · last push 2026-12-14\
+`Rust` · ★ 639 (+110 this week) · 51 forks · Apache-2.0 · created 2026-11-14 · last push 2026-12-21\
 by **0xtlt** (Thomas) · 📍 Bordeaux, France
-
-### [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard)
-**What it solves:** Offers a native, local-only macOS project manager with agent/MCP access · `Developer Tools`
-
-> A native macOS project management tool
-
-`Rust` · ★ 490 (+175 this week) · 118 forks · MIT · created 2026-12-04 · last push 2026-12-13\
-by **igorsyrbu** (Igor Syrbu) · 📍 Montreal, Canada
 
 ## Infrastructure & DevOps
 
@@ -183,7 +183,7 @@ by **igorsyrbu** (Igor Syrbu) · 📍 Montreal, Canada
 
 > Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
 
-`Go` · ★ 4,320 (+1,459 this week) · 350 forks · Apache-2.0 · created 2026-11-28 · last push 2026-12-14\
+`Go` · ★ 5,048 (+728 this week) · 415 forks · Apache-2.0 · created 2026-11-28 · last push 2026-12-20\
 by **Nwflower** (千川白浪) · 📍 Beijing
 
 ### [OsmiumRemote/Osmium](https://github.com/OsmiumRemote/Osmium)
@@ -191,7 +191,7 @@ by **Nwflower** (千川白浪) · 📍 Beijing
 
 > Supports 4K, up to 240FPS, HDR, and P2P direct connection\! An open-source, permanently free low-latency remote desktop assistance and game streaming software
 
-`C` · ★ 565 (+79 this week) · 68 forks · Apache-2.0 · created 2026-11-21 · last push 2026-12-14\
+`C` · ★ 593 (+28 this week) · 71 forks · Apache-2.0 · created 2026-11-21 · last push 2026-12-21\
 by **OsmiumRemote** (org) · 📍 China
 
 ## Security
@@ -201,7 +201,7 @@ by **OsmiumRemote** (org) · 📍 China
 
 > f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-`Python` · ★ 6,602 (+1,731 this week) · 581 forks · MIT · created 2026-11-26 · last push 2026-12-13\
+`Python` · ★ 11,099 (+4,497 this week) · 810 forks · MIT · created 2026-11-26 · last push 2026-12-21\
 by **gary23w** (Garrett Stimpson) · 📍 Toronto
 
 ### [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)
@@ -209,42 +209,42 @@ by **gary23w** (Garrett Stimpson) · 📍 Toronto
 
 > Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.
 
-`Rust` · ★ 1,168 (+117 this week) · 164 forks · MIT · created 2026-11-22 · last push 2026-12-14\
+`Rust` · ★ 1,335 (+167 this week) · 184 forks · MIT · created 2026-11-22 · last push 2026-12-21\
 by **erkamyaman** (erKam) · 📍 Istanbul, Türkiye \(Turkey\)
 
 ## Web & Frontend
 
-### [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)
+### [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax)
 **What it solves:** Web component that adds on-device depth-based parallax effects to ordinary images. · `Web & Frontend`
 
 > An \<img\> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
 
-`TypeScript` · ★ 1,098 (+159 this week) · 51 forks · MIT · created 2026-11-30 · last push 2026-12-10\
-by **antfu** (Anthony Fu) · 📍 Gifu, Japan
+`TypeScript` · ★ 1,177 (+79 this week) · 56 forks · MIT · created 2026-11-30 · last push 2026-12-17\
+by **made-in-common** (Made in Common · org)
 
 ### [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)
 **What it solves:** Serves an existing WordPress database and content from a single Rust binary, with no PHP. · `Web & Frontend`
 
 > HyScribe: Drop-in WordPress Rust replacement
 
-`Rust` · ★ 989 (+203 this week) · 30 forks · AGPL-3.0 · created 2026-11-25 · last push 2026-12-14\
+`Rust` · ★ 1,023 (+34 this week) · 31 forks · AGPL-3.0 · created 2026-11-25 · last push 2026-12-21\
 by **hyscaler** (HyScaler · org) · 📍 India
-
-### [mocasus/unprompted](https://github.com/mocasus/unprompted)
-**What it solves:** Gives AI coding agents design directions, audit checks and auto-fixes for web UI quality. · `Web & Frontend`
-
-> Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate \+ auto-fixer, and a 6-tool MCP server.
-
-`JavaScript` · ★ 732 (+27 this week) · 34 forks · MIT · created 2026-11-29 · last push 2026-12-05\
-by **mocasus** · 📍 Semarang, Indonesia
 
 ### [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui)
 **What it solves:** Lets a model generate live UI without a fixed component catalog via a behavior SDK · `Web & Frontend`
 
 > Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
 
-`TypeScript` · ★ 665 (+244 this week) · 0 forks · MIT · created 2026-11-22 · last push 2026-11-30\
+`TypeScript` · ★ 765 (+100 this week) · 1 forks · MIT · created 2026-11-22 · last push 2026-11-30\
 by **wzc520pyfm** · 📍 hangzhou
+
+### [mocasus/unprompted](https://github.com/mocasus/unprompted)
+**What it solves:** Gives AI coding agents design directions, audit checks and auto-fixes for web UI quality. · `Web & Frontend`
+
+> Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate \+ auto-fixer, and a 6-tool MCP server.
+
+`JavaScript` · ★ 740 (+8 this week) · 36 forks · MIT · created 2026-11-29 · last push 2026-12-05\
+by **mocasus** · 📍 Semarang, Indonesia
 
 ## Mobile & Desktop
 
@@ -253,23 +253,23 @@ by **wzc520pyfm** · 📍 hangzhou
 
 > Open an app. You're in iOS.
 
-`C\+\+` · ★ 12,203 · 1,321 forks · GPL-3.0 · created 2026-12-09 · last push 2026-12-14\
+`C\+\+` · ★ 17,962 (+5,759 this week) · 2,040 forks · GPL-3.0 · created 2026-12-09 · last push 2026-12-21\
 by **tiann** (weishu) · 📍 Hong Kong
 
 ### [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
 **What it solves:** Runs macOS apps in their own windows on Windows using a managed virtualized macOS runtime. · `Mobile & Desktop`
 
-> Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
+> Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases
 
-`C\+\+` · ★ 7,380 (+2,676 this week) · 475 forks · Apache-2.0 · created 2026-12-02 · last push 2026-12-11\
-by **mxhm11cr** (Leminos) · 📍 Belgium
+`C\+\+` · ★ 8,119 (+739 this week) · 521 forks · Apache-2.0 · created 2026-12-02 · last push 2026-12-20\
+by **mxhm11cr** (Leminos) · 📍 Balkan
 
 ### [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
 **What it solves:** Installs Android 15 built from AOSP into WSA on Windows with Google Play and modern kernel · `Mobile & Desktop`
 
 > WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C\+\+23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan, OpenGL ES 3.1, keymapper, files both ways…
 
-`C\+\+` · ★ 2,030 (+470 this week) · 116 forks · MIT · created 2026-11-22 · last push 2026-12-13\
+`C\+\+` · ★ 2,402 (+372 this week) · 136 forks · MIT · created 2026-11-22 · last push 2026-12-20\
 by **wesmar** (Marek Wesołowski) · 📍 Warszawa
 
 ### [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
@@ -277,7 +277,7 @@ by **wesmar** (Marek Wesołowski) · 📍 Warszawa
 
 > A Dynamic Island and a glass dock \(taskbar replacement\) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.
 
-`Rust` · ★ 886 · 69 forks · MIT · created 2026-12-07 · last push 2026-12-14\
+`Rust` · ★ 1,783 (+897 this week) · 161 forks · MIT · created 2026-12-07 · last push 2026-12-19\
 by **Rover1218** (Anindya) · 📍 India
 
 ### [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)
@@ -285,31 +285,31 @@ by **Rover1218** (Anindya) · 📍 India
 
 > LSPosed \(API 102\) Device Region & Environment Guard Module for Android
 
-`Kotlin` · ★ 854 · 71 forks · GPL-3.0 · created 2026-12-11 · last push 2026-12-14\
+`Kotlin` · ★ 1,140 (+286 this week) · 101 forks · other license · created 2026-12-11 · last push 2026-12-21\
 by **ShintoKosei** (NL8526) · 📍 China
+
+### [mixooo/Soranix](https://github.com/mixooo/Soranix)
+**What it solves:** Skinnable desktop music player that combines Spotify, YouTube Music, Plex and other sources. · `Mobile & Desktop`
+
+> Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidrome, TuneIn, internet radio and local files
+
+`JavaScript` · ★ 832 (+116 this week) · 89 forks · MIT · created 2026-11-22 · last push 2026-12-20\
+by **mixooo** · 📍 Egypt
 
 ### [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens)
 **What it solves:** Remote desktop client for Mac, iPhone and iPad that connects to Macs, Windows PCs and Linux machines. · `Mobile & Desktop`
 
 > Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC. SSH tunnels and Tailscale built in.
 
-`Swift` · ★ 789 (+63 this week) · 79 forks · GPL-3.0 · created 2026-11-10 · last push 2026-12-07\
+`Swift` · ★ 825 (+36 this week) · 84 forks · GPL-3.0 · created 2026-11-10 · last push 2026-12-19\
 by **burakgon** (Burak Goncu) · 📍 Türkiye
-
-### [mixooo/Soranix](https://github.com/mixooo/Soranix)
-**What it solves:** Skinnable desktop music player that combines Spotify, YouTube Music, Plex and other sources. · `Mobile & Desktop`
-
-> Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora and Navidrome
-
-`JavaScript` · ★ 716 · 76 forks · MIT · created 2026-11-22 · last push 2026-12-13\
-by **mixooo** · 📍 Egypt
 
 ### [aarush-io/melo](https://github.com/aarush-io/melo)
 **What it solves:** Android music player that streams from YouTube Music and brings in Spotify libraries and local files. · `Mobile & Desktop`
 
 > A minimal Android music player for Spotify, YouTube Music, and local audio.
 
-`Kotlin` · ★ 687 (+48 this week) · 46 forks · GPL-3.0 · created 2026-11-13 · last push 2026-12-14\
+`Kotlin` · ★ 718 (+31 this week) · 48 forks · GPL-3.0 · created 2026-11-13 · last push 2026-12-17\
 by **aarush-io** (Aarush) · 📍 Delhi, India
 
 ### [genalyu/office-cursor](https://github.com/genalyu/office-cursor)
@@ -317,7 +317,7 @@ by **aarush-io** (Aarush) · 📍 Delhi, India
 
 > Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.
 
-`Swift` · ★ 491 (+141 this week) · 0 forks · MIT · created 2026-11-21 · last push 2026-12-02\
+`Swift` · ★ 531 (+40 this week) · 11 forks · MIT · created 2026-11-21 · last push 2026-12-02\
 by **genalyu** · 📍 Shanghai China
 
 ## Science & Research
@@ -327,7 +327,7 @@ by **genalyu** · 📍 Shanghai China
 
 > Implementation for Neural Deformable Optimizer \(NeDO\), a generic neural solver.
 
-`Python` · ★ 2,221 (+1,444 this week) · 235 forks · Apache-2.0 · created 2026-11-27 · last push 2026-12-13\
+`Python` · ★ 2,511 (+290 this week) · 272 forks · Apache-2.0 · created 2026-11-27 · last push 2026-12-14\
 by **zhojyu** (Zhou Jingyu) · 📍 Suzhou
 
 ### [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)
@@ -335,7 +335,7 @@ by **zhojyu** (Zhou Jingyu) · 📍 Suzhou
 
 > 交互式电子电路学堂：用可以动手拨弄的仿真学电路
 
-`TypeScript` · ★ 1,697 (+181 this week) · 162 forks · MIT · created 2026-11-24 · last push 2026-12-12\
+`TypeScript` · ★ 1,766 (+69 this week) · 171 forks · MIT · created 2026-11-24 · last push 2026-12-20\
 by **linjiejim** (Jim Lin) · 📍 Shenzhen, China
 
 ## Hardware & IoT
@@ -345,7 +345,7 @@ by **linjiejim** (Jim Lin) · 📍 Shenzhen, China
 
 > 在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro \(Snapdragon 8 Elite\)
 
-`C\+\+` · ★ 688 (+374 this week) · 82 forks · other license · created 2026-11-29 · last push 2026-12-14\
+`C\+\+` · ★ 1,585 (+897 this week) · 193 forks · other license · created 2026-11-29 · last push 2026-12-21\
 by **yzddmr6** · 📍 Singapore
 
 ## Finance & Crypto
@@ -355,7 +355,7 @@ by **yzddmr6** · 📍 Singapore
 
 > Post-quantum BTC transaction authorization using P2MR and ML-DSA-65
 
-`Python` · ★ 754 · 8 forks · no license · created 2026-12-03 · last push 2026-12-10\
+`Python` · ★ 999 (+245 this week) · 8 forks · no license · created 2026-12-03 · last push 2026-12-10\
 by **zhiran233** (Zhiran@Crypto) · 📍 Shanghai
 
 ## Games & Media
@@ -365,15 +365,15 @@ by **zhiran233** (Zhiran@Crypto) · 📍 Shanghai
 
 > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
-`HLSL` · ★ 8,867 · 912 forks · GPL-3.0 · created 2026-12-06 · last push 2026-12-14\
+`HLSL` · ★ 16,505 (+7,638 this week) · 1,953 forks · GPL-3.0 · created 2026-12-06 · last push 2026-12-21\
 by **skuza-oss** (SKUZA) · 📍 Algeria
 
-### [Misakago/banana-live2d-studio](https://github.com/Misakago/banana-live2d-studio)
+### [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)
 **What it solves:** WebGL2 Live2D-style avatar studio with local face tracking, physics and tools for building characters. · `Games & Media`
 
-> Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.
+> LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
 
-`TypeScript` · ★ 3,180 · 362 forks · AGPL-3.0 · created 2026-12-09 · last push 2026-12-14\
+`TypeScript` · ★ 3,814 (+634 this week) · 436 forks · AGPL-3.0 · created 2026-12-09 · last push 2026-12-21\
 by **Misakago** (Yang Xiao) · 📍 Shanghai, China
 
 ### [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies)
@@ -381,53 +381,53 @@ by **Misakago** (Yang Xiao) · 📍 Shanghai, China
 
 > 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.
 
-`GLSL` · ★ 1,760 (+430 this week) · 182 forks · MIT · created 2026-11-27 · last push 2026-12-13\
+`GLSL` · ★ 2,251 (+491 this week) · 239 forks · MIT · created 2026-11-27 · last push 2026-12-14\
 by **gokayfem** (Gökay Aydoğan) · 📍 Turkey
-
-### [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)
-**What it solves:** Records game behavior and checks that a rebuild in another engine matches the original frame by frame. · `Games & Media`
-
-> Reverse-engineer any game, rebuild it in any engine \(web, Rust, Godot\) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.
-
-`JavaScript` · ★ 834 (+123 this week) · 181 forks · MIT · created 2026-11-25 · last push 2026-12-14\
-by **erkamyaman** (erKam) · 📍 Istanbul, Türkiye \(Turkey\)
-
-### [HSgod/ViceTuner](https://github.com/HSgod/ViceTuner)
-**What it solves:** PS5 payload that unlocks frame rate and adds frame generation and visual tweaks for GTA VI. · `Games & Media`
-
-> Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before \[.elf\]
-
-`C` · ★ 821 (+45 this week) · 47 forks · GPL-3.0 · created 2026-11-26 · last push 2026-12-14\
-by **HSgod** · 📍 Poland
-
-### [midudev/midulive](https://github.com/midudev/midulive)
-**What it solves:** Native macOS app that streams to several platforms at once with a single hardware encode. · `Games & Media`
-
-> Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust.
-
-`Rust` · ★ 810 · 105 forks · GPL-3.0 · created 2026-11-18 · last push 2026-12-14\
-by **midudev** (Miguel Ángel Durán) · 📍 Barcelona
-
-### [Swordpdf/ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg)
-**What it solves:** Adds motion-vector frame generation and an in-game tuning menu to games on jailbroken PS5 consoles. · `Games & Media`
-
-> Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu
-
-`C` · ★ 783 (+139 this week) · 71 forks · GPL-3.0 · created 2026-11-29 · last push 2026-12-09\
-by **Swordpdf** (Sword) · 📍 Greece
 
 ### [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills)
 **What it solves:** Claude Code skills and a three.js/Remotion engine for rendering animated vertical short videos locally. · `Games & Media`
 
 > Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts \(three.js \+ Remotion\), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.
 
-`TypeScript` · ★ 698 (+116 this week) · 92 forks · MIT · created 2026-11-18 · last push 2026-12-11\
+`TypeScript` · ★ 988 (+290 this week) · 133 forks · MIT · created 2026-11-18 · last push 2026-12-15\
 by **fahniazz** (Fahni) · 📍 Indonesia
+
+### [midudev/midulive](https://github.com/midudev/midulive)
+**What it solves:** Native macOS app that streams to several platforms at once with a single hardware encode. · `Games & Media`
+
+> Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust.
+
+`Rust` · ★ 974 (+164 this week) · 134 forks · GPL-3.0 · created 2026-11-18 · last push 2026-12-16\
+by **midudev** (Miguel Ángel Durán) · 📍 Barcelona
+
+### [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)
+**What it solves:** Records game behavior and checks that a rebuild in another engine matches the original frame by frame. · `Games & Media`
+
+> Reverse-engineer any game, rebuild it in any engine \(web, Rust, Godot\) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.
+
+`JavaScript` · ★ 899 (+65 this week) · 195 forks · MIT · created 2026-11-25 · last push 2026-12-20\
+by **erkamyaman** (erKam) · 📍 Istanbul, Türkiye \(Turkey\)
+
+### [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng)
+**What it solves:** Adds motion-vector frame generation and an in-game tuning menu to games on jailbroken PS5 consoles. · `Games & Media`
+
+> FGNG \(FrameGen NextGeneration\): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.
+
+`C` · ★ 888 (+105 this week) · 78 forks · GPL-3.0 · created 2026-11-29 · last push 2026-12-20\
+by **Swordpdf** (Sword) · 📍 Greece
+
+### [HSgod/ViceTuner](https://github.com/HSgod/ViceTuner)
+**What it solves:** PS5 payload that unlocks frame rate and adds frame generation and visual tweaks for GTA VI. · `Games & Media`
+
+> Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before \[.elf\]
+
+`C` · ★ 856 (+35 this week) · 51 forks · GPL-3.0 · created 2026-11-26 · last push 2026-12-21\
+by **HSgod**
 
 ### [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi)
 **What it solves:** Generates stop-motion animated shorts from one sentence using image models and code · `Games & Media`
 
 > Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。
 
-`Python` · ★ 604 (+167 this week) · 63 forks · other license · created 2026-11-16 · last push 2026-11-23\
+`Python` · ★ 683 (+79 this week) · 74 forks · other license · created 2026-11-16 · last push 2026-11-23\
 by **lemomo-ai** (Lemomo) · 📍 Australia
