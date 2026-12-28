@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-27",
-  "waiting": 1264,
+  "updated": "2026-12-28",
+  "waiting": 3206,
   "next": [
     {
-      "repo": "51bodila/101-percent-of-astra-6.3",
+      "repo": "everettjf/PocketNT",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "gwevans/skills",
       "section": "sf-bay-area",
       "why": "new"
     },
@@ -13,7 +18,7 @@
       "why": "new"
     },
     {
-      "repo": "PostHog/tastelab",
+      "repo": "JORDANLAB19/thermo-scientific-amira",
       "section": "sf-bay-area",
       "why": "new"
     },
@@ -23,22 +28,82 @@
       "why": "new"
     },
     {
+      "repo": "facebookresearch/actionmeshv2",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
       "repo": "51bodila/Gemini-TradingAgents",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "facebookresearch/DeFormer",
+      "repo": "kylesantos2311/eventide-anthology-xii",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Santoshs2000/reason-studios-reason-13-intro",
+      "repo": "Ramonbrooks/xfer-cthulhu",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Yildiz-zhu/vmix-basic-hd",
+      "repo": "adhikary97/RingScope",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "emiliokapoor115/u-he-uhbik-f",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "Hempan2005/arturia-fx-collection-4",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "Isabellaalekseev/reworkd",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "AslanJeffrey1998/waldorf-largo",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "MartinsThabo72/xfer-lfotool",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "labsdigital95/cherry-audio-voltage-modular-ignite",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "galihteixeira/langchain",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "Nuneskhanh1/boltai",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "diasartem381/pipedream-mcp",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "Coretree25/stagehand",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "nugrohoyasir4315/universal-audio-ssl-4000-e-channel-strip",
       "section": "sf-bay-area",
       "why": "new"
     },
@@ -48,27 +113,12 @@
       "why": "new"
     },
     {
-      "repo": "HungEvans90/toon-boom-harmony-24-premium",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "jie-aslan7279/phoenix-fd",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
       "repo": "Abdullah-green/fraps",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "latasanchez/cyberlink-powerdirector-365",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "tendaikuznetsov/audio-imperia-talos-vol-1",
+      "repo": "Santoshs2000/reason-studios-reason-13-intro",
       "section": "sf-bay-area",
       "why": "new"
     },
@@ -78,17 +128,47 @@
       "why": "new"
     },
     {
-      "repo": "colonelpanic8/freefall",
+      "repo": "HungEvans90/toon-boom-harmony-24-premium",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "Samraaj/Pocketdive",
+      "repo": "Yildiz-zhu/vmix-basic-hd",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "sherwinvishesh/bungee",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "jie-aslan7279/phoenix-fd",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "tendaikuznetsov/audio-imperia-talos-vol-1",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "monetcarlos2026/MonetSU",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "wangyenjen/MimicNow",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
       "repo": "JLSteenwyk/iris",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "startvoyager/project-genesis",
       "section": "sf-bay-area",
       "why": "new"
     },
@@ -103,22 +183,7 @@
       "why": "new"
     },
     {
-      "repo": "eugene-ivanov-3/wavefunction-spartan",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "mehmetbarbosa/cinesamples-hollywoodwinds",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "Morozovmiguel7/ansys-fluent-2024-r2",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "JORDANLAB19/thermo-scientific-amira",
+      "repo": "Samraaj/Pocketdive",
       "section": "sf-bay-area",
       "why": "new"
     },
@@ -128,32 +193,17 @@
       "why": "new"
     },
     {
-      "repo": "qiao/openpiano",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
       "repo": "kyegomez/Open-Neon",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "justrach/firelang",
+      "repo": "fastestdevalive/qotion",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "51bodila/multi-model-cheat-codes",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "msr2604/readytoship",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "kevinlinxc/badapple-in-an-emoji",
+      "repo": "qiao/openpiano",
       "section": "sf-bay-area",
       "why": "new"
     },
@@ -163,93 +213,43 @@
       "why": "new"
     },
     {
-      "repo": "taeold/unoci",
+      "repo": "facebookresearch/memor",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "facebookresearch/ArtRL",
+      "repo": "WindySha/iOSStore",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "itsthecsguy/loopy",
+      "repo": "vincentkoc/blood-anything",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "bgub/frostlight",
+      "repo": "justrach/firelang",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
-      "repo": "lihenggui/ADBlocker",
+      "repo": "bravohenry/tahoeui",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "51bodila/multi-model-cheat-codes",
+      "section": "sf-bay-area",
+      "why": "new"
+    },
+    {
+      "repo": "facebookresearch/cowtracker2",
       "section": "sf-bay-area",
       "why": "new"
     },
     {
       "repo": "Gloaming02/silverpalace-auto",
       "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "msr2604/mobile-thennow",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "facebookresearch/leanified-hoare-logic",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "makermate/own_everything",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "51bodila/awesome-grokbot-trading",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "Rika321/ruddy-app",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "alibi85/blade-runner.nvim",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "kaedendev/airband",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "petravicaleksas/Neurex",
-      "section": "sf-bay-area",
-      "why": "new"
-    },
-    {
-      "repo": "anthropics/rattle",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "Bndrwe/bob",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "emberian/swarmholler",
-      "section": "rest-of-us",
-      "why": "new"
-    },
-    {
-      "repo": "Sudhendra/pretrain-index",
-      "section": "rest-of-us",
       "why": "new"
     }
   ]

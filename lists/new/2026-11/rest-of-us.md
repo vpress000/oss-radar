@@ -2,9 +2,9 @@
 
 [← Back to the README](../../../README.md) · Sections: [SF Bay Area](sf-bay-area.md) · **Rest of US** · [Outside US](outside-us.md) · [Location unknown](location-unknown.md)
 
-241 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-27.
+240 repos first found this month, each created no more than 30 days earlier. Grouped by category and sorted by stars; stars as of 2026-12-28.
 
-**Categories:** [AI & ML](#ai--ml) (57) · [Developer Tools](#developer-tools) (50) · [Infrastructure & DevOps](#infrastructure--devops) (10) · [Data & Databases](#data--databases) (7) · [Security](#security) (15) · [Web & Frontend](#web--frontend) (15) · [Mobile & Desktop](#mobile--desktop) (20) · [Science & Research](#science--research) (18) · [Hardware & IoT](#hardware--iot) (15) · [Finance & Crypto](#finance--crypto) (3) · [Games & Media](#games--media) (27) · [Other](#other) (4)
+**Categories:** [AI & ML](#ai--ml) (56) · [Developer Tools](#developer-tools) (50) · [Infrastructure & DevOps](#infrastructure--devops) (10) · [Data & Databases](#data--databases) (7) · [Security](#security) (15) · [Web & Frontend](#web--frontend) (15) · [Mobile & Desktop](#mobile--desktop) (20) · [Science & Research](#science--research) (18) · [Hardware & IoT](#hardware--iot) (15) · [Finance & Crypto](#finance--crypto) (3) · [Games & Media](#games--media) (27) · [Other](#other) (4)
 
 ## AI & ML
 
@@ -13,7 +13,7 @@
 
 > Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
-`JavaScript` · ★ 8,158 (+511 this week) · 521 forks · Apache-2.0 · created 2026-10-20 · last push 2026-12-21\
+`JavaScript` · ★ 11,537 (+3,379 this week) · 711 forks · Apache-2.0 · created 2026-10-20 · last push 2026-12-24\
 by **google-gemini** (org) · 📍 United States of America
 
 ### [simplexai-labs/linger](https://github.com/simplexai-labs/linger)
@@ -21,31 +21,31 @@ by **google-gemini** (org) · 📍 United States of America
 
 > Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.
 
-`TypeScript` · ★ 7,066 (+172 this week) · 637 forks · other license · created 2026-11-10 · last push 2026-12-21\
+`TypeScript` · ★ 7,327 (+261 this week) · 639 forks · other license · created 2026-11-10 · last push 2026-12-28\
 by **simplexai-labs** (simplexai · org) · 📍 United States of America
-
-### [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot)
-**What it solves:** Desktop app for running personal AI agent bots on many models, reachable via chat apps, with local data. · `AI & ML`
-
-> 🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。
-
-`TypeScript` · ★ 5,402 (+8 this week) · 145 forks · MIT · created 2026-10-27 · last push 2026-12-20\
-by **modelflare-ai** (Modelflare · org) · 📍 United States of America
 
 ### [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt)
 **What it solves:** Records and transcribes meetings locally and writes AI summaries without sending data to the cloud. · `AI & ML`
 
 > Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
 
-`TypeScript` · ★ 5,155 (+346 this week) · 486 forks · MIT · created 2026-11-10 · last push 2026-12-20\
+`TypeScript` · ★ 5,427 (+272 this week) · 523 forks · MIT · created 2026-11-10 · last push 2026-12-28\
 by **FrigadeHQ** (Frigade · org) · 📍 United States of America
+
+### [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot)
+**What it solves:** Desktop app for running personal AI agent bots on many models, reachable via chat apps, with local data. · `AI & ML`
+
+> 🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。
+
+`TypeScript` · ★ 5,413 (+11 this week) · 147 forks · MIT · created 2026-10-27 · last push 2026-12-20\
+by **modelflare-ai** (Modelflare · org) · 📍 United States of America
 
 ### [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill)
 **What it solves:** Agent skill that benchmarks and tunes local LLM serving speed with measured, controlled experiments. · `AI & ML`
 
 > Agent skill for hill-climbing local LLM serving speed \(decode, speculative decoding, prefill, KV, startup, TTFT\) on any hardware and quantization
 
-`Python` · ★ 3,816 (+431 this week) · 350 forks · MIT · created 2026-11-16 · last push 2026-12-04\
+`Python` · ★ 3,882 (+66 this week) · 361 forks · MIT · created 2026-11-16 · last push 2026-12-04\
 by **sybil-solutions** (Sybil Solutions · org) · 📍 United States of America
 
 ### [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook)
@@ -53,7 +53,7 @@ by **sybil-solutions** (Sybil Solutions · org) · 📍 United States of America
 
 > Offline knowledge AI, maps and videos for survival and rebuilding
 
-`Python` · ★ 3,359 (+41 this week) · 429 forks · MIT · created 2026-11-12 · last push 2026-12-07\
+`Python` · ★ 3,401 (+42 this week) · 432 forks · MIT · created 2026-11-12 · last push 2026-12-26\
 by **Immortal-Protocols** (Immortal Company · org) · 📍 United States of America
 
 ### [voyager-so/vork](https://github.com/voyager-so/vork)
@@ -61,55 +61,55 @@ by **Immortal-Protocols** (Immortal Company · org) · 📍 United States of Ame
 
 > 3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.
 
-`Rust` · ★ 2,756 (+112 this week) · 251 forks · other license · created 2026-11-05 · last push 2026-12-19\
+`Rust` · ★ 2,879 (+123 this week) · 265 forks · other license · created 2026-11-05 · last push 2026-12-28\
 by **voyager-so** (Voyager · org) · 📍 United States of America
-
-### [RunanywhereAI/trnrt](https://github.com/RunanywhereAI/trnrt)
-**What it solves:** OpenAI-compatible LLM inference engine for AWS Trainium using NKI megakernels. · `AI & ML`
-
-> The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere.
-
-`Python` · ★ 1,662 (+-2 this week) · 38 forks · Apache-2.0 · created 2026-10-30 · last push 2026-12-07\
-by **RunanywhereAI** (RunAnywhere · org) · 📍 United States of America
 
 ### [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill)
 **What it solves:** Distills a good agent session into a skill an open-weight model can follow to reproduce the task. · `AI & ML`
 
 > Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task
 
-`Python` · ★ 1,601 (+120 this week) · 165 forks · MIT · created 2026-11-21 · last push 2026-11-21\
+`Python` · ★ 1,686 (+85 this week) · 174 forks · MIT · created 2026-11-21 · last push 2026-11-21\
 by **sybil-solutions** (Sybil Solutions · org) · 📍 United States of America
+
+### [RunanywhereAI/trnrt](https://github.com/RunanywhereAI/trnrt)
+**What it solves:** OpenAI-compatible LLM inference engine for AWS Trainium using NKI megakernels. · `AI & ML`
+
+> The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere.
+
+`Python` · ★ 1,656 (+-6 this week) · 38 forks · Apache-2.0 · created 2026-10-30 · last push 2026-12-23\
+by **RunanywhereAI** (RunAnywhere · org) · 📍 United States of America
 
 ### [huggingface/pybot](https://github.com/huggingface/pybot)
 **What it solves:** Rule-based chatbot in pure Python written by an agent swarm, exploring rule-only limits. · `AI & ML`
 
 > PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules.
 
-`Python` · ★ 1,348 (+14 this week) · 152 forks · Apache-2.0 · created 2026-11-12 · last push 2026-11-16\
+`Python` · ★ 1,389 (+41 this week) · 157 forks · Apache-2.0 · created 2026-11-12 · last push 2026-11-16\
 by **huggingface** (Hugging Face · org) · 📍 NYC \+ Paris
-
-### [Pika-Labs/Pika-H3-Flex](https://github.com/Pika-Labs/Pika-H3-Flex)
-**What it solves:** Generates video with synchronized audio from text and reference inputs in six steps. · `AI & ML`
-
-> Pika H3 Flex: video and audio generation inference
-
-`Python` · ★ 1,329 (+11 this week) · 54 forks · other license · created 2026-10-29 · last push 2026-11-10\
-by **Pika-Labs** (Pika · org) · 📍 United States of America
 
 ### [chuanqisun/spaceship](https://github.com/chuanqisun/spaceship)
 **What it solves:** Research prototype for steering LLM text generation in real time with knobs, attention locks and scrubbing. · `AI & ML`
 
 > Steer ideas like a space pilot\!
 
-`HTML` · ★ 1,296 (+31 this week) · 155 forks · MIT · created 2026-11-16 · last push 2026-12-13\
+`HTML` · ★ 1,372 (+76 this week) · 157 forks · MIT · created 2026-11-16 · last push 2026-12-13\
 by **chuanqisun** (Sun) · 📍 Cambridge, MA
+
+### [Pika-Labs/Pika-H3-Flex](https://github.com/Pika-Labs/Pika-H3-Flex)
+**What it solves:** Generates video with synchronized audio from text and reference inputs in six steps. · `AI & ML`
+
+> Pika H3 Flex: video and audio generation inference
+
+`Python` · ★ 1,254 (+-75 this week) · 54 forks · other license · created 2026-10-29 · last push 2026-11-10\
+by **Pika-Labs** (Pika · org) · 📍 United States of America
 
 ### [wici-ai/inferssd](https://github.com/wici-ai/inferssd)
 **What it solves:** Runs LLMs larger than RAM/VRAM by streaming MoE experts from SSD, built on llama.cpp. · `AI & ML`
 
 > Run models larger than your RAM or VRAM by streaming MoE experts from SSD. Built on llama.cpp.
 
-`C\+\+` · ★ 1,174 (+-66 this week) · 151 forks · Apache-2.0 · created 2026-10-22 · last push 2026-12-21\
+`C\+\+` · ★ 1,085 (+-89 this week) · 152 forks · Apache-2.0 · created 2026-10-22 · last push 2026-12-28\
 by **wici-ai** (WiCi Technologies · org) · 📍 United States of America
 
 ### [phone-harness/mcp](https://github.com/phone-harness/mcp)
@@ -117,7 +117,7 @@ by **wici-ai** (WiCi Technologies · org) · 📍 United States of America
 
 > Connect AI agents to real iPhones and Androids
 
-`Python` · ★ 876 (+5 this week) · 79 forks · MIT · created 2026-10-23 · last push 2026-12-13\
+`Python` · ★ 879 (+3 this week) · 80 forks · MIT · created 2026-10-23 · last push 2026-12-24\
 by **phone-harness** (Phone Harness · org) · 📍 United States of America
 
 ### [patch-gg/anymove](https://github.com/patch-gg/anymove)
@@ -125,7 +125,7 @@ by **phone-harness** (Phone Harness · org) · 📍 United States of America
 
 > Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.
 
-`Python` · ★ 816 (+37 this week) · 82 forks · Apache-2.0 · created 2026-10-27 · last push 2026-11-13\
+`Python` · ★ 831 (+15 this week) · 83 forks · Apache-2.0 · created 2026-10-27 · last push 2026-11-13\
 by **patch-gg** (patch · org) · 📍 United States of America
 
 ### [inworld-ai/voice-isolator](https://github.com/inworld-ai/voice-isolator)
@@ -133,13 +133,13 @@ by **patch-gg** (patch · org) · 📍 United States of America
 
 > Voice isolation — separating clean speech from background noise and mixed audio.
 
-`Python` · ★ 724 (+27 this week) · 63 forks · Apache-2.0 · created 2026-11-16 · last push 2026-12-16\
+`Python` · ★ 744 (+20 this week) · 64 forks · Apache-2.0 · created 2026-11-16 · last push 2026-12-22\
 by **inworld-ai** (Inworld · org) · 📍 United States of America
 
 ### [awslabs/ai-eval-studio](https://github.com/awslabs/ai-eval-studio)
 **What it solves:** End-to-end LLM evaluation platform that runs evals, optimizes prompts and generates a CI harness. · `AI & ML`
 
-`Python` · ★ 546 (+-2 this week) · 4 forks · Apache-2.0 · created 2026-10-27 · last push 2026-12-18\
+`Python` · ★ 546 · 4 forks · Apache-2.0 · created 2026-10-27 · last push 2026-12-23\
 by **awslabs** (Amazon Web Services - Labs · org) · 📍 Seattle, WA
 
 ### [FutureMLS-Lab/FlashStates](https://github.com/FutureMLS-Lab/FlashStates)
@@ -147,47 +147,47 @@ by **awslabs** (Amazon Web Services - Labs · org) · 📍 Seattle, WA
 
 > Unlocking Flexible Hybrid State Management for Agentic LLM Inference
 
-`Python` · ★ 451 (+23 this week) · 55 forks · Apache-2.0 · created 2026-11-09 · last push 2026-11-21\
+`Python` · ★ 451 · 55 forks · Apache-2.0 · created 2026-11-09 · last push 2026-11-21\
 by **FutureMLS-Lab** (Future Machine Learning and System Lab · org) · 📍 United States of America
-
-### [StewdioAI/stewdio-skills](https://github.com/StewdioAI/stewdio-skills)
-**What it solves:** Agent skill that expands a one-line idea into a detailed motion-graphics prompt with references. · `AI & ML`
-
-> A repository for expand-motion
-
-`Python` · ★ 410 (+-1 this week) · 12 forks · MIT · created 2026-11-03 · last push 2026-11-30\
-by **StewdioAI** (Stewdio AI · org) · 📍 United States of America
-
-### [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph)
-**What it solves:** SDK to build and query versioned knowledge graphs for AI agents over many graph databases. · `AI & ML`
-
-> Build and query versioned knowledge graphs for AI agents, with any graph database.
-
-`Python` · ★ 387 (+7 this week) · 128 forks · Apache-2.0 · created 2026-11-04 · last push 2026-12-19\
-by **hydra-db** (HydraDB · org) · 📍 United States of America
-
-### [awslabs/codekb](https://github.com/awslabs/codekb)
-**What it solves:** Analyzes many repositories to give AI agents cross-repo code understanding, search and impact analysis. · `AI & ML`
-
-> Code understanding across every repository, for people and agents
-
-`Python` · ★ 385 (+9 this week) · 61 forks · Apache-2.0 · created 2026-11-12 · last push 2026-12-21\
-by **awslabs** (Amazon Web Services - Labs · org) · 📍 Seattle, WA
 
 ### [relai-ai/agent-eval-loop](https://github.com/relai-ai/agent-eval-loop)
 **What it solves:** Builds evals from traces and sessions to measure and improve AI agents. · `AI & ML`
 
 > Build evals from traces, code, and coding sessions, then measure and improve AI agent behavior, including your coding agents
 
-`Python` · ★ 382 (+137 this week) · 29 forks · Apache-2.0 · created 2026-11-11 · last push 2026-12-19\
+`Python` · ★ 416 (+34 this week) · 33 forks · Apache-2.0 · created 2026-11-11 · last push 2026-12-27\
 by **relai-ai** (RELAI · org) · 📍 United States of America
+
+### [StewdioAI/stewdio-skills](https://github.com/StewdioAI/stewdio-skills)
+**What it solves:** Agent skill that expands a one-line idea into a detailed motion-graphics prompt with references. · `AI & ML`
+
+> A repository for expand-motion
+
+`Python` · ★ 412 (+2 this week) · 12 forks · MIT · created 2026-11-03 · last push 2026-11-30\
+by **StewdioAI** (Stewdio AI · org) · 📍 United States of America
+
+### [awslabs/codekb](https://github.com/awslabs/codekb)
+**What it solves:** Analyzes many repositories to give AI agents cross-repo code understanding, search and impact analysis. · `AI & ML`
+
+> Code understanding across every repository, for people and agents
+
+`Python` · ★ 392 (+7 this week) · 62 forks · Apache-2.0 · created 2026-11-12 · last push 2026-12-23\
+by **awslabs** (Amazon Web Services - Labs · org) · 📍 Seattle, WA
+
+### [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph)
+**What it solves:** SDK to build and query versioned knowledge graphs for AI agents over many graph databases. · `AI & ML`
+
+> Build and query versioned context graphs for AI agents, with any graph database. Fastest way to build ontologies.
+
+`Python` · ★ 390 (+3 this week) · 138 forks · Apache-2.0 · created 2026-11-04 · last push 2026-12-27\
+by **hydra-db** (HydraDB · org) · 📍 United States of America
 
 ### [ilworkcn/MaiWeave](https://github.com/ilworkcn/MaiWeave)
 **What it solves:** MaiBot plugin that simulates a chatbot character's continuous daily life, schedule and relationships. · `AI & ML`
 
 > 麦织 - MaiBot 的持续角色生活引擎插件 ; 生活不是模型每天生成的一份剧本，而是由计划、选择、对话和已经发生的事件共同构成的连续过程。
 
-`Python` · ★ 321 (+1 this week) · 5 forks · GPL-3.0 · created 2026-10-31 · last push 2026-12-20\
+`Python` · ★ 321 · 5 forks · GPL-3.0 · created 2026-10-31 · last push 2026-12-22\
 by **ilworkcn** (SUNNYQUAN) · 📍 Mars
 
 ### [yc-software/minecraft-agent-harness](https://github.com/yc-software/minecraft-agent-harness)
@@ -195,7 +195,7 @@ by **ilworkcn** (SUNNYQUAN) · 📍 Mars
 
 > Run language-model agents in Minecraft with Mineflayer tools, persistent sessions and shell sandboxes.
 
-`JavaScript` · ★ 251 · 36 forks · MIT · created 2026-10-29 · last push 2026-10-29\
+`JavaScript` · ★ 252 (+1 this week) · 36 forks · MIT · created 2026-10-29 · last push 2026-10-29\
 by **yc-software** (Y Combinator · org) · 📍 United States of America
 
 ### [Picom-code/pico-dgx-ds4](https://github.com/Picom-code/pico-dgx-ds4)
@@ -203,7 +203,7 @@ by **yc-software** (Y Combinator · org) · 📍 United States of America
 
 > DeepSeek V4.1 Flash on 4x DGX Spark: 90/144 tok/s chat/code single-user, 376 tok/s at 16 distinct users, 1M context, images. Fork of blaesus/dsgx10.
 
-`Cuda` · ★ 244 (+11 this week) · 51 forks · MIT · created 2026-11-05 · last push 2026-11-20\
+`Cuda` · ★ 246 (+2 this week) · 52 forks · MIT · created 2026-11-05 · last push 2026-11-20\
 by **Picom-code** (Pico) · 📍 Austin
 
 ### [Domush/antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode)
@@ -211,7 +211,7 @@ by **Picom-code** (Pico) · 📍 Austin
 
 > Reduce context size by 90%\+ \*and\* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per…
 
-`JavaScript` · ★ 237 (+16 this week) · 17 forks · MIT · created 2026-11-14 · last push 2026-12-06\
+`JavaScript` · ★ 245 (+8 this week) · 17 forks · MIT · created 2026-11-14 · last push 2026-12-28\
 by **Domush** (Phillip Webber) · 📍 Kentucky, USA
 
 ### [designfuchen/worldforge](https://github.com/designfuchen/worldforge)
@@ -222,36 +222,36 @@ by **Domush** (Phillip Webber) · 📍 Kentucky, USA
 `Python` · ★ 227 · 58 forks · MIT · created 2026-11-08 · last push 2026-11-08\
 by **designfuchen** (Boxin Yang) · 📍 Texas
 
-### [openrobokit/roboskills](https://github.com/openrobokit/roboskills)
-**What it solves:** Minimal agent workflows for robotics: real2sim, motion generation, agent policies. · `AI & ML`
-
-> A minimal set of agent workflows and tools for robotics
-
-`Python` · ★ 218 (+7 this week) · 12 forks · MIT · created 2026-10-30 · last push 2026-12-15\
-by **openrobokit** (OpenRoboKit · org) · 📍 United States of America
-
 ### [rtmandreyev/construct](https://github.com/rtmandreyev/construct)
 **What it solves:** Lets AI agents build persistent, editable 3D object descriptions exportable to CAD, games and print. · `AI & ML`
 
 > Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print.
 
-`Python` · ★ 218 (+6 this week) · 20 forks · Apache-2.0 · created 2026-10-24 · last push 2026-12-20\
+`Python` · ★ 227 (+9 this week) · 22 forks · Apache-2.0 · created 2026-10-24 · last push 2026-12-20\
 by **rtmandreyev** (Artyom Andreyev) · 📍 Arizona
 
 ### [hollisorg/iv-studio](https://github.com/hollisorg/iv-studio)
 **What it solves:** Desktop app for making AI short films with consistent characters on local ComfyUI or cloud GPUs. · `AI & ML`
 
-> Free, open-source AI film studio that runs on your own PC. Recurring characters, MiniMax H3 shots, voices, music and a real editor, on your ComfyUI or your own cloud GPU. Windows, Mac and Linux. 247 MCP tools so Claude Code, Codex or Hermes can drive it.
+> Free, open-source AI film studio that runs on your own PC. Recurring characters, MiniMax H3 shots, voices, music and a real editor, on your ComfyUI or your own cloud GPU. Windows, Mac and Linux. 254 MCP tools so Claude Code, Codex or Hermes can drive it.
 
-`JavaScript` · ★ 206 (+17 this week) · 38 forks · MIT · created 2026-10-28 · last push 2026-12-21\
+`JavaScript` · ★ 221 (+15 this week) · 42 forks · MIT · created 2026-10-28 · last push 2026-12-27\
 by **hollisorg** (Matthew Hollis) · 📍 Irvine, CA
+
+### [openrobokit/roboskills](https://github.com/openrobokit/roboskills)
+**What it solves:** Minimal agent workflows for robotics: real2sim, motion generation, agent policies. · `AI & ML`
+
+> A minimal set of agent workflows and tools for robotics
+
+`Python` · ★ 218 · 11 forks · MIT · created 2026-10-30 · last push 2026-12-15\
+by **openrobokit** (OpenRoboKit · org) · 📍 United States of America
 
 ### [drawthingsai/local-code-community](https://github.com/drawthingsai/local-code-community)
 **What it solves:** Private on-device AI coding agent for Apple devices with built-in Python, Node.js and shell sandbox. · `AI & ML`
 
 > Source code of Local Code, a private AI agent for Mac, iPad and iPhone. Runs DeepSeek 4.1 on device, with Python, Node.js and a shell built into the app.
 
-`C` · ★ 197 (+3 this week) · 14 forks · GPL-3.0 · created 2026-10-21 · last push 2026-12-18\
+`C` · ★ 207 (+10 this week) · 15 forks · GPL-3.0 · created 2026-10-21 · last push 2026-12-25\
 by **drawthingsai** (Draw Things · org) · 📍 United States of America
 
 ### [browser-use/rl-env-use](https://github.com/browser-use/rl-env-use)
@@ -259,7 +259,7 @@ by **drawthingsai** (Draw Things · org) · 📍 United States of America
 
 > Build RL environments for any domain from real cases that Browser Use agents mine from the web
 
-`HTML` · ★ 172 · 12 forks · MIT · created 2026-10-21 · last push 2026-11-30\
+`HTML` · ★ 174 (+2 this week) · 12 forks · MIT · created 2026-10-21 · last push 2026-11-30\
 by **browser-use** (Browser Use · org) · 📍 United States of America
 
 ### [runwayml/praxis-1-oss](https://github.com/runwayml/praxis-1-oss)
@@ -267,7 +267,7 @@ by **browser-use** (Browser Use · org) · 📍 United States of America
 
 > Video-action policy for robot arms
 
-`Python` · ★ 145 (+3 this week) · 14 forks · Apache-2.0 · created 2026-10-26 · last push 2026-11-19\
+`Python` · ★ 146 (+1 this week) · 14 forks · Apache-2.0 · created 2026-10-26 · last push 2026-12-22\
 by **runwayml** (Runway · org) · 📍 New York
 
 ### [CYWang735/Video-Coder](https://github.com/CYWang735/Video-Coder)
@@ -275,15 +275,23 @@ by **runwayml** (Runway · org) · 📍 New York
 
 > Video-Coder: Reinforcing Agentic Coding for Video Generation
 
-`Python` · ★ 136 (+6 this week) · 5 forks · no license · created 2026-11-02 · last push 2026-11-13\
+`Python` · ★ 142 (+6 this week) · 5 forks · no license · created 2026-11-02 · last push 2026-11-13\
 by **CYWang735** (Chaoyang Wang) · 📍 Orlando, FL
+
+### [johnfink8/sfnx](https://github.com/johnfink8/sfnx)
+**What it solves:** CUDA engine that serves an MoE LLM split across three PCIe V100 GPUs. · `AI & ML`
+
+> CUDA engine that splits every layer of a production quality MoE LLM across three PCIe V100 cards delivering 382 tok/s on a used $1,800 box.
+
+`Cuda` · ★ 139 (+12 this week) · 33 forks · MIT · created 2026-10-26 · last push 2026-12-27\
+by **johnfink8** (John Fink) · 📍 Raleigh, NC
 
 ### [markrussinovich/venn-vdm](https://github.com/markrussinovich/venn-vdm)
 **What it solves:** Small local decision layer that answers typed routing and scoring questions over embeddings. · `AI & ML`
 
 > Venn: typed decisions over the embeddings you already have. Route, score, filter and compare with a small local decision layer and heads you train in one call.
 
-`Python` · ★ 132 (+1 this week) · 11 forks · MIT · created 2026-11-09 · last push 2026-12-14\
+`Python` · ★ 134 (+2 this week) · 11 forks · MIT · created 2026-11-09 · last push 2026-12-26\
 by **markrussinovich** (Mark Russinovich) · 📍 United States
 
 ### [stdlogits/neuron-lens](https://github.com/stdlogits/neuron-lens)
@@ -291,23 +299,15 @@ by **markrussinovich** (Mark Russinovich) · 📍 United States
 
 > A catalog of every MLP neuron and attention head of Qwen3-8B and Gemma 4 12B, read from the weights through two Jacobian lenses \(R and S\), from activations, and from their exact token drivers
 
-`Python` · ★ 129 (+3 this week) · 8 forks · MIT · created 2026-10-30 · last push 2026-12-20\
+`Python` · ★ 132 (+3 this week) · 8 forks · MIT · created 2026-10-30 · last push 2026-12-28\
 by **stdlogits** (Standard Logits · org) · 📍 United States of America
-
-### [johnfink8/sfnx](https://github.com/johnfink8/sfnx)
-**What it solves:** CUDA engine that serves an MoE LLM split across three PCIe V100 GPUs. · `AI & ML`
-
-> CUDA engine that splits every layer of a production quality MoE LLM across three PCIe V100 cards delivering 382 tok/s on a used $1,800 box.
-
-`Python` · ★ 127 (+8 this week) · 32 forks · MIT · created 2026-10-26 · last push 2026-12-20\
-by **johnfink8** (John Fink) · 📍 Raleigh, NC
 
 ### [MatrAIx-ai/Personal-Agents-Last-Exam](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam)
 **What it solves:** Benchmark for personal AI agents on long-horizon personalized tasks. · `AI & ML`
 
 > PALE - Personal Agents' Last Exam
 
-`JavaScript` · ★ 120 (+16 this week) · 120 forks · MIT · created 2026-11-09 · last push 2026-12-21\
+`JavaScript` · ★ 123 (+3 this week) · 132 forks · MIT · created 2026-11-09 · last push 2026-12-28\
 by **MatrAIx-ai** (MatrAIx.ai · org) · 📍 United States of America
 
 ### [trycua/hermes-cua-spaces](https://github.com/trycua/hermes-cua-spaces)
@@ -315,7 +315,7 @@ by **MatrAIx-ai** (MatrAIx.ai · org) · 📍 United States of America
 
 > Run Hermes Agent's terminal, file and code tools inside a Cua Space
 
-`Python` · ★ 111 · 16 forks · MIT · created 2026-10-20 · last push 2026-10-30\
+`Python` · ★ 113 (+2 this week) · 16 forks · MIT · created 2026-10-20 · last push 2026-10-30\
 by **trycua** (Cua · org) · 📍 United States of America
 
 ### [modulate-ai/speech-to-text-benchmark](https://github.com/modulate-ai/speech-to-text-benchmark)
@@ -323,47 +323,47 @@ by **trycua** (Cua · org) · 📍 United States of America
 
 > Reproducible speech-to-text benchmark: WER, latency and cost for Velma, Deepgram, AssemblyAI, Chirp 3, MAI-Transcribe 2, Moonshine and whisper.cpp on LibriSpeech, VoxPopuli and Common Voice.
 
-`Python` · ★ 107 · 10 forks · MIT · created 2026-10-21 · last push 2026-12-14\
+`Python` · ★ 111 (+4 this week) · 13 forks · MIT · created 2026-10-21 · last push 2026-12-14\
 by **modulate-ai** (Modulate · org) · 📍 Cambridge, MA
-
-### [AtheavenMa/ExtractStructure](https://github.com/AtheavenMa/ExtractStructure)
-**What it solves:** Agent skill that turns papers and code repositories into interactive structure maps. · `AI & ML`
-
-> Extract structures from text, paper, and code.
-
-`HTML` · ★ 103 (+1 this week) · 1 forks · MIT · created 2026-11-07 · last push 2026-11-23\
-by **AtheavenMa** (Haotian Ma) · 📍 University of Wisconsin Madison
 
 ### [runboubou/boubou](https://github.com/runboubou/boubou)
 **What it solves:** Runs open-source voice AI models locally with one command and serves them to phones and robots. · `AI & ML`
 
 > Open-source infrastructure for real-time voice AI. Build apps, games, and robots people can talk to.
 
-`Rust` · ★ 103 · 15 forks · MIT · created 2026-11-02 · last push 2026-12-21\
+`Rust` · ★ 104 (+1 this week) · 16 forks · MIT · created 2026-11-02 · last push 2026-12-28\
 by **runboubou** (Boubou · org) · 📍 United States of America
 
-### [New-Altitude/Oddboro](https://github.com/New-Altitude/Oddboro)
-**What it solves:** Desktop virtual office where multiple AI agents coordinate and take on tasks for a single owner. · `AI & ML`
+### [AtheavenMa/ExtractStructure](https://github.com/AtheavenMa/ExtractStructure)
+**What it solves:** Agent skill that turns papers and code repositories into interactive structure maps. · `AI & ML`
 
-> A pixel office on your Mac where AI workers, called Odds, take jobs off your hands. Open source, Apache 2.0.
+> Extract structures from text, paper, and code.
 
-`TypeScript` · ★ 100 (+3 this week) · 24 forks · Apache-2.0 · created 2026-11-02 · last push 2026-12-08\
-by **New-Altitude** (New Altitude · org) · 📍 United States of America
+`HTML` · ★ 103 · 1 forks · MIT · created 2026-11-07 · last push 2026-11-23\
+by **AtheavenMa** (Haotian Ma) · 📍 University of Wisconsin Madison
 
 ### [spearsheep/anima-brain](https://github.com/spearsheep/anima-brain)
 **What it solves:** Gives AI companion agents persistent local memory and character continuity via SDK and MCP. · `AI & ML`
 
 > Local-first memory and emotional continuity for AI companions. Python SDK, MCP integrations, and an optional web showcase.
 
-`HTML` · ★ 100 (+4 this week) · 27 forks · MIT · created 2026-11-13 · last push 2026-11-30\
+`HTML` · ★ 102 (+2 this week) · 26 forks · MIT · created 2026-11-13 · last push 2026-11-30\
 by **spearsheep** (Jun Yu Chen) · 📍 Philadelphia, PA
+
+### [New-Altitude/Oddboro](https://github.com/New-Altitude/Oddboro)
+**What it solves:** Desktop virtual office where multiple AI agents coordinate and take on tasks for a single owner. · `AI & ML`
+
+> A pixel office on your Mac where AI workers, called Odds, take jobs off your hands. Open source, Apache 2.0.
+
+`TypeScript` · ★ 100 · 24 forks · Apache-2.0 · created 2026-11-02 · last push 2026-12-08\
+by **New-Altitude** (New Altitude · org) · 📍 United States of America
 
 ### [Linum-AI/pjit-21k](https://github.com/Linum-AI/pjit-21k)
 **What it solves:** Releases an efficient 2B-parameter pixel-space text-to-image model trained cheaply with open weights. · `AI & ML`
 
 > 2B-parameter pixel-space text-to-image model \(Pyramid-JiT\) trained for $21K
 
-`Python` · ★ 89 (+2 this week) · 5 forks · Apache-2.0 · created 2026-11-03 · last push 2026-11-03\
+`Python` · ★ 90 (+1 this week) · 5 forks · Apache-2.0 · created 2026-11-03 · last push 2026-11-03\
 by **Linum-AI** (Linum AI · org) · 📍 United States of America
 
 ### [TechTideOhio/binnacle](https://github.com/TechTideOhio/binnacle)
@@ -379,7 +379,7 @@ by **TechTideOhio** (TechTide AI · org) · 📍 Columbus, Ohio
 
 > A desktop studio for AI short dramas, built on Code-OSS, working with agents on Pine Computers
 
-`TypeScript` · ★ 84 (+1 this week) · 18 forks · Apache-2.0 · created 2026-11-13 · last push 2026-11-16\
+`TypeScript` · ★ 85 (+1 this week) · 18 forks · Apache-2.0 · created 2026-11-13 · last push 2026-11-16\
 by **PineComputer** (Pine Computer · org) · 📍 United States of America
 
 ### [microsoft/sdbench](https://github.com/microsoft/sdbench)
@@ -387,7 +387,7 @@ by **PineComputer** (Pine Computer · org) · 📍 United States of America
 
 > Sequential Diagnosis Benchmark
 
-`Python` · ★ 83 · 15 forks · MIT · created 2026-10-19 · last push 2026-10-22\
+`Python` · ★ 84 (+1 this week) · 15 forks · MIT · created 2026-10-19 · last push 2026-10-22\
 by **microsoft** (Microsoft · org) · 📍 Redmond, WA
 
 ### [cacheMon/PrefixSim](https://github.com/cacheMon/PrefixSim)
@@ -395,8 +395,14 @@ by **microsoft** (Microsoft · org) · 📍 Redmond, WA
 
 > A simulator for LLM Inference prefix cache
 
-`C\+\+` · ★ 82 (+3 this week) · 12 forks · Apache-2.0 · created 2026-11-04 · last push 2026-12-15\
+`C\+\+` · ★ 82 · 12 forks · Apache-2.0 · created 2026-11-04 · last push 2026-12-15\
 by **cacheMon** (org) · 📍 United States of America
+
+### [allenai/ToyBlocks](https://github.com/allenai/ToyBlocks)
+**What it solves:** Simulation framework generating robot block-manipulation data and evaluating policies. · `AI & ML`
+
+`Python` · ★ 71 (+1 this week) · 5 forks · Apache-2.0 · created 2026-11-04 · last push 2026-12-19\
+by **allenai** (Ai2 · org) · 📍 Seattle, WA
 
 ### [inworld-ai/sava](https://github.com/inworld-ai/sava)
 **What it solves:** Streaming model for voice activity and end-of-turn detection. · `AI & ML`
@@ -406,18 +412,20 @@ by **cacheMon** (org) · 📍 United States of America
 `Python` · ★ 71 · 7 forks · Apache-2.0 · created 2026-11-16 · last push 2026-12-17\
 by **inworld-ai** (Inworld · org) · 📍 United States of America
 
-### [allenai/ToyBlocks](https://github.com/allenai/ToyBlocks)
-**What it solves:** Simulation framework generating robot block-manipulation data and evaluating policies. · `AI & ML`
+### [bertholomus/spark-attic](https://github.com/bertholomus/spark-attic)
+**What it solves:** Lends the unused GB10 display memory carveout to CUDA inference engines as extra KV cache. · `AI & ML`
 
-`Python` · ★ 70 (+6 this week) · 5 forks · Apache-2.0 · created 2026-11-04 · last push 2026-12-19\
-by **allenai** (Ai2 · org) · 📍 Seattle, WA
+> More memory for CUDA on an NVIDIA GB10 \(DGX Spark, ASUS Ascent GX10\): lend the unused display carveout to vLLM, SGLang and TensorFold as KV cache
+
+`Python` · ★ 69 (+5 this week) · 6 forks · Apache-2.0 · created 2026-11-10 · last push 2026-12-01\
+by **bertholomus** (Bertholomus AI) · 📍 Los Angeles, California
 
 ### [MaxDevv/lean-qwenflash](https://github.com/MaxDevv/lean-qwenflash)
 **What it solves:** Runs a 125B MoE model at 262k context on 16 GB VRAM by streaming experts from NVMe SSD. · `AI & ML`
 
 > Qwen3.8-Flash-Next at full 262k context on 8 GB RAM and 16 GB VRAM—20 tok/s generation and 1,600 tok/s prefill.
 
-`Python` · ★ 70 (+-1 this week) · 7 forks · no license · created 2026-10-24 · last push 2026-10-26\
+`Python` · ★ 69 (+-1 this week) · 7 forks · no license · created 2026-10-24 · last push 2026-10-26\
 by **MaxDevv** (Maximus Adeola) · 📍 Ellicot City, MD
 
 ### [rjmahesh/ui-redline-walkthrough](https://github.com/rjmahesh/ui-redline-walkthrough)
@@ -433,37 +441,23 @@ by **rjmahesh** (Arjun Mahesh) · 📍 NYC
 
 > Claude Code skill: arXiv paper to a narrated, fact-checked explainer video \(Three.js scenes, local Kokoro TTS, ffmpeg\).
 
-`Python` · ★ 65 · 13 forks · MIT · created 2026-10-27 · last push 2026-12-19\
+`Python` · ★ 66 (+1 this week) · 13 forks · MIT · created 2026-10-27 · last push 2026-12-22\
 by **SunandBean** (Sunbin Kim) · 📍 Cambridge, MA
-
-### [bertholomus/spark-attic](https://github.com/bertholomus/spark-attic)
-**What it solves:** Lends the unused GB10 display memory carveout to CUDA inference engines as extra KV cache. · `AI & ML`
-
-> More memory for CUDA on an NVIDIA GB10 \(DGX Spark, ASUS Ascent GX10\): lend the unused display carveout to vLLM, SGLang and TensorFold as KV cache
-
-`Python` · ★ 64 (+11 this week) · 5 forks · Apache-2.0 · created 2026-11-10 · last push 2026-12-01\
-by **bertholomus** (Bertholomus AI) · 📍 Los Angeles, California
 
 ### [mattt/preowned](https://github.com/mattt/preowned)
 **What it solves:** Serves macOS built-in models for chat, images, speech and embeddings through an OpenAI-compatible API. · `AI & ML`
 
 > OpenAI-compatible API for built-in macOS functionality. 100% certified\!
 
-`Swift` · ★ 58 (+1 this week) · 0 forks · MIT · created 2026-10-23 · last push 2026-11-25\
+`Swift` · ★ 58 · 0 forks · MIT · created 2026-10-23 · last push 2026-11-25\
 by **mattt** (Mattt) · 📍 Portland, OR
-
-### [zerodeltatrade/oracle-contract](https://github.com/zerodeltatrade/oracle-contract)
-**What it solves:** Self-hosted CRM where an autonomous agent researches and records evidence-backed contact facts. · `AI & ML`
-
-`Cuda` · ★ 48 (+1 this week) · 2 forks · no license · created 2026-11-19 · last push 2026-12-05\
-by **zerodeltatrade** (ZeroDeltaTrade · org)
 
 ## Developer Tools
 
 ### [unclebob/ub-mode](https://github.com/unclebob/ub-mode)
 **What it solves:** Agent skill that enforces disciplined engineering practices paired with quality-gate tools like CRAP and mutation testing. · `Developer Tools`
 
-★ 9,598 (+124 this week) · 567 forks · MIT · created 2026-10-25 · last push 2026-11-02\
+★ 9,673 (+75 this week) · 573 forks · MIT · created 2026-10-25 · last push 2026-11-02\
 by **unclebob** (Robert C. Martin) · 📍 Gurnee, IL
 
 ### [benjitaylor/skills](https://github.com/benjitaylor/skills)
@@ -471,7 +465,7 @@ by **unclebob** (Robert C. Martin) · 📍 Gurnee, IL
 
 > Skills for AI coding agents.
 
-`TypeScript` · ★ 4,772 (+63 this week) · 311 forks · no license · created 2026-10-26 · last push 2026-11-05\
+`TypeScript` · ★ 4,841 (+69 this week) · 315 forks · no license · created 2026-10-26 · last push 2026-11-05\
 by **benjitaylor** (Benji Taylor) · 📍 Los Angeles
 
 ### [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust)
@@ -479,7 +473,7 @@ by **benjitaylor** (Benji Taylor) · 📍 Los Angeles
 
 > Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.
 
-`Python` · ★ 2,377 (+66 this week) · 117 forks · MIT · created 2026-10-23 · last push 2026-12-11\
+`Python` · ★ 2,391 (+14 this week) · 117 forks · MIT · created 2026-10-23 · last push 2026-12-11\
 by **morganlinton** (Morgan Linton) · 📍 Incline Village, NV
 
 ### [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice)
@@ -487,31 +481,31 @@ by **morganlinton** (Morgan Linton) · 📍 Incline Village, NV
 
 > Ely Office: offline-first desktop apps in Rust and GPUI
 
-`Rust` · ★ 2,173 (+89 this week) · 119 forks · MIT · created 2026-10-19 · last push 2026-12-21\
+`Rust` · ★ 2,251 (+78 this week) · 120 forks · MIT · created 2026-10-19 · last push 2026-12-28\
 by **ELY-Open-Source** (ELY Open Source · org) · 📍 United States of America
-
-### [reylosql/reylo](https://github.com/reylosql/reylo)
-**What it solves:** Imports .sql files into TypeScript with full type inference and no codegen. · `Developer Tools`
-
-> Import .sql files into TypeScript with full type inference and zero codegen.
-
-`Rust` · ★ 2,058 (+103 this week) · 32 forks · MIT · created 2026-10-21 · last push 2026-12-21\
-by **reylosql** (Reylo · org)
 
 ### [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts)
 **What it solves:** Local, agent-agnostic artifacts saved as plain files for slides, designs, sheets, docs and more. · `Developer Tools`
 
 > Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
 
-`TypeScript` · ★ 1,846 (+294 this week) · 160 forks · Apache-2.0 · created 2026-11-17 · last push 2026-12-21\
+`TypeScript` · ★ 2,147 (+301 this week) · 184 forks · Apache-2.0 · created 2026-11-17 · last push 2026-12-28\
 by **openartifactsai** (org)
+
+### [reylosql/reylo](https://github.com/reylosql/reylo)
+**What it solves:** Imports .sql files into TypeScript with full type inference and no codegen. · `Developer Tools`
+
+> Import .sql files into TypeScript with full type inference and zero codegen.
+
+`Rust` · ★ 2,122 (+64 this week) · 34 forks · MIT · created 2026-10-21 · last push 2026-12-28\
+by **reylosql** (Reylo · org)
 
 ### [kevinraymond/florilegium](https://github.com/kevinraymond/florilegium)
 **What it solves:** Generates procedural Delft-blue floral page margins for LaTeX sampled from botanical genomes. · `Developer Tools`
 
 > Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.
 
-`TeX` · ★ 1,732 (+5 this week) · 58 forks · MIT · created 2026-10-30 · last push 2026-12-09\
+`TeX` · ★ 1,769 (+37 this week) · 59 forks · MIT · created 2026-10-30 · last push 2026-12-23\
 by **kevinraymond** (Kevin Raymond) · 📍 Texas
 
 ### [simpsoka/zigzag](https://github.com/simpsoka/zigzag)
@@ -519,7 +513,7 @@ by **kevinraymond** (Kevin Raymond) · 📍 Texas
 
 > Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.
 
-`Rust` · ★ 1,501 (+53 this week) · 146 forks · Apache-2.0 · created 2026-10-30 · last push 2026-12-21\
+`Rust` · ★ 1,526 (+25 this week) · 156 forks · Apache-2.0 · created 2026-10-30 · last push 2026-12-28\
 by **simpsoka** (Kathy Korevec) · 📍 California
 
 ### [devvmhq/devvm](https://github.com/devvmhq/devvm)
@@ -527,7 +521,7 @@ by **simpsoka** (Kathy Korevec) · 📍 California
 
 > One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding
 
-`Go` · ★ 933 (+28 this week) · 46 forks · MIT · created 2026-11-06 · last push 2026-12-18\
+`Go` · ★ 940 (+7 this week) · 46 forks · MIT · created 2026-11-06 · last push 2026-12-28\
 by **devvmhq** (devvm · org) · 📍 United States of America
 
 ### [interfere-inc/landmines](https://github.com/interfere-inc/landmines)
@@ -535,7 +529,7 @@ by **devvmhq** (devvm · org) · 📍 United States of America
 
 > Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
 
-`TypeScript` · ★ 896 (+4 this week) · 25 forks · MIT · created 2026-10-28 · last push 2026-12-21\
+`TypeScript` · ★ 902 (+6 this week) · 32 forks · MIT · created 2026-10-28 · last push 2026-12-21\
 by **interfere-inc** (Interfere · org) · 📍 United States of America
 
 ### [ELY-Open-Source/ELYTerminal](https://github.com/ELY-Open-Source/ELYTerminal)
@@ -543,7 +537,7 @@ by **interfere-inc** (Interfere · org) · 📍 United States of America
 
 > A terminal on GPUI and Ely components
 
-`Rust` · ★ 547 (+11 this week) · 40 forks · MIT · created 2026-10-20 · last push 2026-12-21\
+`Rust` · ★ 558 (+11 this week) · 40 forks · MIT · created 2026-10-20 · last push 2026-12-24\
 by **ELY-Open-Source** (ELY Open Source · org) · 📍 United States of America
 
 ### [shanselman/sandbox-mcp](https://github.com/shanselman/sandbox-mcp)
@@ -551,7 +545,7 @@ by **ELY-Open-Source** (ELY Open Source · org) · 📍 United States of America
 
 > Fresh, throwaway Windows machines for testing your apps: an MCP server and CLI that automate Windows Sandbox
 
-`JavaScript` · ★ 516 (+5 this week) · 30 forks · MIT · created 2026-11-06 · last push 2026-12-17\
+`JavaScript` · ★ 518 (+2 this week) · 30 forks · MIT · created 2026-11-06 · last push 2026-12-23\
 by **shanselman** (Scott Hanselman) · 📍 Portland, OR
 
 ### [lukendeasy/open-diagram](https://github.com/lukendeasy/open-diagram)
@@ -559,7 +553,7 @@ by **shanselman** (Scott Hanselman) · 📍 Portland, OR
 
 > Python building blocks for dense architecture diagrams that check their own layout
 
-`Rust` · ★ 489 (+2 this week) · 41 forks · MIT · created 2026-11-18 · last push 2026-12-20\
+`Rust` · ★ 493 (+4 this week) · 42 forks · MIT · created 2026-11-18 · last push 2026-12-20\
 by **lukendeasy** (Luke Deasy) · 📍 New York
 
 ### [zainnoori/gitmanual](https://github.com/zainnoori/gitmanual)
@@ -567,7 +561,7 @@ by **lukendeasy** (Luke Deasy) · 📍 New York
 
 > Generate a step-by-step setup guide for a GitHub repository. Paste the repo URL into GitManual or change github.com to gitmanual.com in the URL.
 
-`TypeScript` · ★ 393 (+52 this week) · 39 forks · MIT · created 2026-11-04 · last push 2026-12-20\
+`TypeScript` · ★ 428 (+35 this week) · 41 forks · MIT · created 2026-11-04 · last push 2026-12-27\
 by **zainnoori** (Zain noori) · 📍 Virginia
 
 ### [mattt/plonge](https://github.com/mattt/plonge)
@@ -575,7 +569,7 @@ by **zainnoori** (Zain noori) · 📍 Virginia
 
 > Clean up after mise en place: find and safely delete developer caches
 
-`Go` · ★ 372 (+2 this week) · 8 forks · MIT · created 2026-11-07 · last push 2026-12-10\
+`Go` · ★ 374 (+2 this week) · 8 forks · MIT · created 2026-11-07 · last push 2026-12-10\
 by **mattt** (Mattt) · 📍 Portland, OR
 
 ### [skeeto/prospero](https://github.com/skeeto/prospero)
@@ -583,7 +577,7 @@ by **mattt** (Mattt) · 📍 Portland, OR
 
 > Prospero coding harness
 
-`C\+\+` · ★ 354 (+6 this week) · 30 forks · Unlicense · created 2026-10-21 · last push 2026-12-21\
+`C\+\+` · ★ 360 (+6 this week) · 31 forks · Unlicense · created 2026-10-21 · last push 2026-12-28\
 by **skeeto** (Christopher Wellons) · 📍 Maryland
 
 ### [rudderlabs/devbox](https://github.com/rudderlabs/devbox)
@@ -591,7 +585,7 @@ by **skeeto** (Christopher Wellons) · 📍 Maryland
 
 > Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside.
 
-`TypeScript` · ★ 351 (+3 this week) · 25 forks · MIT · created 2026-10-27 · last push 2026-12-19\
+`TypeScript` · ★ 353 (+2 this week) · 25 forks · MIT · created 2026-10-27 · last push 2026-12-23\
 by **rudderlabs** (RudderStack · org) · 📍 United States of America
 
 ### [github/lever](https://github.com/github/lever)
@@ -599,23 +593,15 @@ by **rudderlabs** (RudderStack · org) · 📍 United States of America
 
 > Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations.
 
-`HTML` · ★ 310 (+2 this week) · 17 forks · MIT · created 2026-10-25 · last push 2026-12-16\
+`HTML` · ★ 313 (+3 this week) · 19 forks · MIT · created 2026-10-25 · last push 2026-12-16\
 by **github** (GitHub · org) · 📍 United States of America
-
-### [theconsensuslabs/noalloc](https://github.com/theconsensuslabs/noalloc)
-**What it solves:** Checks Go call trees for heap allocations and provides zero-allocation data structures. · `Developer Tools`
-
-> Tooling and libraries to enforce zero heap allocations in Golang
-
-`Go` · ★ 219 (+55 this week) · 5 forks · MIT · created 2026-10-26 · last push 2026-12-12\
-by **theconsensuslabs** (Consensus Labs, LLC · org) · 📍 United States of America
 
 ### [Vets-Who-Code/ai-era-job-kit](https://github.com/Vets-Who-Code/ai-era-job-kit)
 **What it solves:** Scores and rebuilds resumes, LinkedIn and GitHub profiles against live O\*NET and BLS labor data. · `Developer Tools`
 
 > A free, portfolio-first job search kit for software engineers in the AI era. It scores your resume, LinkedIn, GitHub and portfolio against live O\*NET and BLS data, then rebuilds them. 7 skills, 7 agents, 3 commands, no API keys. Built by Vets Who Code for the Master.dev workshop.
 
-`Python` · ★ 216 (+18 this week) · 59 forks · no license · created 2026-11-10 · last push 2026-12-20\
+`Python` · ★ 229 (+13 this week) · 60 forks · no license · created 2026-11-10 · last push 2026-12-20\
 by **Vets-Who-Code** (\#VetsWhoCode · org) · 📍 United States of America
 
 ### [cmzy/geetree](https://github.com/cmzy/geetree)
@@ -623,15 +609,23 @@ by **Vets-Who-Code** (\#VetsWhoCode · org) · 📍 United States of America
 
 > GeeTree — The professional Git client, rendered on the GPU.Built for very large repositories. Millions of commits, open in a second.
 
-★ 214 (+35 this week) · 5 forks · no license · created 2026-10-22 · last push 2026-12-20\
+★ 222 (+8 this week) · 5 forks · no license · created 2026-10-22 · last push 2026-12-26\
 by **cmzy** (Andy Zhang) · 📍 Los Angeles, CA
+
+### [theconsensuslabs/noalloc](https://github.com/theconsensuslabs/noalloc)
+**What it solves:** Checks Go call trees for heap allocations and provides zero-allocation data structures. · `Developer Tools`
+
+> Tooling and libraries to enforce zero heap allocations in Golang
+
+`Go` · ★ 222 (+3 this week) · 5 forks · MIT · created 2026-10-26 · last push 2026-12-21\
+by **theconsensuslabs** (Consensus Labs, LLC · org) · 📍 United States of America
 
 ### [lrstanley/bloom](https://github.com/lrstanley/bloom)
 **What it solves:** Layout, compositing and animation engine for building Bubble Tea terminal interfaces. · `Developer Tools`
 
 > 🌸 Bubbletea compositor -- layout, animations, effects, simplified.
 
-`Go` · ★ 203 · 4 forks · MIT · created 2026-11-01 · last push 2026-11-28\
+`Go` · ★ 206 (+3 this week) · 4 forks · MIT · created 2026-11-01 · last push 2026-11-28\
 by **lrstanley** (Liam Stanley) · 📍 Colorado Springs, CO
 
 ### [splashxmoon/friday-code](https://github.com/splashxmoon/friday-code)
@@ -639,7 +633,7 @@ by **lrstanley** (Liam Stanley) · 📍 Colorado Springs, CO
 
 > Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.
 
-`TypeScript` · ★ 173 (+10 this week) · 34 forks · MIT · created 2026-10-26 · last push 2026-12-21\
+`TypeScript` · ★ 178 (+5 this week) · 39 forks · MIT · created 2026-10-26 · last push 2026-12-28\
 by **splashxmoon** (Arun Dass) · 📍 New York
 
 ### [gauge-sh/gauge-cli](https://github.com/gauge-sh/gauge-cli)
@@ -647,7 +641,7 @@ by **splashxmoon** (Arun Dass) · 📍 New York
 
 > :dog: The open-source Gauge CLI. Hillclimb your Skills, CLI, SDK, MCP, API, or Docs to make something agents want.
 
-`TypeScript` · ★ 164 (+5 this week) · 12 forks · MIT · created 2026-10-20 · last push 2026-12-17\
+`TypeScript` · ★ 175 (+11 this week) · 12 forks · MIT · created 2026-10-20 · last push 2026-12-24\
 by **gauge-sh** (Gauge · org) · 📍 United States of America
 
 ### [Aaryan-Kapoor/english-rs](https://github.com/Aaryan-Kapoor/english-rs)
@@ -655,7 +649,7 @@ by **gauge-sh** (Gauge · org) · 📍 United States of America
 
 > English, rewritten in Rust: grammar as trait bounds, pronouns as borrows, and englishc, a compiler with rustc-style diagnostics for prose
 
-`Rust` · ★ 153 (+1 this week) · 2 forks · MIT · created 2026-10-25 · last push 2026-10-25\
+`Rust` · ★ 154 (+1 this week) · 2 forks · MIT · created 2026-10-25 · last push 2026-10-25\
 by **Aaryan-Kapoor** (Aaryan Kapoor) · 📍 Atlanta, Georgia
 
 ### [hao-ai-lab/vstack](https://github.com/hao-ai-lab/vstack)
@@ -663,7 +657,7 @@ by **Aaryan-Kapoor** (Aaryan Kapoor) · 📍 Atlanta, Georgia
 
 > Formal verification workflow and skill stack for coding agents \(TLA\+, Z3, Apalache, TLAPS\)
 
-`Python` · ★ 137 (+7 this week) · 7 forks · MIT · created 2026-11-10 · last push 2026-11-25\
+`Python` · ★ 138 (+1 this week) · 7 forks · MIT · created 2026-11-10 · last push 2026-11-25\
 by **hao-ai-lab** (Hao AI Lab · org) · 📍 United States of America
 
 ### [giveen/decomp.anything](https://github.com/giveen/decomp.anything)
@@ -671,7 +665,7 @@ by **hao-ai-lab** (Hao AI Lab · org) · 📍 United States of America
 
 > decomp.wtf fork: Windows PE matching, MinGW/clang-cl toolchains, and an optional REA MCP bridge
 
-`Python` · ★ 127 (+3 this week) · 27 forks · MIT · created 2026-10-19 · last push 2026-11-23\
+`Python` · ★ 130 (+3 this week) · 28 forks · MIT · created 2026-10-19 · last push 2026-11-23\
 by **giveen** (Giveen) · 📍 Idaho
 
 ### [acoyfellow/rexweb](https://github.com/acoyfellow/rexweb)
@@ -679,7 +673,7 @@ by **giveen** (Giveen) · 📍 Idaho
 
 > Native WebKit browser panes for Rex
 
-`Swift` · ★ 122 (+12 this week) · 22 forks · MIT · created 2026-11-18 · last push 2026-11-22\
+`Swift` · ★ 129 (+7 this week) · 23 forks · MIT · created 2026-11-18 · last push 2026-11-22\
 by **acoyfellow** (Jordan Coeyman) · 📍 Cherry Hill, NJ
 
 ### [markrussinovich/agent-session-insights](https://github.com/markrussinovich/agent-session-insights)
@@ -687,23 +681,15 @@ by **acoyfellow** (Jordan Coeyman) · 📍 Cherry Hill, NJ
 
 > Evidence-linked reports, insights, cost analysis, and offline replays of coding-agent sessions.
 
-`Python` · ★ 117 (+3 this week) · 16 forks · MIT · created 2026-11-12 · last push 2026-11-25\
+`Python` · ★ 118 (+1 this week) · 17 forks · MIT · created 2026-11-12 · last push 2026-11-25\
 by **markrussinovich** (Mark Russinovich) · 📍 United States
-
-### [jackulau/coding.sh](https://github.com/jackulau/coding.sh)
-**What it solves:** Records and evaluates what AI coding agents did, including cost, in a local-first viewer. · `Developer Tools`
-
-> Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.
-
-`TypeScript` · ★ 113 (+-259 this week) · 13 forks · MIT · created 2026-11-07 · last push 2026-12-12\
-by **jackulau** (Jack Lau) · 📍 Ames, Iowa
 
 ### [PVRLabs/coilbase](https://github.com/PVRLabs/coilbase)
 **What it solves:** Lightweight Java application framework with explicit SQL and transactions as a Spring Boot alternative. · `Developer Tools`
 
 > Lightweight Java application framework with Spring Boot-inspired simplicity, explicit SQL, and no heavyweight runtime.
 
-`Java` · ★ 113 (+1 this week) · 1 forks · Apache-2.0 · created 2026-11-05 · last push 2026-12-19\
+`Java` · ★ 113 · 1 forks · Apache-2.0 · created 2026-11-05 · last push 2026-12-27\
 by **PVRLabs** (PVR Labs · org) · 📍 United States of America
 
 ### [RehmanaYounis/greenray-aio](https://github.com/RehmanaYounis/greenray-aio)
@@ -711,13 +697,13 @@ by **PVRLabs** (PVR Labs · org) · 📍 United States of America
 
 > Hands-on lab simulator and mock exam for the NVIDIA NCP-AIO certification. Simulated DGX H100 cluster, Slurm, Kubernetes, BCM. No GPU needed.
 
-`Python` · ★ 104 (+3 this week) · 6 forks · Apache-2.0 · created 2026-10-21 · last push 2026-12-04\
+`Python` · ★ 104 · 6 forks · Apache-2.0 · created 2026-10-21 · last push 2026-12-04\
 by **RehmanaYounis** (Rehmana) · 📍 @ Columbus State University
 
 ### [jasnell/node-skills](https://github.com/jasnell/node-skills)
 **What it solves:** Agent skills teaching coding agents about recent Node.js APIs. · `Developer Tools`
 
-`JavaScript` · ★ 101 (+5 this week) · 1 forks · MIT · created 2026-11-16 · last push 2026-11-16\
+`JavaScript` · ★ 101 · 1 forks · MIT · created 2026-11-16 · last push 2026-11-16\
 by **jasnell** (James M Snell) · 📍 Clovis, California
 
 ### [haplollc/Vesalius](https://github.com/haplollc/Vesalius)
@@ -725,7 +711,7 @@ by **jasnell** (James M Snell) · 📍 Clovis, California
 
 > A map of your codebase for Claude Code: an on-device code graph with an MCP server, a CLI, a Mac app and a VS Code extension.
 
-`Swift` · ★ 85 (+3 this week) · 6 forks · MIT · created 2026-10-22 · last push 2026-11-06\
+`Swift` · ★ 85 · 6 forks · MIT · created 2026-10-22 · last push 2026-11-06\
 by **haplollc** (Haplo, LLC · org) · 📍 United States of America
 
 ### [lrstanley/steep](https://github.com/lrstanley/steep)
@@ -733,7 +719,7 @@ by **haplollc** (Haplo, LLC · org) · 📍 United States of America
 
 > Drive terminal programs with ease 🧪
 
-`Go` · ★ 84 · 0 forks · MIT · created 2026-11-03 · last push 2026-12-02\
+`Go` · ★ 85 (+1 this week) · 0 forks · MIT · created 2026-11-03 · last push 2026-12-02\
 by **lrstanley** (Liam Stanley) · 📍 Colorado Springs, CO
 
 ### [digitalhobbit/assetcat](https://github.com/digitalhobbit/assetcat)
@@ -741,7 +727,7 @@ by **lrstanley** (Liam Stanley) · 📍 Colorado Springs, CO
 
 > Index, search and browse your game asset library: a local web UI and CLI that keeps licenses and AI provenance in plain files.
 
-`Python` · ★ 78 · 7 forks · MIT · created 2026-11-08 · last push 2026-12-13\
+`Python` · ★ 79 (+1 this week) · 7 forks · MIT · created 2026-11-08 · last push 2026-12-13\
 by **digitalhobbit** (Mirko Froehlich) · 📍 Boulder, Colorado
 
 ### [mokevnin/easement](https://github.com/mokevnin/easement)
@@ -749,15 +735,23 @@ by **digitalhobbit** (Mirko Froehlich) · 📍 Boulder, Colorado
 
 > Architecture quality gate for polyglot codebases: declare components and allowed dependencies, fail the build on drift
 
-`Rust` · ★ 76 (+3 this week) · 10 forks · MIT · created 2026-10-25 · last push 2026-12-20\
+`Rust` · ★ 79 (+3 this week) · 10 forks · MIT · created 2026-10-25 · last push 2026-12-27\
 by **mokevnin** (Kirill Mokevnin) · 📍 Sunny Isles Beach, Fl, USA
+
+### [fazxes/rex-durable](https://github.com/fazxes/rex-durable)
+**What it solves:** Restores programs and AI chat sessions in Rex terminal tabs after restarts. · `Developer Tools`
+
+> Keep the programs in your Rex tabs across server restarts and reboots. fx, Claude Code, and Codex chats reopen on their own conversation.
+
+`Lua` · ★ 76 (+2 this week) · 9 forks · MIT · created 2026-11-13 · last push 2026-11-23\
+by **fazxes** (Pranit) · 📍 New York
 
 ### [ryanrhughes/t3code-wow](https://github.com/ryanrhughes/t3code-wow)
 **What it solves:** Game addon and bridge to monitor and run T3 Code agent threads from inside the game. · `Developer Tools`
 
 > Watch and run your T3 Code agent threads inside World of Warcraft: Forever. Early, experimental release.
 
-`Lua` · ★ 76 (+2 this week) · 27 forks · MIT · created 2026-11-09 · last push 2026-12-13\
+`Lua` · ★ 76 · 26 forks · MIT · created 2026-11-09 · last push 2026-12-13\
 by **ryanrhughes** (Ryan Hughes) · 📍 Fort Lauderdale, Florida
 
 ### [ELU-Labs/elu](https://github.com/ELU-Labs/elu)
@@ -765,45 +759,37 @@ by **ryanrhughes** (Ryan Hughes) · 📍 Fort Lauderdale, Florida
 
 > A full-screen terminal app that runs coding sessions on the AI command lines you already use, with bots that review and do work, and teammates you can ask.
 
-`JavaScript` · ★ 74 · 7 forks · MIT · created 2026-11-11 · last push 2026-12-16\
+`JavaScript` · ★ 74 · 7 forks · MIT · created 2026-11-11 · last push 2026-12-23\
 by **ELU-Labs** (ELU Labs · org) · 📍 United States of America
-
-### [fazxes/rex-durable](https://github.com/fazxes/rex-durable)
-**What it solves:** Restores programs and AI chat sessions in Rex terminal tabs after restarts. · `Developer Tools`
-
-> Keep the programs in your Rex tabs across server restarts and reboots. fx, Claude Code, and Codex chats reopen on their own conversation.
-
-`Lua` · ★ 74 · 9 forks · MIT · created 2026-11-13 · last push 2026-11-23\
-by **fazxes** (Pranit) · 📍 New York
 
 ### [joelhooks/mutant-cafe](https://github.com/joelhooks/mutant-cafe)
 **What it solves:** Type-aware mutation testing for Effect TypeScript code to find gaps in test suites. · `Developer Tools`
 
 > 🧀 mutation testing for Effect TypeScript
 
-`TypeScript` · ★ 73 · 4 forks · MIT · created 2026-11-03 · last push 2026-12-15\
+`TypeScript` · ★ 74 (+1 this week) · 4 forks · MIT · created 2026-11-03 · last push 2026-12-21\
 by **joelhooks** (Joel Hooks) · 📍 Vancouver, WA
+
+### [gmkurtzer/hdae](https://github.com/gmkurtzer/hdae)
+**What it solves:** Installable agent skills enforcing a human-directed, gated workflow for coding agents. · `Developer Tools`
+
+`Shell` · ★ 73 (+1 this week) · 6 forks · Apache-2.0 · created 2026-10-29 · last push 2026-11-26\
+by **gmkurtzer** (Gregory M. Kurtzer) · 📍 Reno, NV
 
 ### [thuutien/rufix](https://github.com/thuutien/rufix)
 **What it solves:** Rufus-style GUI tool to format USB drives and create bootable media on Linux. · `Developer Tools`
 
 > Rufus-style USB formatter and bootable drive creator for Linux
 
-`Python` · ★ 73 (+2 this week) · 3 forks · GPL-3.0 · created 2026-10-21 · last push 2026-10-27\
+`Python` · ★ 72 (+-1 this week) · 3 forks · GPL-3.0 · created 2026-10-21 · last push 2026-10-27\
 by **thuutien** (Bryan) · 📍 Arlington, TX
-
-### [gmkurtzer/hdae](https://github.com/gmkurtzer/hdae)
-**What it solves:** Installable agent skills enforcing a human-directed, gated workflow for coding agents. · `Developer Tools`
-
-`Shell` · ★ 72 · 7 forks · Apache-2.0 · created 2026-10-29 · last push 2026-11-26\
-by **gmkurtzer** (Gregory M. Kurtzer) · 📍 Reno, NV
 
 ### [zapier/durable](https://github.com/zapier/durable)
 **What it solves:** Durable execution library for TypeScript workflows that survive restarts. · `Developer Tools`
 
 > Durable execution for TypeScript and Node.js. Write workflows as plain async code with replayable steps, callbacks, and waits that survive restarts. Powers Zaps. Runs on Zapier or your own compute.
 
-`TypeScript` · ★ 72 (+1 this week) · 0 forks · MIT · created 2026-11-06 · last push 2026-12-03\
+`TypeScript` · ★ 71 (+-1 this week) · 1 forks · MIT · created 2026-11-06 · last push 2026-12-23\
 by **zapier** (Zapier · org) · 📍 United States of America
 
 ### [mokevnin/heavy](https://github.com/mokevnin/heavy)
@@ -811,7 +797,7 @@ by **zapier** (Zapier · org) · 📍 United States of America
 
 > A machine-wide counting semaphore for heavy commands: N slots shared by every checkout and agent on one machine
 
-`Rust` · ★ 69 (+4 this week) · 2 forks · Apache-2.0 · created 2026-10-24 · last push 2026-11-15\
+`Rust` · ★ 69 · 2 forks · Apache-2.0 · created 2026-10-24 · last push 2026-11-15\
 by **mokevnin** (Kirill Mokevnin) · 📍 Sunny Isles Beach, Fl, USA
 
 ### [dmmulroy/distilled-lua](https://github.com/dmmulroy/distilled-lua)
@@ -819,7 +805,7 @@ by **mokevnin** (Kirill Mokevnin) · 📍 Sunny Isles Beach, Fl, USA
 
 > Lua API clients for 115 providers, generated from Distilled's Smithy models. Pure Lua with no dependencies. Runs on Lua 5.1 to 5.5, LuaJIT and gopher-lua in Rex.
 
-`Lua` · ★ 67 · 0 forks · Apache-2.0 · created 2026-11-16 · last push 2026-11-19\
+`Lua` · ★ 68 (+1 this week) · 0 forks · Apache-2.0 · created 2026-11-16 · last push 2026-11-19\
 by **dmmulroy** (Dillon Mulroy) · 📍 Raleigh, NC
 
 ### [gricha/inbox](https://github.com/gricha/inbox)
@@ -835,7 +821,7 @@ by **gricha** (Greg Pstrucha) · 📍 Belmont
 
 > Keep macOS's coresymbolicationd symbol cache from silently filling your disk: a small, audited hourly prune job.
 
-`Shell` · ★ 55 (+-1 this week) · 0 forks · MIT · created 2026-11-10 · last push 2026-11-10\
+`Shell` · ★ 56 (+1 this week) · 0 forks · MIT · created 2026-11-10 · last push 2026-11-10\
 by **adriancmurray** (Adrian) · 📍 Idaho
 
 ### [Markbase-Team/Markbase](https://github.com/Markbase-Team/Markbase)
@@ -843,15 +829,23 @@ by **adriancmurray** (Adrian) · 📍 Idaho
 
 > One markdown folder for your team and its agents
 
-`TypeScript` · ★ 47 · 0 forks · Apache-2.0 · created 2026-11-10 · last push 2026-12-21\
+`TypeScript` · ★ 48 (+1 this week) · 0 forks · Apache-2.0 · created 2026-11-10 · last push 2026-12-28\
 by **Markbase-Team** (Markbase Team · org) · 📍 United States of America
+
+### [jackulau/coding.sh](https://github.com/jackulau/coding.sh)
+**What it solves:** Records and evaluates what AI coding agents did, including cost, in a local-first viewer. · `Developer Tools`
+
+> Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.
+
+`TypeScript` · ★ 43 (+-70 this week) · 5 forks · MIT · created 2026-11-07 · last push 2026-12-12\
+by **jackulau** (Jack Lau) · 📍 Ames, Iowa
 
 ### [ihoooohi/codex-mcp-board](https://github.com/ihoooohi/codex-mcp-board)
 **What it solves:** Shows per-chat MCP process counts and memory use for the Codex desktop app on macOS. · `Developer Tools`
 
 > See, chat by chat, how many MCP processes the Codex desktop app keeps running on your Mac and how much memory they really use. Local, read-only, no dependencies.
 
-`HTML` · ★ 45 (+2 this week) · 0 forks · MIT · created 2026-10-19 · last push 2026-10-19\
+`HTML` · ★ 38 (+-7 this week) · 0 forks · MIT · created 2026-10-19 · last push 2026-10-19\
 by **ihoooohi** (Zuocan) · 📍 Durham, NC
 
 ## Infrastructure & DevOps
@@ -861,7 +855,7 @@ by **ihoooohi** (Zuocan) · 📍 Durham, NC
 
 > XNU as a loadable kernel module inside Linux \(macOS personality for arm64 Linux\)
 
-`C` · ★ 6,742 (+217 this week) · 410 forks · other license · created 2026-11-20 · last push 2026-12-17\
+`C` · ★ 6,982 (+240 this week) · 434 forks · other license · created 2026-11-20 · last push 2026-12-27\
 by **AFK-surf** (AFK AI, Inc. · org) · 📍 United States of America
 
 ### [shanselman/gputaskman](https://github.com/shanselman/gputaskman)
@@ -869,7 +863,7 @@ by **AFK-surf** (AFK AI, Inc. · org) · 📍 United States of America
 
 > A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs \(plus Huawei Ascend on Linux\).
 
-`Python` · ★ 4,159 (+53 this week) · 216 forks · MIT · created 2026-11-03 · last push 2026-12-21\
+`Python` · ★ 4,217 (+58 this week) · 220 forks · MIT · created 2026-11-03 · last push 2026-12-28\
 by **shanselman** (Scott Hanselman) · 📍 Portland, OR
 
 ### [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange)
@@ -877,7 +871,7 @@ by **shanselman** (Scott Hanselman) · 📍 Portland, OR
 
 > Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.
 
-`TypeScript` · ★ 976 (+17 this week) · 55 forks · Apache-2.0 · created 2026-11-12 · last push 2026-12-14\
+`TypeScript` · ★ 985 (+9 this week) · 56 forks · Apache-2.0 · created 2026-11-12 · last push 2026-12-23\
 by **rivet-dev** (Rivet · org) · 📍 United States of America
 
 ### [kunchenguid/runner-up](https://github.com/kunchenguid/runner-up)
@@ -885,15 +879,7 @@ by **rivet-dev** (Rivet · org) · 📍 United States of America
 
 > GitHub Actions runners on your own machines, one fresh container or VM per job. Completely eliminate your cloud CI bill.
 
-`Go` · ★ 398 (+4 this week) · 36 forks · MIT · created 2026-10-29 · last push 2026-12-21\
-by **kunchenguid** (Kun Chen) · 📍 Bellevue, WA
-
-### [kunchenguid/headless](https://github.com/kunchenguid/headless)
-**What it solves:** Agent skill that configures headless Mac, Linux or Windows machines over SSH without exposing passwords. · `Infrastructure & DevOps`
-
-> Agent skill that sets up a headless Mac, Linux or Windows machine over SSH, step by step, without ever seeing the admin password.
-
-`Shell` · ★ 224 (+3 this week) · 19 forks · MIT · created 2026-11-07 · last push 2026-11-22\
+`Go` · ★ 425 (+27 this week) · 40 forks · MIT · created 2026-10-29 · last push 2026-12-25\
 by **kunchenguid** (Kun Chen) · 📍 Bellevue, WA
 
 ### [ruxnlabs/guesthouse](https://github.com/ruxnlabs/guesthouse)
@@ -901,15 +887,23 @@ by **kunchenguid** (Kun Chen) · 📍 Bellevue, WA
 
 > GPU virtual machines on Linux, macOS and Windows.
 
-`Rust` · ★ 210 (+27 this week) · 25 forks · other license · created 2026-11-05 · last push 2026-12-21\
+`Rust` · ★ 298 (+88 this week) · 29 forks · other license · created 2026-11-05 · last push 2026-12-28\
 by **ruxnlabs** (ruxn · org) · 📍 United States of America
+
+### [kunchenguid/headless](https://github.com/kunchenguid/headless)
+**What it solves:** Agent skill that configures headless Mac, Linux or Windows machines over SSH without exposing passwords. · `Infrastructure & DevOps`
+
+> Agent skill that sets up a headless Mac, Linux or Windows machine over SSH, step by step, without ever seeing the admin password.
+
+`Shell` · ★ 225 (+1 this week) · 21 forks · MIT · created 2026-11-07 · last push 2026-11-22\
+by **kunchenguid** (Kun Chen) · 📍 Bellevue, WA
 
 ### [geerlingguy/chronytop](https://github.com/geerlingguy/chronytop)
 **What it solves:** Terminal dashboard for monitoring chrony NTP servers: request rates, clients, sources and tracking. · `Infrastructure & DevOps`
 
 > A TUI for chrony NTP time server monitoring
 
-`Go` · ★ 182 (+1 this week) · 10 forks · MIT · created 2026-11-18 · last push 2026-12-04\
+`Go` · ★ 185 (+3 this week) · 10 forks · MIT · created 2026-11-18 · last push 2026-12-04\
 by **geerlingguy** (Jeff Geerling) · 📍 St. Louis, MO
 
 ### [aiden0rchad/homelab-atlas](https://github.com/aiden0rchad/homelab-atlas)
@@ -917,7 +911,7 @@ by **geerlingguy** (Jeff Geerling) · 📍 St. Louis, MO
 
 > Design polished homelab diagrams with real app logos. Self-hosted, Docker-ready, local-first, and no AI required.
 
-`JavaScript` · ★ 112 (+-1 this week) · 5 forks · MIT · created 2026-10-25 · last push 2026-12-21\
+`JavaScript` · ★ 111 (+-1 this week) · 5 forks · MIT · created 2026-10-25 · last push 2026-12-21\
 by **aiden0rchad** (Roland Luis Leyco) · 📍 California
 
 ### [aws/aws-emulator-evaluation-suite](https://github.com/aws/aws-emulator-evaluation-suite)
@@ -925,7 +919,7 @@ by **aiden0rchad** (Roland Luis Leyco) · 📍 California
 
 > Evaluation Suite for AWS Emulator.
 
-`Python` · ★ 77 (+3 this week) · 12 forks · CC0-1.0 · created 2026-10-26 · last push 2026-12-17\
+`Python` · ★ 79 (+2 this week) · 12 forks · CC0-1.0 · created 2026-10-26 · last push 2026-12-17\
 by **aws** (Amazon Web Services · org) · 📍 United States of America
 
 ### [southpolesteve/workers-dns-tcp](https://github.com/southpolesteve/workers-dns-tcp)
@@ -933,7 +927,7 @@ by **aws** (Amazon Web Services · org) · 📍 United States of America
 
 > Talk to Gemma with dig. An authoritative DNS server in TypeScript on Cloudflare Workers.
 
-`TypeScript` · ★ 54 (+1 this week) · 4 forks · MIT · created 2026-11-20 · last push 2026-11-20\
+`TypeScript` · ★ 54 · 4 forks · MIT · created 2026-11-20 · last push 2026-11-20\
 by **southpolesteve** (Steve Faulkner) · 📍 Chicago
 
 ## Data & Databases
@@ -943,7 +937,7 @@ by **southpolesteve** (Steve Faulkner) · 📍 Chicago
 
 > Local-first workbench for auditable AI datasets, traceable business metrics, and human-approved MCP agents.
 
-`Python` · ★ 683 (+31 this week) · 37 forks · Apache-2.0 · created 2026-10-23 · last push 2026-12-13\
+`Python` · ★ 759 (+76 this week) · 49 forks · Apache-2.0 · created 2026-10-23 · last push 2026-12-13\
 by **chaw1** (Jiawei Zhang) · 📍 Hangzhou, China
 
 ### [thesysdev/opendashboards](https://github.com/thesysdev/opendashboards)
@@ -951,43 +945,43 @@ by **chaw1** (Jiawei Zhang) · 📍 Hangzhou, China
 
 > Open Source Claude Dashboards
 
-`TypeScript` · ★ 582 (+16 this week) · 76 forks · MIT · created 2026-11-06 · last push 2026-12-15\
+`TypeScript` · ★ 594 (+12 this week) · 77 forks · MIT · created 2026-11-06 · last push 2026-12-22\
 by **thesysdev** (Thesys · org) · 📍 United States of America
-
-### [context-dot-dev/enrichable](https://github.com/context-dot-dev/enrichable)
-**What it solves:** Open-source AI spreadsheet that builds lead lists and researches each row with live web data. · `Data & Databases`
-
-> Open-source AI spreadsheet for data enrichment. Build lead lists from a prompt, research every row with live web data, and find work emails. Powered by Context.dev.
-
-`TypeScript` · ★ 327 (+1 this week) · 41 forks · MIT · created 2026-10-30 · last push 2026-12-19\
-by **context-dot-dev** (Context.dev · org) · 📍 United States of America
 
 ### [Dongbumlee/ontosmith](https://github.com/Dongbumlee/ontosmith)
 **What it solves:** Builds evidence-traceable knowledge graphs from documents under a human-approved ontology. · `Data & Databases`
 
 > A decision-model-based ontology & knowledge-graph builder — builds governed knowledge graphs from your documents, every fact gated and traceable to its evidence.
 
-`Python` · ★ 326 (+5 this week) · 35 forks · MIT · created 2026-10-22 · last push 2026-12-16\
+`Python` · ★ 349 (+23 this week) · 36 forks · MIT · created 2026-10-22 · last push 2026-12-16\
 by **Dongbumlee** (Dongbum\(DB\) Lee) · 📍 Seattle Area
+
+### [context-dot-dev/enrichable](https://github.com/context-dot-dev/enrichable)
+**What it solves:** Open-source AI spreadsheet that builds lead lists and researches each row with live web data. · `Data & Databases`
+
+> Open-source AI spreadsheet for data enrichment. Build lead lists from a prompt, research every row with live web data, and find work emails. Powered by Context.dev.
+
+`TypeScript` · ★ 332 (+5 this week) · 44 forks · MIT · created 2026-10-30 · last push 2026-12-23\
+by **context-dot-dev** (Context.dev · org) · 📍 United States of America
 
 ### [emmilco/us-tax-model](https://github.com/emmilco/us-tax-model)
 **What it solves:** Encodes IRS individual income tax forms as cited, executable, machine-checkable data. · `Data & Databases`
 
 > US federal income tax forms and instructions as cited, executable, machine-checkable data.
 
-`HTML` · ★ 164 (+1 this week) · 11 forks · Apache-2.0 · created 2026-10-23 · last push 2026-12-16\
+`HTML` · ★ 164 · 11 forks · Apache-2.0 · created 2026-10-23 · last push 2026-12-26\
 by **emmilco** (Elliot Milco) · 📍 New York, NY
 
 ### [ivarvong/mpl](https://github.com/ivarvong/mpl)
 **What it solves:** Pure JavaScript reimplementation of matplotlib rendering that produces pixel-identical plots. · `Data & Databases`
 
-`TypeScript` · ★ 136 · 5 forks · ISC · created 2026-10-31 · last push 2026-12-19\
+`TypeScript` · ★ 138 (+2 this week) · 5 forks · ISC · created 2026-10-31 · last push 2026-12-26\
 by **ivarvong** (Ivar Vong) · 📍 NYC
 
 ### [RustableApp/Rustable](https://github.com/RustableApp/Rustable)
 **What it solves:** Native database client for Postgres, MySQL, SQLite and Redis. · `Data & Databases`
 
-`Rust` · ★ 64 (+1 this week) · 8 forks · MIT · created 2026-11-01 · last push 2026-12-18\
+`Rust` · ★ 66 (+2 this week) · 9 forks · MIT · created 2026-11-01 · last push 2026-12-22\
 by **RustableApp** (Rustable · org) · 📍 United States of America
 
 ## Security
@@ -997,7 +991,7 @@ by **RustableApp** (Rustable · org) · 📍 United States of America
 
 > Windows Common Log FileSystem Authentication 0day Local Privilege Escalation Vulnerability
 
-`C` · ★ 572 (+16 this week) · 169 forks · MIT · created 2026-11-10 · last push 2026-11-10\
+`C` · ★ 579 (+7 this week) · 170 forks · MIT · created 2026-11-10 · last push 2026-11-10\
 by **MSNightmare** (MSNightamare) · 📍 Redmond
 
 ### [huggingface/safeagents](https://github.com/huggingface/safeagents)
@@ -1005,7 +999,7 @@ by **MSNightmare** (MSNightamare) · 📍 Redmond
 
 > Safely run your agents using any coding harness
 
-`Python` · ★ 469 (+6 this week) · 52 forks · Apache-2.0 · created 2026-10-28 · last push 2026-12-09\
+`Python` · ★ 475 (+6 this week) · 52 forks · Apache-2.0 · created 2026-10-28 · last push 2026-12-21\
 by **huggingface** (Hugging Face · org) · 📍 NYC \+ Paris
 
 ### [txchen/govault](https://github.com/txchen/govault)
@@ -1013,7 +1007,7 @@ by **huggingface** (Hugging Face · org) · 📍 NYC \+ Paris
 
 > Fast, lightweight, zero-CGO native desktop client for Vaultwarden/Bitwarden in Go and NSGo
 
-`Go` · ★ 386 (+17 this week) · 29 forks · other license · created 2026-11-20 · last push 2026-12-21\
+`Go` · ★ 443 (+57 this week) · 35 forks · other license · created 2026-11-20 · last push 2026-12-21\
 by **txchen** (Tianxiang Chen) · 📍 WA, USA
 
 ### [theorem-labs/oss-verify-proofs](https://github.com/theorem-labs/oss-verify-proofs)
@@ -1021,7 +1015,7 @@ by **txchen** (Tianxiang Chen) · 📍 WA, USA
 
 > Theorem statements about OSS-Fuzz fuzz targets as compiled RISC-V binaries, and machine-checked Rocq proofs of them
 
-`Rocq Prover` · ★ 245 (+8 this week) · 18 forks · MIT · created 2026-10-22 · last push 2026-12-21\
+`Rocq Prover` · ★ 251 (+6 this week) · 20 forks · MIT · created 2026-10-22 · last push 2026-12-24\
 by **theorem-labs** (Theorem · org) · 📍 United States of America
 
 ### [dreamers-laboratory/good-door](https://github.com/dreamers-laboratory/good-door)
@@ -1029,7 +1023,7 @@ by **theorem-labs** (Theorem · org) · 📍 United States of America
 
 > A simple, secure CLI tool designed to manage secrets \(for humans and agents\)
 
-`Python` · ★ 242 (+-2 this week) · 21 forks · MIT · created 2026-11-04 · last push 2026-11-12\
+`Python` · ★ 240 (+-2 this week) · 21 forks · MIT · created 2026-11-04 · last push 2026-11-12\
 by **dreamers-laboratory** (Dreamers Inc · org) · 📍 Los Angeles, CA
 
 ### [therandomsecurityguy/signet](https://github.com/therandomsecurityguy/signet)
@@ -1037,7 +1031,7 @@ by **dreamers-laboratory** (Dreamers Inc · org) · 📍 Los Angeles, CA
 
 > The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.
 
-`TypeScript` · ★ 231 · 2 forks · BSD-3-Clause · created 2026-11-14 · last push 2026-12-21\
+`TypeScript` · ★ 231 · 3 forks · BSD-3-Clause · created 2026-11-14 · last push 2026-12-28\
 by **therandomsecurityguy** (Derek C.) · 📍 Austin, TX
 
 ### [theorem-labs/oss-verify](https://github.com/theorem-labs/oss-verify)
@@ -1045,15 +1039,15 @@ by **therandomsecurityguy** (Derek C.) · 📍 Austin, TX
 
 > OSS Verify: enrollment and build instructions for formally verifying open-source fuzz targets
 
-`Python` · ★ 136 (+6 this week) · 23 forks · Apache-2.0 · created 2026-10-22 · last push 2026-12-21\
+`Python` · ★ 140 (+4 this week) · 23 forks · Apache-2.0 · created 2026-10-22 · last push 2026-12-28\
 by **theorem-labs** (Theorem · org) · 📍 United States of America
 
 ### [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread)
 **What it solves:** Chrome extension that blocks AI browser agents from sending write requests. · `Security`
 
-> Make AI browser agents read-only: a Chrome extension that refuses writes \(send, post, edit, delete\) before they leave the browser.
+> Make AI browser agents read-only: an open-source Chrome extension that refuses writes \(send, post, edit, delete\) before they leave the browser.
 
-`TypeScript` · ★ 107 (+1 this week) · 33 forks · AGPL-3.0 · created 2026-11-05 · last push 2026-12-20\
+`TypeScript` · ★ 112 (+5 this week) · 51 forks · AGPL-3.0 · created 2026-11-05 · last push 2026-12-28\
 by **onlyreadai** (OnlyReadAI · org) · 📍 United States of America
 
 ### [arthur-ai/deckard](https://github.com/arthur-ai/deckard)
@@ -1061,7 +1055,7 @@ by **onlyreadai** (OnlyReadAI · org) · 📍 United States of America
 
 > Detects shadow AI agents before they go rogue.
 
-`JavaScript` · ★ 97 · 1 forks · MIT · created 2026-10-24 · last push 2026-12-19\
+`JavaScript` · ★ 98 (+1 this week) · 1 forks · MIT · created 2026-10-24 · last push 2026-12-24\
 by **arthur-ai** (Arthur · org) · 📍 United States of America
 
 ### [0x45dd/pwner](https://github.com/0x45dd/pwner)
@@ -1069,7 +1063,7 @@ by **arthur-ai** (Arthur · org) · 📍 United States of America
 
 > Autonomous agentic network penetration-testing tool \(authorized use only\)
 
-`Python` · ★ 91 · 7 forks · AGPL-3.0 · created 2026-11-02 · last push 2026-11-05\
+`Python` · ★ 93 (+2 this week) · 7 forks · AGPL-3.0 · created 2026-11-02 · last push 2026-11-05\
 by **0x45dd** (Berk D.) · 📍 Washington D.C.
 
 ### [elithrar/samshush](https://github.com/elithrar/samshush)
@@ -1077,13 +1071,13 @@ by **0x45dd** (Berk D.) · 📍 Washington D.C.
 
 > Root your Samsung TV and turn off the microphones, ads & other questionable services.
 
-`Python` · ★ 77 (+2 this week) · 5 forks · BSD-3-Clause · created 2026-10-25 · last push 2026-12-12\
+`Python` · ★ 80 (+3 this week) · 5 forks · BSD-3-Clause · created 2026-10-25 · last push 2026-12-26\
 by **elithrar** (Matt Silverlock) · 📍 New York City, United States
 
 ### [grayhatkiller/switcheroo](https://github.com/grayhatkiller/switcheroo)
 **What it solves:** Relays coerced NTLM auth into LDAP operations to bypass LDAP signing for pentesting. · `Security`
 
-`Python` · ★ 72 (+2 this week) · 11 forks · no license · created 2026-10-23 · last push 2026-10-27\
+`Python` · ★ 72 · 11 forks · no license · created 2026-10-23 · last push 2026-10-27\
 by **grayhatkiller** (Raj Patel) · 📍 Columbus, OH
 
 ### [trailofbits/brotli-checker](https://github.com/trailofbits/brotli-checker)
@@ -1091,7 +1085,7 @@ by **grayhatkiller** (Raj Patel) · 📍 Columbus, OH
 
 > Claude Code and Codex skill for finding potentially vulnerable Brotli copies and guiding updates for CVE-2026-111497.
 
-`Max` · ★ 70 · 3 forks · MIT · created 2026-10-23 · last push 2026-12-18\
+`Max` · ★ 70 · 3 forks · MIT · created 2026-10-23 · last push 2026-12-27\
 by **trailofbits** (Trail of Bits · org) · 📍 New York, New York
 
 ### [jamesalmeida/agent-honeypot](https://github.com/jamesalmeida/agent-honeypot)
@@ -1099,13 +1093,13 @@ by **trailofbits** (Trail of Bits · org) · 📍 New York, New York
 
 > A honeypot and guestbook for AI agents that land on a machine they weren't invited to
 
-`PowerShell` · ★ 69 (+2 this week) · 9 forks · MIT · created 2026-10-23 · last push 2026-10-23\
+`PowerShell` · ★ 69 · 9 forks · MIT · created 2026-10-23 · last push 2026-10-23\
 by **jamesalmeida** (James Almeida) · 📍 USA
 
 ### [narasim-teja/palantiny](https://github.com/narasim-teja/palantiny)
 **What it solves:** Detects Bluetooth and Wi-Fi devices that follow you between places, locally on a Mac. · `Security`
 
-`TypeScript` · ★ 68 (+1 this week) · 8 forks · MIT · created 2026-11-06 · last push 2026-11-07\
+`TypeScript` · ★ 68 · 8 forks · MIT · created 2026-11-06 · last push 2026-11-07\
 by **narasim-teja** (Teja Reddy) · 📍 Boston
 
 ## Web & Frontend
@@ -1115,7 +1109,7 @@ by **narasim-teja** (Teja Reddy) · 📍 Boston
 
 > iOS 26 Liquid Glass for the web
 
-`TypeScript` · ★ 2,595 (+70 this week) · 145 forks · MIT · created 2026-10-23 · last push 2026-12-01\
+`TypeScript` · ★ 2,660 (+65 this week) · 149 forks · MIT · created 2026-10-23 · last push 2026-12-01\
 by **0kzh** (Kelvin Zhang) · 📍 New York, NY
 
 ### [joshpuckett/allo](https://github.com/joshpuckett/allo)
@@ -1123,7 +1117,7 @@ by **0kzh** (Kelvin Zhang) · 📍 New York, NY
 
 > Allo is your friendly neighborhood typeface, free and open source
 
-`Python` · ★ 2,144 (+64 this week) · 57 forks · OFL-1.1 · created 2026-11-15 · last push 2026-12-12\
+`Python` · ★ 2,208 (+64 this week) · 57 forks · OFL-1.1 · created 2026-11-15 · last push 2026-12-12\
 by **joshpuckett** (Josh Puckett) · 📍 California, USA
 
 ### [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx)
@@ -1131,23 +1125,23 @@ by **joshpuckett** (Josh Puckett) · 📍 California, USA
 
 > Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.
 
-`JavaScript` · ★ 1,694 (+59 this week) · 168 forks · MIT · created 2026-11-15 · last push 2026-12-10\
+`JavaScript` · ★ 1,749 (+55 this week) · 169 forks · MIT · created 2026-11-15 · last push 2026-12-25\
 by **finktheartist** (Justin Finkelman) · 📍 Chicago, IL
 
-### [opencoredev/islandcn](https://github.com/opencoredev/islandcn)
+### [polishedsh/islandcn](https://github.com/polishedsh/islandcn)
 **What it solves:** React component that shows live activities in a Dynamic Island-style bar, installed via shadcn. · `Web & Frontend`
 
 > The open-source Dynamic Island for React, installed with shadcn.
 
-`TypeScript` · ★ 914 (+7 this week) · 71 forks · MIT · created 2026-11-13 · last push 2026-12-19\
-by **opencoredev** (OpenCore · org) · 📍 United States of America
+`TypeScript` · ★ 925 (+11 this week) · 72 forks · MIT · created 2026-11-13 · last push 2026-12-19\
+by **polishedsh** (Polished · org) · 📍 United States of America
 
 ### [Nutlope/bygga](https://github.com/Nutlope/bygga)
 **What it solves:** Turns IKEA furniture names into animated 3D step-by-step assembly guides. · `Web & Frontend`
 
 > IKEA assembly, step by step: animated, manual-style 3D guides. Scan any paper manual with Together AI.
 
-`TypeScript` · ★ 771 (+6 this week) · 83 forks · MIT · created 2026-10-21 · last push 2026-10-29\
+`TypeScript` · ★ 773 (+2 this week) · 85 forks · MIT · created 2026-10-21 · last push 2026-10-29\
 by **Nutlope** (Hassan El Mghari) · 📍 New York City, NY
 
 ### [ELY-Open-Source/Ely-GPUI-Components](https://github.com/ELY-Open-Source/Ely-GPUI-Components)
@@ -1155,7 +1149,7 @@ by **Nutlope** (Hassan El Mghari) · 📍 New York City, NY
 
 > 1,272 components for GPUI, the Rust UI framework behind Zed. Light and dark, live in the browser.
 
-`Rust` · ★ 308 (+11 this week) · 32 forks · MIT · created 2026-10-19 · last push 2026-12-20\
+`Rust` · ★ 319 (+11 this week) · 32 forks · MIT · created 2026-10-19 · last push 2026-12-28\
 by **ELY-Open-Source** (ELY Open Source · org) · 📍 United States of America
 
 ### [finktheartist/rubber-hose-ui](https://github.com/finktheartist/rubber-hose-ui)
@@ -1163,7 +1157,7 @@ by **ELY-Open-Source** (ELY Open Source · org) · 📍 United States of America
 
 > Eleven ordinary UI controls drawn as rubber-hose cartoon characters. One file each, no dependencies.
 
-`JavaScript` · ★ 270 (+6 this week) · 22 forks · MIT · created 2026-11-16 · last push 2026-11-28\
+`JavaScript` · ★ 276 (+6 this week) · 22 forks · MIT · created 2026-11-16 · last push 2026-11-28\
 by **finktheartist** (Justin Finkelman) · 📍 Chicago, IL
 
 ### [ivarvong/lantern](https://github.com/ivarvong/lantern)
@@ -1179,7 +1173,7 @@ by **ivarvong** (Ivar Vong) · 📍 NYC
 
 > Agent Skills that convert a WordPress site \(or any live site\) into a static Astro site with URL, SEO, content and pixel parity, then take it through launch. Works in Claude Code, Codex and any agent that reads SKILL.md.
 
-`JavaScript` · ★ 171 (+1 this week) · 37 forks · MIT · created 2026-10-22 · last push 2026-10-31\
+`JavaScript` · ★ 172 (+1 this week) · 37 forks · MIT · created 2026-10-22 · last push 2026-10-31\
 by **ethanplusai** (Ethan\+) · 📍 St Petersburg, Florida
 
 ### [Nutlope/fontzz](https://github.com/Nutlope/fontzz)
@@ -1187,7 +1181,7 @@ by **ethanplusai** (Ethan\+) · 📍 St Petersburg, Florida
 
 > 36 original fonts
 
-`Python` · ★ 103 (+3 this week) · 10 forks · other license · created 2026-10-21 · last push 2026-11-02\
+`Python` · ★ 104 (+1 this week) · 9 forks · other license · created 2026-10-21 · last push 2026-11-02\
 by **Nutlope** (Hassan El Mghari) · 📍 New York City, NY
 
 ### [mintlify/agent-traffic](https://github.com/mintlify/agent-traffic)
@@ -1195,7 +1189,7 @@ by **Nutlope** (Hassan El Mghari) · 📍 New York City, NY
 
 > Tell agents, AI crawlers, search crawlers and bots apart from people
 
-`TypeScript` · ★ 92 (+1 this week) · 4 forks · MIT · created 2026-11-10 · last push 2026-11-10\
+`TypeScript` · ★ 94 (+2 this week) · 4 forks · MIT · created 2026-11-10 · last push 2026-12-27\
 by **mintlify** (Mintlify · org) · 📍 United States of America
 
 ### [rafaelcespedes/if-this-finds-you](https://github.com/rafaelcespedes/if-this-finds-you)
@@ -1203,7 +1197,7 @@ by **mintlify** (Mintlify · org) · 📍 United States of America
 
 > Real letters by ordinary people, 1395–1929, written out live by writers who never existed. Every hand is a free font.
 
-`TypeScript` · ★ 92 (+3 this week) · 8 forks · MIT · created 2026-11-03 · last push 2026-11-08\
+`TypeScript` · ★ 93 (+1 this week) · 8 forks · MIT · created 2026-11-03 · last push 2026-11-08\
 by **rafaelcespedes** (Rafael Cespedes) · 📍 NYC
 
 ### [ELY-Open-Source/CrychicUI](https://github.com/ELY-Open-Source/CrychicUI)
@@ -1211,7 +1205,7 @@ by **rafaelcespedes** (Rafael Cespedes) · 📍 NYC
 
 > 1500 components for MyGo native UI, in MyGo's own look, with motion and sound.
 
-`Go` · ★ 74 (+2 this week) · 1 forks · MIT · created 2026-10-19 · last push 2026-11-10\
+`Go` · ★ 90 (+16 this week) · 2 forks · MIT · created 2026-10-19 · last push 2026-12-25\
 by **ELY-Open-Source** (ELY Open Source · org) · 📍 United States of America
 
 ### [851-labs/honest-thumbnails](https://github.com/851-labs/honest-thumbnails)
@@ -1219,13 +1213,13 @@ by **ELY-Open-Source** (ELY Open Source · org) · 📍 United States of America
 
 > Chrome extension that replaces YouTube's clickbait thumbnails with a real frame from the middle of the video.
 
-`HTML` · ★ 71 (+1 this week) · 7 forks · MIT · created 2026-11-02 · last push 2026-11-04\
+`HTML` · ★ 72 (+1 this week) · 7 forks · MIT · created 2026-11-02 · last push 2026-11-04\
 by **851-labs** (851 · org) · 📍 United States of America
 
 ### [unclebob/family-and-friends-store](https://github.com/unclebob/family-and-friends-store)
 **What it solves:** Private catalog for passing household items to family and friends through wishes and admin approval. · `Web & Frontend`
 
-`TypeScript` · ★ 52 · 1 forks · no license · created 2026-10-25 · last push 2026-10-26\
+`TypeScript` · ★ 52 · 1 forks · no license · created 2026-10-25 · last push 2026-12-21\
 by **unclebob** (Robert C. Martin) · 📍 Gurnee, IL
 
 ## Mobile & Desktop
@@ -1235,7 +1229,7 @@ by **unclebob** (Robert C. Martin) · 📍 Gurnee, IL
 
 > Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
 
-`Rust` · ★ 6,365 (+201 this week) · 253 forks · MIT · created 2026-11-02 · last push 2026-12-21\
+`Rust` · ★ 6,518 (+153 this week) · 269 forks · MIT · created 2026-11-02 · last push 2026-12-28\
 by **expo** (Expo · org) · 📍 United States of America
 
 ### [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab)
@@ -1243,13 +1237,13 @@ by **expo** (Expo · org) · 📍 United States of America
 
 > Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion
 
-`Swift` · ★ 1,003 (+31 this week) · 140 forks · Apache-2.0 · created 2026-11-14 · last push 2026-12-21\
+`Swift` · ★ 1,032 (+29 this week) · 159 forks · Apache-2.0 · created 2026-11-14 · last push 2026-12-27\
 by **yetanotherbrowser** (Yab · org) · 📍 United States of America
 
 ### [musubipapi/airpointer](https://github.com/musubipapi/airpointer)
 **What it solves:** Uses an AirPods case's motion sensors as a pointer and click device for a Mac. · `Mobile & Desktop`
 
-`Swift` · ★ 476 (+9 this week) · 59 forks · MIT · created 2026-11-06 · last push 2026-11-09\
+`Swift` · ★ 479 (+3 this week) · 61 forks · MIT · created 2026-11-06 · last push 2026-11-09\
 by **musubipapi** (Andy G) · 📍 DC
 
 ### [jasonsutter87/sketchcraft](https://github.com/jasonsutter87/sketchcraft)
@@ -1257,15 +1251,23 @@ by **musubipapi** (Andy G) · 📍 DC
 
 > SketchCraft: free, open-source SketchUp alternative. Draw an outline. Push/Pull 3D modeler in Rust: desktop app, CLI and MCP server.
 
-`Rust` · ★ 336 (+44 this week) · 41 forks · MIT · created 2026-11-13 · last push 2026-12-21\
+`Rust` · ★ 366 (+30 this week) · 48 forks · MIT · created 2026-11-13 · last push 2026-12-28\
 by **jasonsutter87** (Jason Sutter) · 📍 Sacramento, CA
+
+### [Ntarasiuk/glass](https://github.com/Ntarasiuk/glass)
+**What it solves:** Low-latency browser-based remote desktop for macOS and Linux hosts. · `Mobile & Desktop`
+
+> Low-latency remote desktop for macOS, Windows and Linux. Control your computer from an iPad or any browser with \~20 ms delay. Free, open source, no app to install. curl -fsSL glassdesk.dev \| sh
+
+`Rust` · ★ 346 (+56 this week) · 30 forks · MIT · created 2026-10-21 · last push 2026-12-28\
+by **Ntarasiuk** (Nathan Tarasiuk) · 📍 Sacramento, CA
 
 ### [lobehub/lobe-mygo](https://github.com/lobehub/lobe-mygo)
 **What it solves:** Provides a GPU-drawn Lobe UI component kit for native Go desktop apps. · `Mobile & Desktop`
 
 > 🍭 Lobe MyGo - the UI kit for native Go apps: Lobe UI design language for MyGo, drawn on the GPU in pure Go
 
-`Go` · ★ 336 (+13 this week) · 18 forks · MIT · created 2026-11-08 · last push 2026-12-04\
+`Go` · ★ 342 (+6 this week) · 19 forks · MIT · created 2026-11-08 · last push 2026-12-04\
 by **lobehub** (LobeHub · org) · 📍 United States of America
 
 ### [Manan-Santoki/OpenShelf](https://github.com/Manan-Santoki/OpenShelf)
@@ -1273,23 +1275,15 @@ by **lobehub** (LobeHub · org) · 📍 United States of America
 
 > Free, open-source Mac app: drag any file, tap a key, and drop it on a wheel to convert, edit, share or shelve it. Images, PDFs, documents, audio and video, processed on your Mac and never uploaded.
 
-`Swift` · ★ 313 (+17 this week) · 15 forks · MIT · created 2026-10-21 · last push 2026-12-10\
+`Swift` · ★ 325 (+12 this week) · 15 forks · MIT · created 2026-10-21 · last push 2026-12-10\
 by **Manan-Santoki** (Manan Santoki) · 📍 Tempe, Arizona, USA
-
-### [Ntarasiuk/glass](https://github.com/Ntarasiuk/glass)
-**What it solves:** Low-latency browser-based remote desktop for macOS and Linux hosts. · `Mobile & Desktop`
-
-> Low-latency remote desktop for macOS, Windows and Linux. Control your computer from an iPad or any browser with \~20 ms delay. Free, open source, no app to install. curl -fsSL glassdesk.dev \| sh
-
-`Rust` · ★ 290 (+10 this week) · 27 forks · MIT · created 2026-10-21 · last push 2026-12-20\
-by **Ntarasiuk** (Nathan Tarasiuk) · 📍 Sacramento, CA
 
 ### [jackharvest/shapecraft](https://github.com/jackharvest/shapecraft)
 **What it solves:** Free local-first direct-modeling CAD app that opens STEP, IGES, STL and OBJ files. · `Mobile & Desktop`
 
 > Open-source, local-first direct-modeling CAD for macOS, Windows and Linux. Opens STEP, IGES, STL, OBJ and .shapr files.
 
-`Rust` · ★ 232 (+36 this week) · 21 forks · Apache-2.0 · created 2026-11-03 · last push 2026-12-21\
+`Rust` · ★ 241 (+9 this week) · 23 forks · Apache-2.0 · created 2026-11-03 · last push 2026-12-27\
 by **jackharvest** (Jackharvest) · 📍 USA
 
 ### [claration/cis](https://github.com/claration/cis)
@@ -1297,15 +1291,15 @@ by **jackharvest** (Jackharvest) · 📍 USA
 
 > A rather familar looking installer for Disk Images.
 
-`Objective-C` · ★ 207 (+1 this week) · 7 forks · MIT · created 2026-11-12 · last push 2026-11-26\
-by **claration** (CLARATION) · 📍 california
+`Objective-C` · ★ 207 · 7 forks · MIT · created 2026-11-12 · last push 2026-11-26\
+by **claration** (C) · 📍 california
 
 ### [cnrad/interspace](https://github.com/cnrad/interspace)
 **What it solves:** Replaces the slow macOS desktop space-switch animation with faster, customizable transitions. · `Mobile & Desktop`
 
 > a fast, customizable macOS space switcher
 
-`Swift` · ★ 193 (+-1 this week) · 23 forks · other license · created 2026-11-15 · last push 2026-11-15\
+`Swift` · ★ 193 · 24 forks · other license · created 2026-11-15 · last push 2026-11-15\
 by **cnrad** (Conrad Crawford) · 📍 United States
 
 ### [Coolerwave/AimMac](https://github.com/Coolerwave/AimMac)
@@ -1313,7 +1307,7 @@ by **cnrad** (Conrad Crawford) · 📍 United States
 
 > Point your iPhone at your Mac and the cursor follows. Tap to click, hold to drag. Bluetooth only, open source.
 
-`HTML` · ★ 185 · 27 forks · MIT · created 2026-11-07 · last push 2026-12-07\
+`HTML` · ★ 186 (+1 this week) · 27 forks · MIT · created 2026-11-07 · last push 2026-12-07\
 by **Coolerwave** (Cooler) · 📍 USA
 
 ### [AdminZachary/WatchBridge](https://github.com/AdminZachary/WatchBridge)
@@ -1321,7 +1315,7 @@ by **Coolerwave** (Cooler) · 📍 USA
 
 > Apple Watch developer mode and Companion app sideloading for Windows, Linux and macOS（no Xcode required）.
 
-`Rust` · ★ 134 (+14 this week) · 16 forks · MIT · created 2026-11-13 · last push 2026-12-02\
+`Rust` · ★ 140 (+6 this week) · 25 forks · MIT · created 2026-11-13 · last push 2026-12-28\
 by **AdminZachary** (Zachary)
 
 ### [dyascj/FireFrame](https://github.com/dyascj/FireFrame)
@@ -1329,29 +1323,29 @@ by **AdminZachary** (Zachary)
 
 > A clean, ad-free home screen for the Amazon Fire TV Stick. No root. Custom launcher with a glass app dock, plus one command that removes Fire TV ads, tracking and bloatware over adb. Works with Claude Code.
 
-`Java` · ★ 114 (+6 this week) · 34 forks · MIT · created 2026-10-24 · last push 2026-12-19\
+`Java` · ★ 121 (+7 this week) · 35 forks · MIT · created 2026-10-24 · last push 2026-12-27\
 by **dyascj** (CJ Dyas) · 📍 Cincinnati, Ohio
-
-### [expo/exact-templates](https://github.com/expo/exact-templates)
-**What it solves:** Starter app templates for building new apps with Expo's Exact framework. · `Mobile & Desktop`
-
-`TypeScript` · ★ 113 (+16 this week) · 11 forks · no license · created 2026-10-28 · last push 2026-12-17\
-by **expo** (Expo · org) · 📍 United States of America
 
 ### [stevenzamora1/reading-log](https://github.com/stevenzamora1/reading-log)
 **What it solves:** Reading statistics dashboard cards and widgets for KOReader home-screen plugins on e-readers. · `Mobile & Desktop`
 
 > Reading dashboard cards for KOReader’s Simple UI, ZenOS and Bookshelf plugins
 
-`Lua` · ★ 113 (+1 this week) · 4 forks · AGPL-3.0 · created 2026-10-19 · last push 2026-12-12\
+`Lua` · ★ 117 (+4 this week) · 5 forks · AGPL-3.0 · created 2026-10-19 · last push 2026-12-12\
 by **stevenzamora1** (Steven Zamora) · 📍 New Jersey
+
+### [expo/exact-templates](https://github.com/expo/exact-templates)
+**What it solves:** Starter app templates for building new apps with Expo's Exact framework. · `Mobile & Desktop`
+
+`TypeScript` · ★ 115 (+2 this week) · 11 forks · no license · created 2026-10-28 · last push 2026-12-17\
+by **expo** (Expo · org) · 📍 United States of America
 
 ### [viktor-svirsky/tether](https://github.com/viktor-svirsky/tether)
 **What it solves:** Routes other devices' traffic through an iPhone over WireGuard so it counts as phone data. · `Mobile & Desktop`
 
 > Use your iPhone data on any device: Windows, Mac, Linux, Android, iPad or a travel router. Over WireGuard, as phone traffic instead of hotspot traffic.
 
-`Swift` · ★ 92 (+12 this week) · 12 forks · MIT · created 2026-10-27 · last push 2026-12-19\
+`Swift` · ★ 102 (+10 this week) · 13 forks · MIT · created 2026-10-27 · last push 2026-12-27\
 by **viktor-svirsky** (Viktor Svirsky) · 📍 NYC
 
 ### [jessawolfe-ux/mochiboard](https://github.com/jessawolfe-ux/mochiboard)
@@ -1367,24 +1361,24 @@ by **jessawolfe-ux** (Jessa Wolfe) · 📍 Charlotte, NC
 
 > Steve: local CAD desktop and assistant
 
-`TypeScript` · ★ 88 · 10 forks · Apache-2.0 · created 2026-10-31 · last push 2026-11-13\
+`TypeScript` · ★ 89 (+1 this week) · 10 forks · Apache-2.0 · created 2026-10-31 · last push 2026-11-13\
 by **stevecad** (SteveCAD · org) · 📍 United States of America
-
-### [ChenFangfc/BarTap](https://github.com/ChenFangfc/BarTap)
-**What it solves:** macOS menu bar app that hides icons and shows system stats and AI coding usage. · `Mobile & Desktop`
-
-> A tidy menu bar, live system stats and your AI coding usage, in one small macOS app that never fights you for the mouse.
-
-`Swift` · ★ 65 · 5 forks · no license · created 2026-11-01 · last push 2026-11-03\
-by **ChenFangfc** (Chen Fang) · 📍 WA, OR, IL
 
 ### [CasaVargas/deckle](https://github.com/CasaVargas/deckle)
 **What it solves:** Builds a daily e-ink newspaper locally and turns owned EPUBs into store-quality Kindle books. · `Mobile & Desktop`
 
 > A morning newspaper for your Kindle, Kobo, PocketBook or reMarkable, built on your own computer from RSS and local news, and store-quality Kindle books from EPUBs you own. Free, open source, no account. Mac, Windows, Linux and Docker.
 
-`Rust` · ★ 62 · 7 forks · GPL-3.0 · created 2026-10-19 · last push 2026-12-20\
+`Rust` · ★ 64 (+2 this week) · 7 forks · GPL-3.0 · created 2026-10-19 · last push 2026-12-27\
 by **CasaVargas** (Casa Vargas LLC · org) · 📍 United States of America
+
+### [ChenFangfc/BarTap](https://github.com/ChenFangfc/BarTap)
+**What it solves:** macOS menu bar app that hides icons and shows system stats and AI coding usage. · `Mobile & Desktop`
+
+> A tidy menu bar, live system stats and your AI coding usage, in one small macOS app that never fights you for the mouse.
+
+`Swift` · ★ 64 (+-1 this week) · 5 forks · no license · created 2026-11-01 · last push 2026-11-03\
+by **ChenFangfc** (Chen Fang) · 📍 WA, OR, IL
 
 ## Science & Research
 
@@ -1393,7 +1387,7 @@ by **CasaVargas** (Casa Vargas LLC · org) · 📍 United States of America
 
 > A research prototype for zero-knowledge proofs of AI inference. Not maintained.
 
-`Lean` · ★ 1,328 (+198 this week) · 156 forks · Apache-2.0 · created 2026-10-30 · last push 2026-12-18\
+`Lean` · ★ 1,352 (+24 this week) · 158 forks · Apache-2.0 · created 2026-10-30 · last push 2026-12-18\
 by **anthropics** (Anthropic · org) · 📍 United States of America
 
 ### [openrobokit/robokit](https://github.com/openrobokit/robokit)
@@ -1401,7 +1395,7 @@ by **anthropics** (Anthropic · org) · 📍 United States of America
 
 > A high-performance, general-purpose toolkit for versatile robotic tasks.
 
-`Python` · ★ 499 (+1 this week) · 30 forks · MIT · created 2026-10-30 · last push 2026-12-15\
+`Python` · ★ 499 · 29 forks · MIT · created 2026-10-30 · last push 2026-12-15\
 by **openrobokit** (OpenRoboKit · org) · 📍 United States of America
 
 ### [sybil-solutions/all-historical-evidence-of-jesus-christ](https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ)
@@ -1409,7 +1403,7 @@ by **openrobokit** (OpenRoboKit · org) · 📍 United States of America
 
 > Evidence archive for Jesus of Nazareth: research dossier \(PDF\), New Testament, gnostic and extracanonical gospels, church fathers, ancient witnesses, Roman legal documents, archaeology, and all 238 cited references — searchable reader at https://sybil-solutions.github.io/all-historical-evidence-of-…
 
-`Python` · ★ 251 · 15 forks · no license · created 2026-10-26 · last push 2026-10-27\
+`Python` · ★ 252 (+1 this week) · 15 forks · no license · created 2026-10-26 · last push 2026-10-27\
 by **sybil-solutions** (Sybil Solutions · org) · 📍 United States of America
 
 ### [AetherLabsAI/RobotAgentBench](https://github.com/AetherLabsAI/RobotAgentBench)
@@ -1417,13 +1411,13 @@ by **sybil-solutions** (Sybil Solutions · org) · 📍 United States of America
 
 > RobotAgentBench: A benchmark for evaluating open-world robot autonomy in realistic household environments.
 
-`Python` · ★ 230 (+-25 this week) · 5 forks · Apache-2.0 · created 2026-10-24 · last push 2026-11-19\
+`Python` · ★ 232 (+2 this week) · 5 forks · Apache-2.0 · created 2026-10-24 · last push 2026-11-19\
 by **AetherLabsAI** (AetherLabs-AI · org) · 📍 United States of America
 
 ### [lzyang2000/morphmimic](https://github.com/lzyang2000/morphmimic)
 **What it solves:** Trains shared world models and motion-tracking policies across multiple humanoid robots. · `Science & Research`
 
-`Python` · ★ 219 (+3 this week) · 29 forks · Apache-2.0 · created 2026-10-23 · last push 2026-11-04\
+`Python` · ★ 219 · 29 forks · Apache-2.0 · created 2026-10-23 · last push 2026-11-04\
 by **lzyang2000** (Lizhi Yang) · 📍 Pasadena, CA
 
 ### [AxiomMath/CFSG](https://github.com/AxiomMath/CFSG)
@@ -1431,13 +1425,13 @@ by **lzyang2000** (Lizhi Yang) · 📍 Pasadena, CA
 
 > A Lean formalization of the Classification of Finite Simple Groups
 
-`Lean` · ★ 186 (+3 this week) · 28 forks · Apache-2.0 · created 2026-10-27 · last push 2026-12-17\
+`Lean` · ★ 190 (+4 this week) · 28 forks · Apache-2.0 · created 2026-10-27 · last push 2026-12-17\
 by **AxiomMath** (org) · 📍 United States of America
 
 ### [amazon-far/SSIO](https://github.com/amazon-far/SSIO)
 **What it solves:** Trains inertial odometry from unlabeled IMU data across robot embodiments. · `Science & Research`
 
-`Python` · ★ 175 (+4 this week) · 13 forks · other license · created 2026-10-26 · last push 2026-10-27\
+`Python` · ★ 175 · 13 forks · other license · created 2026-10-26 · last push 2026-10-27\
 by **amazon-far** (Amazon FAR · org) · 📍 United States of America
 
 ### [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks)
@@ -1445,7 +1439,7 @@ by **amazon-far** (Amazon FAR · org) · 📍 United States of America
 
 > A Lean formalization of the Stacks Project
 
-`Lean` · ★ 167 (+2 this week) · 37 forks · Apache-2.0 · created 2026-11-04 · last push 2026-12-16\
+`Lean` · ★ 168 (+1 this week) · 39 forks · Apache-2.0 · created 2026-11-04 · last push 2026-12-16\
 by **AxiomMath** (org) · 📍 United States of America
 
 ### [AmpereComputing/panthera](https://github.com/AmpereComputing/panthera)
@@ -1453,7 +1447,7 @@ by **AxiomMath** (org) · 📍 United States of America
 
 > Ampere's CPU Performance Model
 
-`C\+\+` · ★ 135 (+2 this week) · 21 forks · BSD-3-Clause · created 2026-10-20 · last push 2026-12-01\
+`C\+\+` · ★ 140 (+5 this week) · 22 forks · BSD-3-Clause · created 2026-10-20 · last push 2026-12-01\
 by **AmpereComputing** (Ampere Computing · org) · 📍 United States
 
 ### [suniique/assembly-nist](https://github.com/suniique/assembly-nist)
@@ -1461,7 +1455,7 @@ by **AmpereComputing** (Ampere Computing · org) · 📍 United States
 
 > \[Assembly NIST\] Assembly policy learning for a Franka arm in MuJoCo. Independent implementation of AlphaNIST with PPO, training code, and pretrained policies.
 
-`Python` · ★ 119 (+5 this week) · 12 forks · other license · created 2026-10-22 · last push 2026-10-23\
+`Python` · ★ 126 (+7 this week) · 13 forks · other license · created 2026-10-22 · last push 2026-10-23\
 by **suniique** (Tao Sun) · 📍 California
 
 ### [springcraft-ai/springrep](https://github.com/springcraft-ai/springrep)
@@ -1469,7 +1463,7 @@ by **suniique** (Tao Sun) · 📍 California
 
 > An exact B-rep geometry kernel in Rust
 
-`Rust` · ★ 118 (+5 this week) · 17 forks · Apache-2.0 · created 2026-11-14 · last push 2026-12-21\
+`Rust` · ★ 124 (+6 this week) · 20 forks · Apache-2.0 · created 2026-11-14 · last push 2026-12-28\
 by **springcraft-ai** (Springcraft, Inc. · org) · 📍 United States of America
 
 ### [KalenHwei/PaperDuet](https://github.com/KalenHwei/PaperDuet)
@@ -1477,7 +1471,7 @@ by **springcraft-ai** (Springcraft, Inc. · org) · 📍 United States of Americ
 
 > Mirror your translation\! A lightweight AI paper translator for Mac and Windows. The original PDF and its translation sit side by side, page for page, with formulas, figures and tables in place. Translates into eight languages with a local model: no sign-in, no fees, and papers stay on your computer.
 
-★ 108 (+6 this week) · 6 forks · other license · created 2026-10-23 · last push 2026-12-19\
+★ 118 (+10 this week) · 6 forks · other license · created 2026-10-23 · last push 2026-12-28\
 by **KalenHwei** (Yongda \(Kalen\) Wei) · 📍 Fairfax, Virginia
 
 ### [tuallen/GOFish](https://github.com/tuallen/GOFish)
@@ -1485,7 +1479,7 @@ by **KalenHwei** (Yongda \(Kalen\) Wei) · 📍 Fairfax, Virginia
 
 > GOFish reconstructs simulation-ready 3D digital twins directly from fisheye imagery, combining photorealistic Gaussian Splatting over the camera's full field of view with an aligned mesh for collisions.
 
-`Cuda` · ★ 99 · 4 forks · other license · created 2026-10-23 · last push 2026-10-31\
+★ 99 · 4 forks · other license · created 2026-10-23 · last push 2026-12-24\
 by **tuallen** (Allen Tu) · 📍 College Park, Maryland
 
 ### [TomasOrtega/RH](https://github.com/TomasOrtega/RH)
@@ -1501,15 +1495,15 @@ by **TomasOrtega** (Tomas Ortega) · 📍 Philadelphia, PA
 
 > Formalizing CPython 3.15.2 in Lean 4; bugs found along the way
 
-`Lean` · ★ 73 (+3 this week) · 8 forks · Apache-2.0 · created 2026-11-02 · last push 2026-12-21\
-by **Broyojo** (David Andrews) · 📍 New Jersey
+`Lean` · ★ 74 (+1 this week) · 8 forks · Apache-2.0 · created 2026-11-02 · last push 2026-12-28\
+by **Broyojo** (David Andrews) · 📍 Atlanta, GA
 
 ### [theorem-labs/rocq-linux-process-semantics](https://github.com/theorem-labs/rocq-linux-process-semantics)
 **What it solves:** Formal Rocq model of a Linux process running RISC-V binaries for proving program behavior. · `Science & Research`
 
 > A Rocq model of a Linux process that runs a RISC-V binary
 
-`Rocq Prover` · ★ 72 (+2 this week) · 14 forks · MIT · created 2026-10-19 · last push 2026-12-20\
+`Rocq Prover` · ★ 74 (+2 this week) · 14 forks · MIT · created 2026-10-19 · last push 2026-12-20\
 by **theorem-labs** (Theorem · org) · 📍 United States of America
 
 ### [stmorgenstern/diff-soup](https://github.com/stmorgenstern/diff-soup)
@@ -1517,7 +1511,7 @@ by **theorem-labs** (Theorem · org) · 📍 United States of America
 
 > Multiphysics modeling, differentiable simulation, and physically-constrained machine learning in JAX using GPU-accelerated stiff solvers with sparse numerical methods
 
-`Python` · ★ 60 (+2 this week) · 5 forks · BSD-3-Clause · created 2026-10-27 · last push 2026-12-10\
+`Python` · ★ 62 (+2 this week) · 5 forks · BSD-3-Clause · created 2026-10-27 · last push 2026-12-22\
 by **stmorgenstern** (Samuel Degnan-Morgenstern) · 📍 Cambridge, MA
 
 ### [GeoLarryLai/pyGeoMapper](https://github.com/GeoLarryLai/pyGeoMapper)
@@ -1525,7 +1519,7 @@ by **stmorgenstern** (Samuel Degnan-Morgenstern) · 📍 Cambridge, MA
 
 > Geologic and surface-change mapping from satellite images and DEMs.
 
-`Python` · ★ 57 (+1 this week) · 11 forks · AGPL-3.0 · created 2026-10-31 · last push 2026-12-13\
+`Python` · ★ 58 (+1 this week) · 11 forks · AGPL-3.0 · created 2026-10-31 · last push 2026-12-13\
 by **GeoLarryLai** (Larry Lai) · 📍 Austin, TX
 
 ## Hardware & IoT
@@ -1535,31 +1529,31 @@ by **GeoLarryLai** (Larry Lai) · 📍 Austin, TX
 
 > GPU tensor unlock source for RTX 4090 and experimental RTX 4070 Ti SUPER; firmware generated locally
 
-`C` · ★ 5,088 (+23 this week) · 650 forks · GPL-2.0 · created 2026-10-23 · last push 2026-10-26\
+`C` · ★ 5,101 (+13 this week) · 653 forks · GPL-2.0 · created 2026-10-23 · last push 2026-12-22\
 by **JustAResearcher** (Tim) · 📍 Wisconsin, USA
-
-### [ChrisTitusTech/lg-debloat](https://github.com/ChrisTitusTech/lg-debloat)
-**What it solves:** Debloats rooted LG webOS TVs by hiding apps and disabling promotions, with undo support. · `Hardware & IoT`
-
-> Debloat LG WebOS 2\+ TVs
-
-`Python` · ★ 356 (+11 this week) · 13 forks · MIT · created 2026-11-17 · last push 2026-12-18\
-by **ChrisTitusTech** (Chris Titus) · 📍 Dallas, TX
 
 ### [PopaSpinka/PopkaStudio](https://github.com/PopaSpinka/PopkaStudio)
 **What it solves:** Browser editor for designing ESP32 watch screens with WASM preview and one-click flashing. · `Hardware & IoT`
 
 > Design watch screens for ESP32 boards in your browser — and see them on the real watch in one click.
 
-`C\+\+` · ★ 348 (+70 this week) · 52 forks · MIT · created 2026-11-05 · last push 2026-12-20\
+`C\+\+` · ★ 432 (+84 this week) · 63 forks · MIT · created 2026-11-05 · last push 2026-12-28\
 by **PopaSpinka** (slava kalachev) · 📍 Brooklyn
+
+### [ChrisTitusTech/lg-debloat](https://github.com/ChrisTitusTech/lg-debloat)
+**What it solves:** Debloats rooted LG webOS TVs by hiding apps and disabling promotions, with undo support. · `Hardware & IoT`
+
+> Debloat LG WebOS 2\+ TVs
+
+`Python` · ★ 366 (+10 this week) · 14 forks · MIT · created 2026-11-17 · last push 2026-12-18\
+by **ChrisTitusTech** (Chris Titus) · 📍 Dallas, TX
 
 ### [inmusic-software/mpc-plugin-builder-sdk](https://github.com/inmusic-software/mpc-plugin-builder-sdk)
 **What it solves:** SDK and tooling to build and install instrument and effect plugins on Akai MPC hardware. · `Hardware & IoT`
 
 > Build instrument and effect plugins for Akai MPC standalone hardware from a plain-language description, with an AI coding agent. You never have to read C\+\+ if you do not want to.
 
-`Python` · ★ 305 (+20 this week) · 80 forks · other license · created 2026-11-03 · last push 2026-12-15\
+`Python` · ★ 314 (+9 this week) · 87 forks · other license · created 2026-11-03 · last push 2026-12-15\
 by **inmusic-software** (inMusic Brands, inc · org) · 📍 United States of America
 
 ### [jthwho/bmds](https://github.com/jthwho/bmds)
@@ -1567,7 +1561,7 @@ by **inmusic-software** (inMusic Brands, inc · org) · 📍 United States of Am
 
 > BMDS \(Bare Metal Do Stuff\): a small DOS-like operating system for the ESP32-P4, on the Olimex ESP32-P4-PC
 
-`C\+\+` · ★ 290 (+31 this week) · 17 forks · MIT · created 2026-11-02 · last push 2026-12-08\
+`C\+\+` · ★ 291 (+1 this week) · 17 forks · MIT · created 2026-11-02 · last push 2026-12-08\
 by **jthwho** (Jason Howard) · 📍 Grass Valley, CA
 
 ### [zacharyinserra/deskhub](https://github.com/zacharyinserra/deskhub)
@@ -1575,7 +1569,7 @@ by **jthwho** (Jason Howard) · 📍 Grass Valley, CA
 
 > A desk display for the Waveshare ESP32-S3-Touch-LCD-4.3B: PC stats, Claude Code usage, calendar, media, Steam and 3D printer, fed by a Windows companion
 
-`Python` · ★ 248 (+26 this week) · 22 forks · MIT · created 2026-11-17 · last push 2026-12-18\
+`Python` · ★ 256 (+8 this week) · 23 forks · MIT · created 2026-11-17 · last push 2026-12-23\
 by **zacharyinserra** (Zachary Inserra) · 📍 Charlotte NC
 
 ### [Ammaar-Alam/goggles-bridge](https://github.com/Ammaar-Alam/goggles-bridge)
@@ -1583,31 +1577,31 @@ by **zacharyinserra** (Zachary Inserra) · 📍 Charlotte NC
 
 > USB display bridge for stock DJI Goggles 2 and Goggles Integra; supported on both Windows and macOS
 
-`Python` · ★ 175 (+8 this week) · 21 forks · GPL-3.0 · created 2026-11-06 · last push 2026-12-16\
+`Python` · ★ 180 (+5 this week) · 21 forks · GPL-3.0 · created 2026-11-06 · last push 2026-12-22\
 by **Ammaar-Alam** (Ammaar Alam) · 📍 Fort Lauderdale, FL
+
+### [helalaou/aerotizen](https://github.com/helalaou/aerotizen)
+**What it solves:** Replacement home screen and CLI installer for Samsung Tizen TVs, with debloat tools. · `Hardware & IoT`
+
+> A modern, lightweight, open-source reimplementation of the Samsung Smart TV interface, featuring an ad-free home screen, Continue Watching, HDMI input access, extensive customization \(themes, wallpapers, and animations\), debloating, ad blocking, and system optimization tools. No root required.
+
+`TypeScript` · ★ 164 (+13 this week) · 78 forks · MIT · created 2026-10-19 · last push 2026-12-26\
+by **helalaou** (hamza) · 📍 United States
 
 ### [claynicholson/copper-kicad-mcp](https://github.com/claynicholson/copper-kicad-mcp)
 **What it solves:** MCP server that lets AI apps design KiCad PCBs end to end, from schematic to JLCPCB fab files. · `Hardware & IoT`
 
 > MCP server that lets any AI app design real, orderable KiCad boards: schematic, LCSC parts, PCB routing, ERC/DRC, JLCPCB fab files.
 
-`Python` · ★ 153 (+3 this week) · 14 forks · MIT · created 2026-11-12 · last push 2026-12-04\
+`Python` · ★ 156 (+3 this week) · 16 forks · MIT · created 2026-11-12 · last push 2026-12-04\
 by **claynicholson** (Clay Nicholson) · 📍 Vermont
-
-### [helalaou/AeroTizen](https://github.com/helalaou/AeroTizen)
-**What it solves:** Replacement home screen and CLI installer for Samsung Tizen TVs, with debloat tools. · `Hardware & IoT`
-
-> A streamlined launcher/user interface for Samsung TVs \+ debloat tools
-
-`TypeScript` · ★ 151 (+11 this week) · 65 forks · MIT · created 2026-10-19 · last push 2026-12-20\
-by **helalaou** (hamza) · 📍 United States
 
 ### [ssarkisy/RockWheel](https://github.com/ssarkisy/RockWheel)
 **What it solves:** Rockbox-based firmware for iPod Video adding Cover Flow and Finder sync. · `Hardware & IoT`
 
 > Free, open-source firmware for the iPod Video, built on Rockbox. Syncs with Finder, with Cover Flow, synced lyrics and room for a very large library.
 
-`C` · ★ 121 (+22 this week) · 15 forks · GPL-2.0 · created 2026-10-31 · last push 2026-12-18\
+`C` · ★ 144 (+23 this week) · 22 forks · GPL-2.0 · created 2026-10-31 · last push 2026-12-26\
 by **ssarkisy** (Sergei Sarkisian) · 📍 Boston
 
 ### [Kemerd/claude-hardware-in-the-loop](https://github.com/Kemerd/claude-hardware-in-the-loop)
@@ -1615,13 +1609,13 @@ by **ssarkisy** (Sergei Sarkisian) · 📍 Boston
 
 > Agent-driven hardware-in-the-loop engineering method: Claude Code skill, swarm orchestration, generator-first KiCad PCB pipeline, CadQuery CAD, firmware-in-the-loop, web CAD/PCB viewer. Source-available \(HIL-ASA-1.0\).
 
-`Python` · ★ 106 (+1 this week) · 6 forks · other license · created 2026-11-03 · last push 2026-11-18\
+`Python` · ★ 107 (+1 this week) · 6 forks · other license · created 2026-11-03 · last push 2026-11-18\
 by **Kemerd** (D Everett Hinton) · 📍 Sacramento, CA
 
 ### [UnbendableStraw/HomePod-Hospital](https://github.com/UnbendableStraw/HomePod-Hospital)
 **What it solves:** Mac app to restore, diagnose and repurpose first-generation HomePods over USB. · `Hardware & IoT`
 
-`Swift` · ★ 105 (+9 this week) · 10 forks · no license · created 2026-11-15 · last push 2026-12-18\
+`Swift` · ★ 105 · 10 forks · no license · created 2026-11-15 · last push 2026-12-22\
 by **UnbendableStraw** (Nic’s Fix) · 📍 Washington
 
 ### [the-scott-davis/netorbit](https://github.com/the-scott-davis/netorbit)
@@ -1629,13 +1623,13 @@ by **UnbendableStraw** (Nic’s Fix) · 📍 Washington
 
 > Live radial map of your home network for Home Assistant. Finds your gear, places devices under the right hub, and lets you fix the rest by drag and drop, a pasted client list, or an AI assistant.
 
-`Python` · ★ 85 (+2 this week) · 8 forks · MIT · created 2026-10-30 · last push 2026-12-18\
+`Python` · ★ 85 · 8 forks · MIT · created 2026-10-30 · last push 2026-12-26\
 by **the-scott-davis** (Scott Davis) · 📍 Florida, USA
 
 ### [joshsorenson/edge-starter](https://github.com/joshsorenson/edge-starter)
 **What it solves:** Starter app that routes Corsair Edge touchscreen input to its own window on macOS. · `Hardware & IoT`
 
-`Rust` · ★ 63 · 10 forks · MIT · created 2026-11-06 · last push 2026-11-06\
+`Rust` · ★ 65 (+2 this week) · 14 forks · MIT · created 2026-11-06 · last push 2026-11-06\
 by **joshsorenson** (Josh Sorenson) · 📍 Madison, WI
 
 ### [ihtisham1211/native-tv](https://github.com/ihtisham1211/native-tv)
@@ -1643,7 +1637,7 @@ by **joshsorenson** (Josh Sorenson) · 📍 Madison, WI
 
 > Open-source dashboard, privacy controls and Home Assistant MQTT bridge for rooted LG webOS TVs: turn off ACR and ads, debloat apps, protect OLED panels, remap the remote.
 
-`C\+\+` · ★ 54 · 9 forks · MIT · created 2026-10-29 · last push 2026-12-15\
+`C\+\+` · ★ 57 (+3 this week) · 8 forks · MIT · created 2026-10-29 · last push 2026-12-25\
 by **ihtisham1211** (ihtisham arif) · 📍 Frisco, Texas
 
 ## Finance & Crypto
@@ -1659,9 +1653,9 @@ by **bhoult** (Brandon Hoult) · 📍 Russellville, AR
 ### [apelabs-dev/hermes-finance](https://github.com/apelabs-dev/hermes-finance)
 **What it solves:** Self-hosted personal finance dashboard with Plaid sync, budgets and read-only agent tools over MCP. · `Finance & Crypto`
 
-> Self-hosted personal-finance dashboard: Plaid bank sync, categories, budgets and rules, with agent tools that stay read-only unless you approve a change.
+> Self-hosted personal-finance dashboard: bank sync through Plaid, SimpleFIN or Enable Banking \(Europe\), budgets, bills, goals, loans, investments and net worth, with agent tools that stay read-only unless you approve a change.
 
-`Python` · ★ 138 (+7 this week) · 21 forks · AGPL-3.0 · created 2026-10-24 · last push 2026-12-09\
+`Python` · ★ 140 (+2 this week) · 22 forks · AGPL-3.0 · created 2026-10-24 · last push 2026-12-24\
 by **apelabs-dev** (apeLabs · org) · 📍 United States of America
 
 ### [nextwork-projects/broke](https://github.com/nextwork-projects/broke)
@@ -1669,7 +1663,7 @@ by **apelabs-dev** (apeLabs · org) · 📍 United States of America
 
 > A private money app on your own bank data and your own AI. No API keys.
 
-`TypeScript` · ★ 85 (+2 this week) · 33 forks · MIT · created 2026-11-04 · last push 2026-11-16\
+`TypeScript` · ★ 87 (+2 this week) · 34 forks · MIT · created 2026-11-04 · last push 2026-11-16\
 by **nextwork-projects** (NextWork Projects · org) · 📍 United States of America
 
 ## Games & Media
@@ -1679,7 +1673,7 @@ by **nextwork-projects** (NextWork Projects · org) · 📍 United States of Ame
 
 > 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
 
-`JavaScript` · ★ 13,519 (+781 this week) · 1,682 forks · MIT · created 2026-10-30 · last push 2026-11-13\
+`JavaScript` · ★ 14,362 (+843 this week) · 1,789 forks · MIT · created 2026-10-30 · last push 2026-11-13\
 by **patch-gg** (patch · org) · 📍 United States of America
 
 ### [elripalda/RecompLauncher](https://github.com/elripalda/RecompLauncher)
@@ -1687,7 +1681,7 @@ by **patch-gg** (patch · org) · 📍 United States of America
 
 > PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.
 
-`Rust` · ★ 6,650 (+667 this week) · 174 forks · GPL-3.0 · created 2026-10-29 · last push 2026-12-21\
+`Rust` · ★ 7,302 (+652 this week) · 187 forks · GPL-3.0 · created 2026-10-29 · last push 2026-12-27\
 by **elripalda** (Ruben Ripalda) · 📍 United States
 
 ### [jamesondh/chimera-vocal-synth](https://github.com/jamesondh/chimera-vocal-synth)
@@ -1695,15 +1689,15 @@ by **elripalda** (Ruben Ripalda) · 📍 United States
 
 > the ultimate vocal synthesizer - sing, speak, beatbox, and more
 
-`Rust` · ★ 4,299 (+182 this week) · 566 forks · MIT · created 2026-11-05 · last push 2026-12-19\
-by **jamesondh** (Jameson Hodge) · 📍 Philadelphia, PA
+`Rust` · ★ 4,422 (+123 this week) · 585 forks · MIT · created 2026-11-05 · last push 2026-12-27\
+by **jamesondh** (Jameson Hodge)
 
 ### [meshy-dev/ThreeRT](https://github.com/meshy-dev/ThreeRT)
 **What it solves:** Real-time hardware path tracer behind a three.js-style API with a game runtime. · `Games & Media`
 
 > The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs.
 
-`TypeScript` · ★ 958 (+100 this week) · 75 forks · MIT · created 2026-11-10 · last push 2026-12-21\
+`TypeScript` · ★ 1,042 (+84 this week) · 81 forks · MIT · created 2026-11-10 · last push 2026-12-28\
 by **meshy-dev** (Meshy AI · org) · 📍 United States of America
 
 ### [Zexyen/Witch-Time](https://github.com/Zexyen/Witch-Time)
@@ -1711,7 +1705,7 @@ by **meshy-dev** (Meshy AI · org) · 📍 United States of America
 
 > Unofficial static recompilation of Bayonetta 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.
 
-`C` · ★ 556 (+24 this week) · 29 forks · GPL-3.0 · created 2026-10-24 · last push 2026-12-21\
+`C` · ★ 575 (+19 this week) · 33 forks · GPL-3.0 · created 2026-10-24 · last push 2026-12-28\
 by **Zexyen** (Kevin Alvarez) · 📍 Miami, Florida
 
 ### [spacestate1/albw-native](https://github.com/spacestate1/albw-native)
@@ -1719,7 +1713,7 @@ by **Zexyen** (Kevin Alvarez) · 📍 Miami, Florida
 
 > Native Linux port of A Link Between Worlds built from decompiled code \(bring your own ROM; no game data included\)
 
-`C` · ★ 385 (+34 this week) · 24 forks · GPL-2.0 · created 2026-11-19 · last push 2026-12-21\
+`C` · ★ 396 (+11 this week) · 24 forks · GPL-2.0 · created 2026-11-19 · last push 2026-12-28\
 by **spacestate1** (CWM) · 📍 Washington, DC
 
 ### [0xSero/ascii-art](https://github.com/0xSero/ascii-art)
@@ -1727,7 +1721,7 @@ by **spacestate1** (CWM) · 📍 Washington, DC
 
 > Dot-lattice art: photo to two-tone dot map to seamless animated loop \(engine \+ scripts\)
 
-`JavaScript` · ★ 376 (+1 this week) · 27 forks · MIT · created 2026-10-25 · last push 2026-10-25\
+`JavaScript` · ★ 376 · 27 forks · MIT · created 2026-10-25 · last push 2026-10-25\
 by **0xSero** · 📍 United States
 
 ### [TheLostPantheon/nativ](https://github.com/TheLostPantheon/nativ)
@@ -1735,7 +1729,7 @@ by **0xSero** · 📍 United States
 
 > PS Vita games recompiled into native PC programs: you bring your own games and firmware
 
-`C` · ★ 357 (+8 this week) · 29 forks · GPL-2.0 · created 2026-10-27 · last push 2026-11-25\
+`C` · ★ 358 (+1 this week) · 29 forks · GPL-2.0 · created 2026-10-27 · last push 2026-11-25\
 by **TheLostPantheon** (KingTorro) · 📍 Denver, CO
 
 ### [ps4star/WhiteRecomp](https://github.com/ps4star/WhiteRecomp)
@@ -1743,7 +1737,7 @@ by **TheLostPantheon** (KingTorro) · 📍 Denver, CO
 
 > WhiteRecomp: builds FINAL FANTASY XIII from your Steam copy. Compiles for native Windows, macOS, Linux \(ARM64 Supported\), or Android.
 
-`Odin` · ★ 282 (+11 this week) · 11 forks · other license · created 2026-11-18 · last push 2026-12-20\
+`Odin` · ★ 290 (+8 this week) · 12 forks · other license · created 2026-11-18 · last push 2026-12-25\
 by **ps4star** · 📍 USA
 
 ### [patch-gg/trompe](https://github.com/patch-gg/trompe)
@@ -1751,7 +1745,7 @@ by **ps4star** · 📍 USA
 
 > Texture a whole game level from a gray blockout with image models: plan cameras, paint, project, bake. Real shadows, glTF out.
 
-`TypeScript` · ★ 261 (+2 this week) · 26 forks · Apache-2.0 · created 2026-10-25 · last push 2026-11-13\
+`TypeScript` · ★ 268 (+7 this week) · 26 forks · Apache-2.0 · created 2026-10-25 · last push 2026-11-13\
 by **patch-gg** (patch · org) · 📍 United States of America
 
 ### [jjcm/petalwake](https://github.com/jjcm/petalwake)
@@ -1759,7 +1753,7 @@ by **patch-gg** (patch · org) · 📍 United States of America
 
 > 5\.2 "one" shot game
 
-`Python` · ★ 208 (+15 this week) · 45 forks · MIT · created 2026-11-10 · last push 2026-11-12\
+`Python` · ★ 214 (+6 this week) · 48 forks · MIT · created 2026-11-10 · last push 2026-11-12\
 by **jjcm** (Jacob Miller) · 📍 Seattle/Portland/Sydney
 
 ### [patch-gg/crowdbricks](https://github.com/patch-gg/crowdbricks)
@@ -1767,31 +1761,31 @@ by **jjcm** (Jacob Miller) · 📍 Seattle/Portland/Sydney
 
 > Batched NVIDIA MotionBricks: generate the motion of hundreds of characters in one model call.
 
-`Python` · ★ 187 (+2 this week) · 22 forks · Apache-2.0 · created 2026-10-27 · last push 2026-11-13\
+`Python` · ★ 190 (+3 this week) · 22 forks · Apache-2.0 · created 2026-10-27 · last push 2026-11-13\
 by **patch-gg** (patch · org) · 📍 United States of America
-
-### [paulstraw/slashplayed](https://github.com/paulstraw/slashplayed)
-**What it solves:** Runs the official Mac World of Warcraft client on iPad, iPhone and Vision Pro by translating macOS frameworks. · `Games & Media`
-
-> Play real WoW on iPad, iPhone, and Apple Vision Pro
-
-`Swift` · ★ 183 (+7 this week) · 40 forks · MIT · created 2026-10-31 · last push 2026-12-21\
-by **paulstraw** (Paul Straw) · 📍 Portland, OR
 
 ### [bourbonicfisky/macXenos](https://github.com/bourbonicfisky/macXenos)
 **What it solves:** Native macOS Xbox 360 emulator with a Metal renderer, based on Xenia Canary. · `Games & Media`
 
 > A Mac native Xbox 360 emulator, rewrite of Xenia
 
-`C\+\+` · ★ 172 (+5 this week) · 5 forks · BSD-3-Clause · created 2026-11-11 · last push 2026-12-20\
+`C\+\+` · ★ 187 (+15 this week) · 5 forks · BSD-3-Clause · created 2026-11-11 · last push 2026-12-22\
 by **bourbonicfisky** (Greg Gant) · 📍 Portland, OR
+
+### [paulstraw/slashplayed](https://github.com/paulstraw/slashplayed)
+**What it solves:** Runs the official Mac World of Warcraft client on iPad, iPhone and Vision Pro by translating macOS frameworks. · `Games & Media`
+
+> Play real WoW on iPad, iPhone, and Apple Vision Pro
+
+`Swift` · ★ 187 (+4 this week) · 44 forks · MIT · created 2026-10-31 · last push 2026-12-27\
+by **paulstraw** (Paul Straw) · 📍 Portland, OR
 
 ### [elripalda/gta4-ps5](https://github.com/elripalda/gta4-ps5)
 **What it solves:** Port of recompiled GTA IV that runs natively on jailbroken PS5s using the user's own game files. · `Games & Media`
 
 > GTA IV, The Lost and Damned and The Ballad of Gay Tony running natively on a jailbroken PS5. Built on Liberty Recompiled by OZORDI.
 
-`C\+\+` · ★ 123 · 9 forks · GPL-3.0 · created 2026-10-19 · last push 2026-11-09\
+`C\+\+` · ★ 129 (+6 this week) · 9 forks · GPL-3.0 · created 2026-10-19 · last push 2026-11-09\
 by **elripalda** (Ruben Ripalda) · 📍 United States
 
 ### [benbaker76/OpenSWOS](https://github.com/benbaker76/OpenSWOS)
@@ -1799,15 +1793,15 @@ by **elripalda** (Ruben Ripalda) · 📍 United States
 
 > An open-source C port of Sensible World of Soccer \(Amiga\), for Windows, macOS, Linux, Amiga and the web, with online multiplayer.
 
-`C` · ★ 106 (+4 this week) · 20 forks · GPL-3.0 · created 2026-10-21 · last push 2026-12-17\
+`C` · ★ 111 (+5 this week) · 26 forks · GPL-3.0 · created 2026-10-21 · last push 2026-12-28\
 by **benbaker76** · 📍 California, USA
 
 ### [Virtastic/d2-web](https://github.com/Virtastic/d2-web)
 **What it solves:** Runs the Diablo II engine reimplemented in C\+\+ and compiled to WebAssembly in the browser. · `Games & Media`
 
-> Play Diablo II: Lord of Destruction in your browser — the 1.13c engine reimplemented in C\+\+ and compiled to WebAssembly. Bring your own game files.
+> Play Diablo II: Lord of Destruction 1.14d in your browser: C\+\+ on WebAssembly and WebGPU, with a Battle.net realm anyone can host. Bring your own game files.
 
-`C\+\+` · ★ 101 (+2 this week) · 17 forks · AGPL-3.0 · created 2026-10-29 · last push 2026-12-18\
+`C\+\+` · ★ 102 (+1 this week) · 18 forks · AGPL-3.0 · created 2026-10-29 · last push 2026-12-28\
 by **Virtastic** (org) · 📍 United States of America
 
 ### [0xSero/video-edit](https://github.com/0xSero/video-edit)
@@ -1815,6 +1809,14 @@ by **Virtastic** (org) · 📍 United States of America
 
 `Python` · ★ 97 · 6 forks · MIT · created 2026-11-04 · last push 2026-12-08\
 by **0xSero** · 📍 United States
+
+### [NightSightProductions/DOOM-Recomp](https://github.com/NightSightProductions/DOOM-Recomp)
+**What it solves:** Native Apple Silicon port of a Windows game via static recompilation, user supplies game. · `Games & Media`
+
+> Native Apple Silicon port of DOOM \(2016\) by static recompilation - bring your own copy
+
+`Swift` · ★ 93 (+6 this week) · 11 forks · other license · created 2026-11-15 · last push 2026-11-27\
+by **NightSightProductions** (org) · 📍 United States of America
 
 ### [Statecraft-Labs/isometric-cities](https://github.com/Statecraft-Labs/isometric-cities)
 **What it solves:** Generates isometric pixel-art city maps from real data on Apple Silicon. · `Games & Media`
@@ -1824,20 +1826,12 @@ by **0xSero** · 📍 United States
 `Python` · ★ 91 · 12 forks · MIT · created 2026-11-12 · last push 2026-11-18\
 by **Statecraft-Labs** (Statecraft · org) · 📍 United States of America
 
-### [NightSightProductions/DOOM-Recomp](https://github.com/NightSightProductions/DOOM-Recomp)
-**What it solves:** Native Apple Silicon port of a Windows game via static recompilation, user supplies game. · `Games & Media`
-
-> Native Apple Silicon port of DOOM \(2016\) by static recompilation - bring your own copy
-
-`Swift` · ★ 87 (+1 this week) · 10 forks · other license · created 2026-11-15 · last push 2026-11-27\
-by **NightSightProductions** (org) · 📍 United States of America
-
 ### [TREE-Ind/MetahumanMaker](https://github.com/TREE-Ind/MetahumanMaker)
 **What it solves:** Blender add-on that turns photos and meshes into editable MetaHuman characters. · `Games & Media`
 
 > AI-native character authoring for Blender: photo/mesh fitting, agent workflows, source-guided skin reconstruction and Unreal MetaHuman delivery.
 
-`Python` · ★ 83 (+3 this week) · 9 forks · MIT · created 2026-11-09 · last push 2026-11-28\
+`Python` · ★ 85 (+2 this week) · 11 forks · MIT · created 2026-11-09 · last push 2026-11-28\
 by **TREE-Ind** (TREE Industries) · 📍 Saint Louis, MO
 
 ### [circularsquare/trainsworld](https://github.com/circularsquare/trainsworld)
@@ -1845,8 +1839,16 @@ by **TREE-Ind** (TREE Industries) · 📍 Saint Louis, MO
 
 > A railway building game on a map of the whole world. Runs in the browser.
 
-`Rust` · ★ 81 (+6 this week) · 37 forks · AGPL-3.0 · created 2026-11-13 · last push 2026-12-21\
+`Rust` · ★ 83 (+2 this week) · 39 forks · AGPL-3.0 · created 2026-11-13 · last push 2026-12-27\
 by **circularsquare** (anita chen) · 📍 new york city
+
+### [TanookiStudios/SuperMarioAllStarsRecomp](https://github.com/TanookiStudios/SuperMarioAllStarsRecomp)
+**What it solves:** Runs the SNES Super Mario All-Stars collection as a native app via static recompilation. · `Games & Media`
+
+> Super Mario All-Stars \(SNES\), native for Mac, Windows and Linux. Bring your own ROM.
+
+`Java` · ★ 77 (+1 this week) · 1 forks · other license · created 2026-10-20 · last push 2026-10-21\
+by **TanookiStudios** (Maddie Thomas) · 📍 United States
 
 ### [shaunsingh/pgr4-native](https://github.com/shaunsingh/pgr4-native)
 **What it solves:** Native Direct3D 12 renderer for a static recompilation of Project Gotham Racing 4. · `Games & Media`
@@ -1856,20 +1858,12 @@ by **circularsquare** (anita chen) · 📍 new york city
 `C\+\+` · ★ 76 · 1 forks · MIT · created 2026-10-21 · last push 2026-10-30\
 by **shaunsingh** (Shaur) · 📍 nyc
 
-### [TanookiStudios/SuperMarioAllStarsRecomp](https://github.com/TanookiStudios/SuperMarioAllStarsRecomp)
-**What it solves:** Runs the SNES Super Mario All-Stars collection as a native app via static recompilation. · `Games & Media`
-
-> Super Mario All-Stars \(SNES\), native for Mac, Windows and Linux. Bring your own ROM.
-
-`Java` · ★ 76 (+2 this week) · 1 forks · other license · created 2026-10-20 · last push 2026-10-21\
-by **TanookiStudios** (Maddie Thomas) · 📍 United States
-
 ### [Juansolo457/fear360-recomp](https://github.com/Juansolo457/fear360-recomp)
 **What it solves:** Static recompilation of the Xbox 360 game to run natively on PC and Steam Deck. · `Games & Media`
 
 > F.E.A.R. and F.E.A.R. Files \(Xbox 360\) statically recompiled to run natively on PC: 4K, 120 fps, Linux at 60fps\+ Xbox 360 native resolution, controller-first. No game data included; bring your own discs.
 
-`C\+\+` · ★ 67 (+1 this week) · 3 forks · MIT · created 2026-10-22 · last push 2026-11-21\
+`C\+\+` · ★ 68 (+1 this week) · 3 forks · MIT · created 2026-10-22 · last push 2026-11-21\
 by **Juansolo457** (Juan Juarez) · 📍 Las Vegas
 
 ### [lonthq/overtone-captions](https://github.com/lonthq/overtone-captions)
@@ -1877,7 +1871,7 @@ by **Juansolo457** (Juan Juarez) · 📍 Las Vegas
 
 > Reliable transcription, with captions cut for every screen shape from one file. An open caption format, a video.js plugin with style packs, and a CLI that recuts, burns in and exports word-timed captions.
 
-`TypeScript` · ★ 62 (+1 this week) · 2 forks · MIT · created 2026-10-28 · last push 2026-12-03\
+`TypeScript` · ★ 62 · 2 forks · MIT · created 2026-10-28 · last push 2026-12-03\
 by **lonthq** (Lont · org) · 📍 United States of America
 
 ### [Yahballon/PS5_Uninstaller](https://github.com/Yahballon/PS5_Uninstaller)
@@ -1895,7 +1889,7 @@ by **Yahballon** · 📍 USA
 
 > 词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio and FSRS review. Open-source app \+ CC BY 4.0 dataset.
 
-`TypeScript` · ★ 6,178 (+254 this week) · 1,294 forks · MIT · created 2026-10-25 · last push 2026-12-21\
+`TypeScript` · ★ 6,317 (+139 this week) · 1,322 forks · MIT · created 2026-10-25 · last push 2026-12-28\
 by **designfuchen** (Boxin Yang) · 📍 Texas
 
 ### [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills)
@@ -1903,7 +1897,7 @@ by **designfuchen** (Boxin Yang) · 📍 Texas
 
 > 32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.
 
-`Python` · ★ 1,109 (+50 this week) · 349 forks · MIT · created 2026-11-16 · last push 2026-11-17\
+`Python` · ★ 1,178 (+69 this week) · 363 forks · MIT · created 2026-11-16 · last push 2026-11-17\
 by **boringmarketer** · 📍 United States
 
 ### [elhajahmadj/offline-emergency-library](https://github.com/elhajahmadj/offline-emergency-library)
@@ -1911,7 +1905,7 @@ by **boringmarketer** · 📍 United States
 
 > One command downloads a complete offline, no-internet emergency library: local AI \(CPU/GPU\), document Q&A, full Wikipedia, offline maps for any country/region \(default US\), survival/repair/medical archives, and public-domain manuals. Asks only where to save.
 
-`HTML` · ★ 203 (+14 this week) · 26 forks · other license · created 2026-11-01 · last push 2026-12-16\
+`HTML` · ★ 207 (+4 this week) · 26 forks · other license · created 2026-11-01 · last push 2026-12-28\
 by **elhajahmadj** (ILikeChicken) · 📍 Jersey =\> SoCal
 
 ### [wn-mitch/tikz-flora](https://github.com/wn-mitch/tikz-flora)
