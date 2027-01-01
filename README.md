@@ -7,7 +7,7 @@ A weekly directory of **new and fast-rising open-source repositories**, with the
 
 Every listed repo has been checked by Claude to make sure it is real software that solves a specific problem.
 
-_Updated 2026-12-31 · 1,628 repos listed · 8,777 tracked · 3,206 waiting for review_
+_Updated 2027-01-01 · 1,628 repos listed · 8,777 tracked · 3,206 waiting for review_
 
 > ⏳ **3,206 repos are waiting for review.** Claude checks up to 300 a night, and each repo appears here once it passes.
 
@@ -237,30 +237,31 @@ by **HuhDept** (org)
 
 _Nothing new this week yet._
 
-→ [All SF Bay Area repos found in December 2026](lists/new/2026-12/sf-bay-area.md)
+→ [All SF Bay Area repos found in January 2027](lists/new/2027-01/sf-bay-area.md)
 
 ### Rest of US
 
 _Nothing new this week yet._
 
-→ [All Rest of US repos found in December 2026](lists/new/2026-12/rest-of-us.md)
+→ [All Rest of US repos found in January 2027](lists/new/2027-01/rest-of-us.md)
 
 ### Outside US
 
 _Nothing new this week yet._
 
-→ [All Outside US repos found in December 2026](lists/new/2026-12/outside-us.md)
+→ [All Outside US repos found in January 2027](lists/new/2027-01/outside-us.md)
 
 ### Location unknown
 
 _Nothing new this week yet._
 
-→ [All Location unknown repos found in December 2026](lists/new/2026-12/location-unknown.md)
+→ [All Location unknown repos found in January 2027](lists/new/2027-01/location-unknown.md)
 
 ## 📚 Archive
 
 **New & notable by month**
 
+- January 2027: [SF Bay Area](lists/new/2027-01/sf-bay-area.md) · [Rest of US](lists/new/2027-01/rest-of-us.md) · [Outside US](lists/new/2027-01/outside-us.md) · [Location unknown](lists/new/2027-01/location-unknown.md)
 - December 2026: [SF Bay Area](lists/new/2026-12/sf-bay-area.md) · [Rest of US](lists/new/2026-12/rest-of-us.md) · [Outside US](lists/new/2026-12/outside-us.md) · [Location unknown](lists/new/2026-12/location-unknown.md)
 - November 2026: [SF Bay Area](lists/new/2026-11/sf-bay-area.md) · [Rest of US](lists/new/2026-11/rest-of-us.md) · [Outside US](lists/new/2026-11/outside-us.md) · [Location unknown](lists/new/2026-11/location-unknown.md)
 
